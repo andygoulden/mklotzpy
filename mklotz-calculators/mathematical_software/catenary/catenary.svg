@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Segoe UI, Arial, sans-serif"><rect width="640" height="400" fill="#ffffff"/>
+<polyline points="63.1,356 616,356" fill="none" stroke="#b8c1ca" stroke-width="1"/>
+<text x="56.1" y="359.8" font-size="11" fill="#66727f" text-anchor="end">0</text>
+<polyline points="63.1,294 616,294" fill="none" stroke="#e4e8ec" stroke-width="1"/>
+<text x="56.1" y="297.8" font-size="11" fill="#66727f" text-anchor="end">5e-05</text>
+<polyline points="63.1,232 616,232" fill="none" stroke="#e4e8ec" stroke-width="1"/>
+<text x="56.1" y="235.8" font-size="11" fill="#66727f" text-anchor="end">0.0001</text>
+<polyline points="63.1,170 616,170" fill="none" stroke="#e4e8ec" stroke-width="1"/>
+<text x="56.1" y="173.8" font-size="11" fill="#66727f" text-anchor="end">0.00015</text>
+<polyline points="63.1,108 616,108" fill="none" stroke="#e4e8ec" stroke-width="1"/>
+<text x="56.1" y="111.8" font-size="11" fill="#66727f" text-anchor="end">0.0002</text>
+<polyline points="63.1,46 616,46" fill="none" stroke="#e4e8ec" stroke-width="1"/>
+<text x="56.1" y="49.8" font-size="11" fill="#66727f" text-anchor="end">0.00025</text>
+<polyline points="63.1,356 63.1,360" fill="none" stroke="#b8c1ca" stroke-width="1"/>
+<text x="63.1" y="374.2" font-size="11" fill="#66727f" text-anchor="middle">-1</text>
+<polyline points="201.3,356 201.3,360" fill="none" stroke="#b8c1ca" stroke-width="1"/>
+<text x="201.3" y="374.2" font-size="11" fill="#66727f" text-anchor="middle">-0.5</text>
+<polyline points="339.6,356 339.6,360" fill="none" stroke="#b8c1ca" stroke-width="1"/>
+<text x="339.6" y="374.2" font-size="11" fill="#66727f" text-anchor="middle">0</text>
+<polyline points="477.8,356 477.8,360" fill="none" stroke="#b8c1ca" stroke-width="1"/>
+<text x="477.8" y="374.2" font-size="11" fill="#66727f" text-anchor="middle">0.5</text>
+<polyline points="616,356 616,360" fill="none" stroke="#b8c1ca" stroke-width="1"/>
+<text x="616" y="374.2" font-size="11" fill="#66727f" text-anchor="middle">1</text>
+<polyline points="112.8,83.3 117.4,94.1 121.9,104.7 126.4,115.1 131,125.2 135.5,135.1 140,144.8 144.6,154.3 149.1,163.6 153.6,172.6 158.2,181.5 162.7,190.1 167.2,198.5 171.8,206.7 176.3,214.6 180.8,222.4 185.4,229.9 189.9,237.2 194.4,244.3 199,251.2 203.5,257.8 208.1,264.3 212.6,270.5 217.1,276.5 221.7,282.3 226.2,287.8 230.7,293.2 235.3,298.3 239.8,303.2 244.3,307.9 248.9,312.4 253.4,316.6 257.9,320.7 262.5,324.5 267,328.1 271.5,331.5 276.1,334.6 280.6,337.6 285.1,340.3 289.7,342.8 294.2,345.1 298.7,347.2 303.3,349 307.8,350.7 312.4,352.1 316.9,353.3 321.4,354.3 326,355 330.5,355.6 335,355.9 339.6,356 344.1,355.9 348.6,355.6 353.2,355 357.7,354.3 362.2,353.3 366.8,352.1 371.3,350.7 375.8,349 380.4,347.2 384.9,345.1 389.4,342.8 394,340.3 398.5,337.6 403,334.6 407.6,331.5 412.1,328.1 416.7,324.5 421.2,320.7 425.7,316.6 430.3,312.4 434.8,307.9 439.3,303.2 443.9,298.3 448.4,293.2 452.9,287.8 457.5,282.3 462,276.5 466.5,270.5 471.1,264.3 475.6,257.8 480.1,251.2 484.7,244.3 489.2,237.2 493.7,229.9 498.3,222.4 502.8,214.6 507.3,206.7 511.9,198.5 516.4,190.1 521,181.5 525.5,172.6 530,163.6 534.6,154.3 539.1,144.8 543.6,135.1 548.2,125.2 552.7,115.1 557.2,104.7 561.8,94.1 566.3,83.3" fill="none" stroke="#257de0" stroke-width="2"/>
+<text x="320" y="19.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="600">Shape of the cable</text>
+<text x="63.1" y="39.8" font-size="11" fill="#66727f" text-anchor="start">Height above lowest point (ft)</text>
+<text x="339.6" y="391.8" font-size="11" fill="#66727f" text-anchor="middle">Distance from centre (ft)</text>
+</svg>

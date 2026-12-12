@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Segoe UI, Arial, sans-serif"><rect width="640" height="400" fill="#ffffff"/>
+<ellipse cx="320" cy="222.6" rx="163.4" ry="163.4" fill="none" stroke="#1f2933" stroke-width="1.6"/>
+<polyline points="314,222.6 326,222.6" fill="none" stroke="#66727f" stroke-width="1"/>
+<polyline points="320,216.6 320,228.6" fill="none" stroke="#66727f" stroke-width="1"/>
+<text x="320" y="246.7" font-size="12" fill="#1f2933" text-anchor="middle">(1.0000, 2.0015)</text>
+<ellipse cx="435.6" cy="107" rx="4" ry="4" fill="#c4511a" stroke="#ffffff" stroke-width="1.5"/>
+<text x="445.5" y="98.4" font-size="12" fill="#1f2933" text-anchor="start">1  (3.121, 4.121)</text>
+<ellipse cx="320" cy="59.1" rx="4" ry="4" fill="#c4511a" stroke="#ffffff" stroke-width="1.5"/>
+<text x="320" y="45.2" font-size="12" fill="#1f2933" text-anchor="middle">2  (1, 5)</text>
+<ellipse cx="204.4" cy="107" rx="4" ry="4" fill="#c4511a" stroke="#ffffff" stroke-width="1.5"/>
+<text x="194.5" y="98.4" font-size="12" fill="#1f2933" text-anchor="end">3  (-1.121, 4.121)</text>
+<polyline points="320,222.6 435.6,107" fill="none" stroke="#1b64be" stroke-width="1" stroke-dasharray="6,4"/>
+<text x="320" y="19.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="600">Circle through the points</text>
+</svg>

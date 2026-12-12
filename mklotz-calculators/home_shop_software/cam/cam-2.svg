@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Segoe UI, Arial, sans-serif"><rect width="640" height="400" fill="#ffffff"/>
+<polyline points="38.5,374 616,374" fill="none" stroke="#b8c1ca" stroke-width="1"/>
+<text x="31.5" y="377.8" font-size="11" fill="#66727f" text-anchor="end">0</text>
+<polyline points="38.5,324.9 616,324.9" fill="none" stroke="#e4e8ec" stroke-width="1"/>
+<text x="31.5" y="328.7" font-size="11" fill="#66727f" text-anchor="end">0.2</text>
+<polyline points="38.5,275.7 616,275.7" fill="none" stroke="#e4e8ec" stroke-width="1"/>
+<text x="31.5" y="279.5" font-size="11" fill="#66727f" text-anchor="end">0.4</text>
+<polyline points="38.5,226.6 616,226.6" fill="none" stroke="#e4e8ec" stroke-width="1"/>
+<text x="31.5" y="230.4" font-size="11" fill="#66727f" text-anchor="end">0.6</text>
+<polyline points="38.5,177.4 616,177.4" fill="none" stroke="#e4e8ec" stroke-width="1"/>
+<text x="31.5" y="181.2" font-size="11" fill="#66727f" text-anchor="end">0.8</text>
+<polyline points="38.5,128.3 616,128.3" fill="none" stroke="#e4e8ec" stroke-width="1"/>
+<text x="31.5" y="132.1" font-size="11" fill="#66727f" text-anchor="end">1</text>
+<polyline points="38.5,79.1 616,79.1" fill="none" stroke="#e4e8ec" stroke-width="1"/>
+<text x="31.5" y="82.9" font-size="11" fill="#66727f" text-anchor="end">1.2</text>
+<polyline points="38.5,30 616,30" fill="none" stroke="#e4e8ec" stroke-width="1"/>
+<text x="31.5" y="33.8" font-size="11" fill="#66727f" text-anchor="end">1.4</text>
+<polyline points="38.5,374 38.5,378" fill="none" stroke="#b8c1ca" stroke-width="1"/>
+<text x="38.5" y="392.2" font-size="11" fill="#66727f" text-anchor="middle">0</text>
+<polyline points="134.7,374 134.7,378" fill="none" stroke="#b8c1ca" stroke-width="1"/>
+<text x="134.7" y="392.2" font-size="11" fill="#66727f" text-anchor="middle">20</text>
+<polyline points="231,374 231,378" fill="none" stroke="#b8c1ca" stroke-width="1"/>
+<text x="231" y="392.2" font-size="11" fill="#66727f" text-anchor="middle">40</text>
+<polyline points="327.2,374 327.2,378" fill="none" stroke="#b8c1ca" stroke-width="1"/>
+<text x="327.2" y="392.2" font-size="11" fill="#66727f" text-anchor="middle">60</text>
+<polyline points="423.5,374 423.5,378" fill="none" stroke="#b8c1ca" stroke-width="1"/>
+<text x="423.5" y="392.2" font-size="11" fill="#66727f" text-anchor="middle">80</text>
+<polyline points="519.7,374 519.7,378" fill="none" stroke="#b8c1ca" stroke-width="1"/>
+<text x="519.7" y="392.2" font-size="11" fill="#66727f" text-anchor="middle">100</text>
+<polyline points="616,374 616,378" fill="none" stroke="#b8c1ca" stroke-width="1"/>
+<text x="616" y="392.2" font-size="11" fill="#66727f" text-anchor="middle">120</text>
+<polyline points="38.5,374 43.3,374 48.1,374 52.9,374 57.7,373.9 62.5,373.9 67.4,373.7 72.2,373.6 77,373.4 81.8,373.2 86.6,372.8 91.4,372.5 96.2,372 101,371.5 105.9,370.9 110.7,370.2 115.5,369.4 120.3,368.5 125.1,367.5 129.9,366.4 134.7,365.1 139.5,363.8 144.4,362.3 149.2,360.8 154,359.1 158.8,357.2 163.6,355.3 168.4,353.2 173.2,350.9 178,348.6 182.9,346.1 187.7,343.5 192.5,340.7 197.3,337.8 202.1,334.8 206.9,331.6 211.7,328.3 216.5,324.9 221.4,321.4 226.2,317.7 231,314 235.8,310.1 240.6,306 245.4,301.9 250.2,297.7 255.1,293.4 259.9,289 264.7,284.5 269.5,279.9 274.3,275.2 279.1,270.5 283.9,265.7 288.7,260.8 293.6,255.9 298.4,250.9 303.2,245.9 308,240.8 312.8,235.8 317.6,230.7 322.4,225.5 327.2,220.4 332.1,215.3 336.9,210.2 341.7,205.1 346.5,200 351.3,195 356.1,190 360.9,185 365.7,180.1 370.6,175.2 375.4,170.4 380.2,165.7 385,161 389.8,156.4 394.6,151.9 399.4,147.5 404.2,143.1 409.1,138.9 413.9,134.8 418.7,130.8 423.5,126.9 428.3,123.1 433.1,119.5 437.9,115.9 442.7,112.5 447.6,109.2 452.4,106.1 457.2,103 462,100.1 466.8,97.4 471.6,94.8 476.4,92.3 481.2,89.9 486.1,87.7 490.9,85.6 495.7,83.6 500.5,81.8 505.3,80.1 510.1,78.5 514.9,77.1 519.7,75.7 524.6,74.5 529.4,73.4 534.2,72.4 539,71.5 543.8,70.7 548.6,70 553.4,69.4 558.2,68.8 563.1,68.4 567.9,68 572.7,67.7 577.5,67.5 582.3,67.3 587.1,67.1 591.9,67 596.7,66.9 601.6,66.9 606.4,66.9 611.2,66.9 616,66.9" fill="none" stroke="#257de0" stroke-width="2"/>
+<text x="320" y="19.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="600">Follower displacement</text>
+</svg>

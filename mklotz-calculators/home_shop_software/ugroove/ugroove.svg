@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Segoe UI, Arial, sans-serif"><rect width="640" height="400" fill="#ffffff"/>
+<polygon points="14,99.7 93.3,99.7 93.6,111.3 94.5,123 96,134.5 98.1,146 100.8,157.4 104.1,168.6 107.9,179.6 112.3,190.4 117.2,201 122.7,211.3 128.7,221.3 135.3,231 142.3,240.3 149.7,249.3 157.7,257.9 166,266 174.8,273.7 184,281 193.5,287.7 203.3,294 213.5,299.7 223.9,305 234.6,309.6 245.5,313.8 256.6,317.3 267.9,320.3 279.4,322.7 290.9,324.5 302.5,325.7 314.2,326.3 325.8,326.3 337.5,325.7 349.1,324.5 360.6,322.7 372.1,320.3 383.4,317.3 394.5,313.8 405.4,309.6 416.1,305 426.5,299.7 436.7,294 446.5,287.7 456,281 465.2,273.7 474,266 482.3,257.9 490.3,249.3 497.7,240.3 504.7,231 511.3,221.3 517.3,211.3 522.8,201 527.7,190.4 532.1,179.6 535.9,168.6 539.2,157.4 541.9,146 544,134.5 545.5,123 546.4,111.3 546.7,99.7 626,99.7 626,383 14,383" fill="#dde5ed" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="518.3" cy="99.7" rx="28.3" ry="28.3" fill="none" stroke="#c4511a" stroke-width="0.9"/>
+<ellipse cx="121.7" cy="99.7" rx="28.3" ry="28.3" fill="none" stroke="#c4511a" stroke-width="0.9"/>
+<ellipse cx="515.3" cy="134.1" rx="28.3" ry="28.3" fill="none" stroke="#c4511a" stroke-width="0.9"/>
+<ellipse cx="124.7" cy="134.1" rx="28.3" ry="28.3" fill="none" stroke="#c4511a" stroke-width="0.9"/>
+<ellipse cx="506.4" cy="167.5" rx="28.3" ry="28.3" fill="none" stroke="#c4511a" stroke-width="0.9"/>
+<ellipse cx="133.6" cy="167.5" rx="28.3" ry="28.3" fill="none" stroke="#c4511a" stroke-width="0.9"/>
+<ellipse cx="491.8" cy="198.8" rx="28.3" ry="28.3" fill="none" stroke="#c4511a" stroke-width="0.9"/>
+<ellipse cx="148.2" cy="198.8" rx="28.3" ry="28.3" fill="none" stroke="#c4511a" stroke-width="0.9"/>
+<ellipse cx="471.9" cy="227.2" rx="28.3" ry="28.3" fill="none" stroke="#c4511a" stroke-width="0.9"/>
+<ellipse cx="168.1" cy="227.2" rx="28.3" ry="28.3" fill="none" stroke="#c4511a" stroke-width="0.9"/>
+<ellipse cx="447.5" cy="251.6" rx="28.3" ry="28.3" fill="none" stroke="#c4511a" stroke-width="0.9"/>
+<ellipse cx="192.5" cy="251.6" rx="28.3" ry="28.3" fill="none" stroke="#c4511a" stroke-width="0.9"/>
+<ellipse cx="419.2" cy="271.4" rx="28.3" ry="28.3" fill="none" stroke="#c4511a" stroke-width="0.9"/>
+<ellipse cx="220.8" cy="271.4" rx="28.3" ry="28.3" fill="none" stroke="#c4511a" stroke-width="0.9"/>
+<ellipse cx="387.8" cy="286" rx="28.3" ry="28.3" fill="none" stroke="#c4511a" stroke-width="0.9"/>
+<ellipse cx="252.2" cy="286" rx="28.3" ry="28.3" fill="none" stroke="#c4511a" stroke-width="0.9"/>
+<ellipse cx="354.4" cy="295" rx="28.3" ry="28.3" fill="none" stroke="#c4511a" stroke-width="0.9"/>
+<ellipse cx="285.6" cy="295" rx="28.3" ry="28.3" fill="none" stroke="#c4511a" stroke-width="0.9"/>
+<ellipse cx="320" cy="298" rx="28.3" ry="28.3" fill="none" stroke="#c4511a" stroke-width="0.9"/>
+<ellipse cx="460.2" cy="239.9" rx="28.3" ry="28.3" fill="#fbe3d4" stroke="#c4511a" stroke-width="1.6"/>
+<polyline points="320,43 320,349" fill="none" stroke="#66727f" stroke-width="1" stroke-dasharray="12,3,3,3"/>
+<polyline points="320,96.7 320,70.7" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="460.2,96.7 460.2,70.7" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="320,75.7 460.2,75.7" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="460.2,75.7 452.7,73.1 452.7,78.3" fill="#1b64be"/>
+<polygon points="320,75.7 327.6,78.3 327.6,73.1" fill="#1b64be"/>
+<rect x="364.6" y="67.6" width="51" height="16.2" fill="#ffffff"/>
+<text x="390.1" y="79.8" font-size="12" fill="#1b64be" text-anchor="middle">X 0.619</text>
+<polyline points="463.2,268.2 541.3,268.2" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="463.2,99.7 541.3,99.7" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="536.3,268.2 536.3,99.7" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="536.3,99.7 533.7,107.2 538.9,107.2" fill="#1b64be"/>
+<polygon points="536.3,268.2 538.9,260.7 533.7,260.7" fill="#1b64be"/>
+<rect x="504.1" y="175.9" width="64.5" height="16.2" fill="#ffffff"/>
+<text x="536.3" y="188.1" font-size="12" fill="#1b64be" text-anchor="middle">DOC 0.744</text>
+<text x="320" y="19.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="600">Groove and tool positions</text>
+</svg>

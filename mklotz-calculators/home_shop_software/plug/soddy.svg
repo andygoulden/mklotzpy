@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Segoe UI, Arial, sans-serif"><rect width="640" height="400" fill="#ffffff"/>
+<ellipse cx="320" cy="213" rx="173" ry="173" fill="#ffffff" stroke="#c4511a" stroke-width="2"/>
+<polyline points="502.5,85.8 452.5,101.8" fill="none" stroke="#c4511a" stroke-width="1.1"/>
+<polygon points="452.5,101.8 460.5,102 458.9,97" fill="#c4511a"/>
+<text x="506.5" y="89.9" font-size="12" fill="#c4511a" text-anchor="start">outer ø 0.5366</text>
+<ellipse cx="239.6" cy="261.7" rx="79" ry="79" fill="none" stroke="#1f2933" stroke-width="1.6"/>
+<text x="239.6" y="265.9" font-size="12" fill="#1f2933" text-anchor="middle">0.245</text>
+<ellipse cx="398.9" cy="261.7" rx="80.3" ry="80.3" fill="none" stroke="#1f2933" stroke-width="1.6"/>
+<text x="398.9" y="265.9" font-size="12" fill="#1f2933" text-anchor="middle">0.249</text>
+<ellipse cx="317.9" cy="121.6" rx="81.6" ry="81.6" fill="none" stroke="#1f2933" stroke-width="1.6"/>
+<text x="317.9" y="125.7" font-size="12" fill="#1f2933" text-anchor="middle">0.253</text>
+<ellipse cx="318.5" cy="215.6" rx="12.4" ry="12.4" fill="#fbe3d4" stroke="#c4511a" stroke-width="1.6"/>
+<polyline points="148.5,175.6 318.5,215.6" fill="none" stroke="#c4511a" stroke-width="1.1"/>
+<polygon points="318.5,215.6 311.7,211.3 310.5,216.4" fill="#c4511a"/>
+<text x="144.5" y="179.7" font-size="12" fill="#c4511a" text-anchor="end">inner ø 0.0385</text>
+<text x="320" y="19.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="600">Soddy circles</text>
+</svg>

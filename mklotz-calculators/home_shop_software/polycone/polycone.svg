@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Segoe UI, Arial, sans-serif"><rect width="640" height="400" fill="#ffffff"/>
+<polyline points="422.1,332.6 255.3,307.7" fill="none" stroke="#66727f" stroke-width="1" stroke-dasharray="6,4"/>
+<polyline points="255.3,307.7 177.5,361.1" fill="none" stroke="#66727f" stroke-width="1" stroke-dasharray="6,4"/>
+<polygon points="344.3,386 422.1,332.6 299.8,40" fill="#dde5ed" stroke="#1f2933" stroke-width="1.6"/>
+<polygon points="177.5,361.1 344.3,386 299.8,40" fill="#c3d0dc" stroke="#1f2933" stroke-width="1.6"/>
+<polyline points="465.5,346.9 475.5,346.9" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="465.5,40 475.5,40" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="470.5,346.9 470.5,40" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="470.5,40 467.9,47.6 473.1,47.6" fill="#1b64be"/>
+<polygon points="470.5,346.9 473.1,339.3 467.9,339.3" fill="#1b64be"/>
+<rect x="461.8" y="185.3" width="17.4" height="16.2" fill="#ffffff"/>
+<text x="470.5" y="197.6" font-size="12" fill="#1b64be" text-anchor="middle">10</text>
+<polyline points="299.8,40 462.5,40" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<text x="320" y="19.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="600">The finished shape</text>
+</svg>

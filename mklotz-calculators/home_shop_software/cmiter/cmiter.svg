@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Segoe UI, Arial, sans-serif"><rect width="640" height="400" fill="#ffffff"/>
+<polygon points="229.6,320.8 229.6,105.2 14,105.2 14,320.8" fill="#dde5ed" stroke="#1f2933" stroke-width="1.6"/>
+<polygon points="157,248.2 157,177.8 86.6,177.8 86.6,248.2" fill="#ffffff" stroke="#1f2933" stroke-width="1.6"/>
+<polyline points="229.6,320.8 157,248.2" fill="none" stroke="#1f2933" stroke-width="1.6"/>
+<polyline points="229.6,105.2 157,177.8" fill="none" stroke="#1f2933" stroke-width="1.6"/>
+<polyline points="14,105.2 86.6,177.8" fill="none" stroke="#1f2933" stroke-width="1.6"/>
+<polyline points="14,320.8 86.6,248.2" fill="none" stroke="#1f2933" stroke-width="1.6"/>
+<text x="121.8" y="216.8" font-size="11" fill="#66727f" text-anchor="middle">plan view</text>
+<polygon points="410.4,213 626,213 553.4,170.9 483,170.9" fill="#c3d0dc" stroke="#1f2933" stroke-width="1.6"/>
+<polyline points="444.4,213 444.4,212.3 444.4,211.5 444.3,210.8 444.3,210 444.2,209.3 444.1,208.6 444,207.8 443.9,207.1 443.7,206.4 443.6,205.6 443.4,204.9 443.2,204.2 443,203.5 442.8,202.8 442.6,202.1 442.3,201.4 442.1,200.7 441.8,200 441.5,199.3 441.2,198.6 440.9,198 440.5,197.3 440.2,196.6 439.8,196" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="439.8,196 441.3,203.9 445.8,201.3" fill="#1b64be"/>
+<polygon points="444.4,213 446.9,205.4 441.7,205.5" fill="#1b64be"/>
+<text x="478.3" y="198.9" font-size="12" fill="#1b64be" text-anchor="middle">slope 30°</text>
+<text x="518.2" y="232.8" font-size="11" fill="#66727f" text-anchor="middle">side view</text>
+<text x="320" y="19.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="600">Assembled shape</text>
+</svg>

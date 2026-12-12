@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Segoe UI, Arial, sans-serif"><rect width="640" height="400" fill="#ffffff"/>
+<polygon points="14,305.2 626,305.2 626,260.2 452.8,260.2 504.8,170.2 135.2,170.2 187.2,260.2 14,260.2" fill="#dde5ed" stroke="#1f2933" stroke-width="1.6"/>
+<polyline points="187.2,260.2 452.8,260.2" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="452.8,260.2 445.2,257.7 445.2,262.8" fill="#1b64be"/>
+<polygon points="187.2,260.2 194.8,262.8 194.8,257.7" fill="#1b64be"/>
+<rect x="297.8" y="252.2" width="44.3" height="16.2" fill="#ffffff"/>
+<text x="320" y="264.4" font-size="12" fill="#1b64be" text-anchor="middle">1.4755</text>
+<ellipse cx="511.2" cy="226.5" rx="33.8" ry="33.8" fill="#fbe3d4" stroke="#c4511a" stroke-width="1.6"/>
+<ellipse cx="128.8" cy="226.5" rx="33.8" ry="33.8" fill="#fbe3d4" stroke="#c4511a" stroke-width="1.6"/>
+<polyline points="135.2,167.2 135.2,149.2" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="504.8,167.2 504.8,149.2" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="135.2,154.2 504.8,154.2" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="504.8,154.2 497.2,151.7 497.2,156.8" fill="#1b64be"/>
+<polygon points="135.2,154.2 142.8,156.8 142.8,151.7" fill="#1b64be"/>
+<rect x="297.8" y="146.2" width="44.3" height="16.2" fill="#ffffff"/>
+<text x="320" y="158.4" font-size="12" fill="#1b64be" text-anchor="middle">2.0528</text>
+<polyline points="545,226.5 545,120.8" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="95,226.5 95,120.8" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="95,120.8 545,120.8" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="545,120.8 537.4,118.2 537.4,123.3" fill="#1b64be"/>
+<polygon points="95,120.8 102.6,123.3 102.6,118.2" fill="#1b64be"/>
+<rect x="281" y="112.7" width="77.9" height="16.2" fill="#ffffff"/>
+<text x="320" y="124.9" font-size="12" fill="#1b64be" text-anchor="middle">pins 2.5000</text>
+<polyline points="172.2,234.3 171.1,234.9 170,235.7 168.9,236.4 167.9,237.3 166.9,238.1 166,239 165.1,240 164.2,241 163.4,242 162.6,243 161.9,244.1 161.2,245.2 160.6,246.4 160,247.6 159.5,248.8 159,250 158.6,251.2 158.2,252.5 157.9,253.8 157.7,255 157.5,256.3 157.3,257.6 157.2,258.9 157.2,260.2" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="157.2,260.2 160,252.7 154.8,252.6" fill="#1b64be"/>
+<polygon points="172.2,234.3 164.4,236 167.1,240.4" fill="#1b64be"/>
+<text x="145.8" y="240.5" font-size="12" fill="#1b64be" text-anchor="middle">60°</text>
+<text x="320" y="19.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="600">Male dovetail, pins outside</text>
+</svg>

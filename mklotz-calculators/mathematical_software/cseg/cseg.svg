@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Segoe UI, Arial, sans-serif"><rect width="640" height="400" fill="#ffffff"/>
+<polygon points="442.3,90.7 440.2,88.6 438,86.5 435.8,84.4 433.5,82.4 431.2,80.5 428.9,78.6 426.5,76.7 424.1,74.8 421.7,73 419.2,71.3 416.7,69.6 414.2,67.9 411.7,66.3 409.1,64.7 406.5,63.2 403.9,61.7 401.2,60.3 398.5,58.9 395.8,57.5 393.1,56.2 390.4,55 387.6,53.8 384.8,52.6 382,51.5 379.2,50.4 376.3,49.4 373.5,48.5 370.6,47.6 367.7,46.7 364.8,45.9 361.9,45.1 358.9,44.4 356,43.8 353,43.2 350,42.6 347.1,42.1 344.1,41.7 341.1,41.3 338.1,40.9 335.1,40.7 332.1,40.4 329.1,40.2 326,40.1 323,40 320,40 317,40 314,40.1 310.9,40.2 307.9,40.4 304.9,40.7 301.9,40.9 298.9,41.3 295.9,41.7 292.9,42.1 290,42.6 287,43.2 284,43.8 281.1,44.4 278.1,45.1 275.2,45.9 272.3,46.7 269.4,47.6 266.5,48.5 263.7,49.4 260.8,50.4 258,51.5 255.2,52.6 252.4,53.8 249.6,55 246.9,56.2 244.2,57.5 241.5,58.9 238.8,60.3 236.1,61.7 233.5,63.2 230.9,64.7 228.3,66.3 225.8,67.9 223.3,69.6 220.8,71.3 218.3,73 215.9,74.8 213.5,76.7 211.1,78.6 208.8,80.5 206.5,82.4 204.2,84.4 202,86.5 199.8,88.6 197.7,90.7" fill="#dde5ed" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="320" cy="213" rx="173" ry="173" fill="none" stroke="#66727f" stroke-width="1" stroke-dasharray="6,4"/>
+<polyline points="320,213 442.3,90.7" fill="none" stroke="#66727f" stroke-width="1" stroke-dasharray="6,4"/>
+<polyline points="320,213 197.7,90.7" fill="none" stroke="#66727f" stroke-width="1" stroke-dasharray="6,4"/>
+<polyline points="314,213 326,213" fill="none" stroke="#66727f" stroke-width="1"/>
+<polyline points="320,207 320,219" fill="none" stroke="#66727f" stroke-width="1"/>
+<polyline points="344,189 342.4,187.4 340.7,186 338.9,184.7 337,183.6 335,182.5 333,181.6 330.9,180.8 328.8,180.2 326.6,179.7 324.4,179.3 322.2,179.1 320,179 317.8,179.1 315.6,179.3 313.4,179.7 311.2,180.2 309.1,180.8 307,181.6 305,182.5 303,183.6 301.1,184.7 299.3,186 297.6,187.4 296,189" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="296,189 303.3,185.7 299.7,181.9" fill="#1b64be"/>
+<polygon points="344,189 340.3,181.9 336.7,185.7" fill="#1b64be"/>
+<text x="320" y="170" font-size="12" fill="#1b64be" text-anchor="middle">90.00°</text>
+<text x="391.2" y="156" font-size="12" fill="#1f2933" text-anchor="start">r 2.0000</text>
+<polyline points="197.7,93.7 197.7,111.7" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="442.3,93.7 442.3,111.7" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="197.7,106.7 442.3,106.7" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="442.3,106.7 434.8,104.1 434.8,109.3" fill="#1b64be"/>
+<polygon points="197.7,106.7 205.2,109.3 205.2,104.1" fill="#1b64be"/>
+<rect x="277.7" y="98.6" width="84.6" height="16.2" fill="#ffffff"/>
+<text x="320" y="110.8" font-size="12" fill="#1b64be" text-anchor="middle">chord 2.8284</text>
+<polyline points="320,90.7 320,40" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="320,40 317.4,47.6 322.6,47.6" fill="#1b64be"/>
+<polygon points="320,90.7 322.6,83.1 317.4,83.1" fill="#1b64be"/>
+<rect x="274.3" y="57.2" width="91.4" height="16.2" fill="#ffffff"/>
+<text x="320" y="69.5" font-size="12" fill="#1b64be" text-anchor="middle">height 0.5858</text>
+<text x="229.5" y="51" font-size="12" fill="#c4511a" text-anchor="end">arc 3.1416</text>
+<text x="320" y="19.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="600">Segment of a circle</text>
+</svg>

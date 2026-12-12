@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Segoe UI, Arial, sans-serif"><rect width="640" height="400" fill="#ffffff"/>
+<polygon points="147,386 493,386 493,40 147,40" fill="#c3d0dc" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="320" cy="213" rx="122.6" ry="122.6" fill="#dde5ed" stroke="#1b64be" stroke-width="1.4" stroke-dasharray="6,4"/>
+<ellipse cx="456.8" cy="213" rx="10.2" ry="10.2" fill="#ffffff" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="454.6" cy="188.6" rx="10.2" ry="10.2" fill="#ffffff" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="448.1" cy="164.9" rx="10.2" ry="10.2" fill="#ffffff" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="437.5" cy="142.8" rx="10.2" ry="10.2" fill="#ffffff" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="423.1" cy="123" rx="10.2" ry="10.2" fill="#ffffff" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="405.3" cy="106" rx="10.2" ry="10.2" fill="#ffffff" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="384.8" cy="92.5" rx="10.2" ry="10.2" fill="#ffffff" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="362.3" cy="82.9" rx="10.2" ry="10.2" fill="#ffffff" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="338.4" cy="77.4" rx="10.2" ry="10.2" fill="#ffffff" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="313.9" cy="76.3" rx="10.2" ry="10.2" fill="#ffffff" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="289.5" cy="79.6" rx="10.2" ry="10.2" fill="#ffffff" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="266.2" cy="87.2" rx="10.2" ry="10.2" fill="#ffffff" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="244.6" cy="98.8" rx="10.2" ry="10.2" fill="#ffffff" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="225.4" cy="114.1" rx="10.2" ry="10.2" fill="#ffffff" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="209.3" cy="132.6" rx="10.2" ry="10.2" fill="#ffffff" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="196.7" cy="153.6" rx="10.2" ry="10.2" fill="#ffffff" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="188.1" cy="176.6" rx="10.2" ry="10.2" fill="#ffffff" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="183.7" cy="200.7" rx="10.2" ry="10.2" fill="#ffffff" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="183.7" cy="225.3" rx="10.2" ry="10.2" fill="#ffffff" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="188.1" cy="249.4" rx="10.2" ry="10.2" fill="#ffffff" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="196.7" cy="272.4" rx="10.2" ry="10.2" fill="#ffffff" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="209.3" cy="293.4" rx="10.2" ry="10.2" fill="#ffffff" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="225.4" cy="311.9" rx="10.2" ry="10.2" fill="#ffffff" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="244.6" cy="327.2" rx="10.2" ry="10.2" fill="#ffffff" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="266.2" cy="338.8" rx="10.2" ry="10.2" fill="#ffffff" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="289.5" cy="346.4" rx="10.2" ry="10.2" fill="#ffffff" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="313.9" cy="349.7" rx="10.2" ry="10.2" fill="#ffffff" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="338.4" cy="348.6" rx="10.2" ry="10.2" fill="#ffffff" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="362.3" cy="343.1" rx="10.2" ry="10.2" fill="#ffffff" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="384.8" cy="333.5" rx="10.2" ry="10.2" fill="#ffffff" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="405.3" cy="320" rx="10.2" ry="10.2" fill="#ffffff" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="423.1" cy="303" rx="10.2" ry="10.2" fill="#ffffff" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="437.5" cy="283.2" rx="10.2" ry="10.2" fill="#ffffff" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="448.1" cy="261.1" rx="10.2" ry="10.2" fill="#ffffff" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="454.6" cy="237.4" rx="10.2" ry="10.2" fill="#ffffff" stroke="#1f2933" stroke-width="1.6"/>
+<polyline points="197.4,213 442.6,213" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="442.6,213 435,210.4 435,215.6" fill="#1b64be"/>
+<polygon points="197.4,213 205,215.6 205,210.4" fill="#1b64be"/>
+<rect x="277.7" y="204.9" width="84.6" height="16.2" fill="#ffffff"/>
+<text x="320" y="217.1" font-size="12" fill="#1b64be" text-anchor="middle">finished ø 3</text>
+<text x="320" y="19.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="600">Chain-drilled plate</text>
+</svg>

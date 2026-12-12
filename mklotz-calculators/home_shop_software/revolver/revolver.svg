@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Segoe UI, Arial, sans-serif"><rect width="640" height="400" fill="#ffffff"/>
+<ellipse cx="320" cy="213" rx="173" ry="173" fill="none" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="320" cy="213" rx="115.3" ry="115.3" fill="none" stroke="#66727f" stroke-width="1" stroke-dasharray="12,3,3,3"/>
+<ellipse cx="320" cy="97.7" rx="19.2" ry="19.2" fill="#ffffff" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="419.9" cy="155.3" rx="19.2" ry="19.2" fill="#ffffff" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="419.9" cy="270.7" rx="19.2" ry="19.2" fill="#ffffff" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="320" cy="328.3" rx="19.2" ry="19.2" fill="#ffffff" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="220.1" cy="270.7" rx="19.2" ry="19.2" fill="#ffffff" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="220.1" cy="155.3" rx="19.2" ry="19.2" fill="#ffffff" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="320" cy="213" rx="20.8" ry="20.8" fill="#ffffff" stroke="#1f2933" stroke-width="1.6"/>
+<polyline points="147,216 147,386" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="493,216 493,386" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="147,381 493,381" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="493,381 485.4,378.4 485.4,383.6" fill="#1b64be"/>
+<polygon points="147,381 154.6,383.6 154.6,378.4" fill="#1b64be"/>
+<rect x="294.5" y="372.9" width="51" height="16.2" fill="#ffffff"/>
+<text x="320" y="385.1" font-size="12" fill="#1b64be" text-anchor="middle">ø 2.250</text>
+<polyline points="336.6,107.3 403.2,145.7" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="403.2,145.7 398,139.7 395.4,144.2" fill="#1b64be"/>
+<polygon points="336.6,107.3 341.9,113.3 344.5,108.8" fill="#1b64be"/>
+<rect x="357.9" y="118.4" width="24.2" height="16.2" fill="#ffffff"/>
+<text x="369.9" y="130.6" font-size="12" fill="#1b64be" text-anchor="middle">0.5</text>
+<polyline points="320,213 280.6,321.4" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="280.6,321.4 285.6,315.2 280.7,313.4" fill="#1b64be"/>
+<polygon points="320,213 315,219.2 319.8,221" fill="#1b64be"/>
+<rect x="274.8" y="259.1" width="51" height="16.2" fill="#ffffff"/>
+<text x="300.3" y="271.3" font-size="12" fill="#1b64be" text-anchor="middle">R 0.750</text>
+<text x="320" y="19.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="600">Cylinder from above</text>
+</svg>

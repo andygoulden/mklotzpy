@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Segoe UI, Arial, sans-serif"><rect width="640" height="400" fill="#ffffff"/>
+<polyline points="32.3,356 616,356" fill="none" stroke="#e4e8ec" stroke-width="1"/>
+<text x="25.3" y="359.8" font-size="11" fill="#66727f" text-anchor="end">5</text>
+<polyline points="32.3,314.6 616,314.6" fill="none" stroke="#e4e8ec" stroke-width="1"/>
+<text x="25.3" y="318.4" font-size="11" fill="#66727f" text-anchor="end">10</text>
+<polyline points="32.3,273.1 616,273.1" fill="none" stroke="#e4e8ec" stroke-width="1"/>
+<text x="25.3" y="276.9" font-size="11" fill="#66727f" text-anchor="end">15</text>
+<polyline points="32.3,231.7 616,231.7" fill="none" stroke="#e4e8ec" stroke-width="1"/>
+<text x="25.3" y="235.5" font-size="11" fill="#66727f" text-anchor="end">20</text>
+<polyline points="32.3,190.3 616,190.3" fill="none" stroke="#e4e8ec" stroke-width="1"/>
+<text x="25.3" y="194.1" font-size="11" fill="#66727f" text-anchor="end">25</text>
+<polyline points="32.3,148.9 616,148.9" fill="none" stroke="#e4e8ec" stroke-width="1"/>
+<text x="25.3" y="152.7" font-size="11" fill="#66727f" text-anchor="end">30</text>
+<polyline points="32.3,107.4 616,107.4" fill="none" stroke="#e4e8ec" stroke-width="1"/>
+<text x="25.3" y="111.2" font-size="11" fill="#66727f" text-anchor="end">35</text>
+<polyline points="32.3,66 616,66" fill="none" stroke="#e4e8ec" stroke-width="1"/>
+<text x="25.3" y="69.8" font-size="11" fill="#66727f" text-anchor="end">40</text>
+<polyline points="32.3,356 32.3,360" fill="none" stroke="#b8c1ca" stroke-width="1"/>
+<text x="32.3" y="374.2" font-size="11" fill="#66727f" text-anchor="middle">0</text>
+<polyline points="178.2,356 178.2,360" fill="none" stroke="#b8c1ca" stroke-width="1"/>
+<text x="178.2" y="374.2" font-size="11" fill="#66727f" text-anchor="middle">500</text>
+<polyline points="324.2,356 324.2,360" fill="none" stroke="#b8c1ca" stroke-width="1"/>
+<text x="324.2" y="374.2" font-size="11" fill="#66727f" text-anchor="middle">1000</text>
+<polyline points="470.1,356 470.1,360" fill="none" stroke="#b8c1ca" stroke-width="1"/>
+<text x="470.1" y="374.2" font-size="11" fill="#66727f" text-anchor="middle">1500</text>
+<polyline points="616,356 616,360" fill="none" stroke="#b8c1ca" stroke-width="1"/>
+<text x="616" y="374.2" font-size="11" fill="#66727f" text-anchor="middle">2000</text>
+<polyline points="105.3,66 110.4,87.7 115.5,106.7 120.6,123.5 125.7,138.5 130.8,151.9 135.9,164 141,175 146.1,185 151.2,194.1 156.4,202.5 161.5,210.2 166.6,217.3 171.7,223.9 176.8,230 181.9,235.8 187,241.1 192.1,246.1 197.2,250.8 202.3,255.2 207.4,259.3 212.5,263.2 217.6,266.9 222.7,270.4 227.9,273.8 233,276.9 238.1,279.9 243.2,282.7 248.3,285.5 253.4,288 258.5,290.5 263.6,292.9 268.7,295.1 273.8,297.3 278.9,299.4 284,301.4 289.1,303.3 294.2,305.1 299.4,306.9 304.5,308.6 309.6,310.2 314.7,311.8 319.8,313.3 324.9,314.8 330,316.2 335.1,317.6 340.2,318.9 345.3,320.2 350.4,321.4 355.5,322.6 360.6,323.8 365.7,324.9 370.9,326 376,327.1 381.1,328.1 386.2,329.1 391.3,330.1 396.4,331 401.5,331.9 406.6,332.8 411.7,333.7 416.8,334.5 421.9,335.4 427,336.2 432.1,336.9 437.2,337.7 442.4,338.5 447.5,339.2 452.6,339.9 457.7,340.6 462.8,341.3 467.9,341.9 473,342.6 478.1,343.2 483.2,343.8 488.3,344.4 493.4,345 498.5,345.6 503.6,346.1 508.7,346.7 513.9,347.2 519,347.7 524.1,348.3 529.2,348.8 534.3,349.3 539.4,349.7 544.5,350.2 549.6,350.7 554.7,351.1 559.8,351.6 564.9,352 570,352.5 575.1,352.9 580.2,353.3 585.4,353.7 590.5,354.1 595.6,354.5 600.7,354.9 605.8,355.3 610.9,355.6 616,356" fill="none" stroke="#257de0" stroke-width="2"/>
+<ellipse cx="324.2" cy="314.6" rx="4.5" ry="4.5" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<text x="320" y="19.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="600">Torque available from 1.904 hp</text>
+<polyline points="32.3,38 50.3,38" fill="none" stroke="#257de0" stroke-width="3"/>
+<text x="56.3" y="41.8" font-size="11" fill="#1f2933" text-anchor="start">1.904 hp</text>
+<polyline points="121.6,38 139.6,38" fill="none" stroke="#f47230" stroke-width="3"/>
+<text x="145.6" y="41.8" font-size="11" fill="#1f2933" text-anchor="start">your figures</text>
+<text x="32.3" y="59.8" font-size="11" fill="#66727f" text-anchor="start">Torque (ft-lb)</text>
+<text x="324.2" y="391.8" font-size="11" fill="#66727f" text-anchor="middle">Speed (rpm)</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Segoe UI, Arial, sans-serif"><rect width="640" height="400" fill="#ffffff"/>
+<polygon points="548.6,241.7 526.7,228.4 504,216.4 480.8,205.4 457.1,195.7 432.8,187.3 408.2,180.1 383.2,174.2 358,169.6 332.6,166.3 307,164.3 281.3,163.6 255.7,164.3 230.1,166.3 204.6,169.6 179.4,174.2 154.4,180.1 129.8,187.3 105.6,195.7 81.8,205.4 58.6,216.4 36,228.4 14,241.7 39.8,282.1 59.7,270.2 80.1,259.3 101.1,249.4 122.6,240.6 144.5,233 166.7,226.5 189.3,221.2 212.1,217 235,214 258.1,212.2 281.3,211.6 304.5,212.2 327.6,214 350.6,217 373.4,221.2 395.9,226.5 418.2,233 440.1,240.6 461.5,249.4 482.5,259.3 503,270.2 522.8,282.1" fill="#dde5ed" stroke="#1f2933" stroke-width="1.6"/>
+<polygon points="140.6,234.2 422,234.2 422,360.9 140.6,360.9" fill="#fbe3d4" stroke="#c4511a" stroke-width="1.6"/>
+<polygon points="140.6,163.6 422,163.6 422,65.1 140.6,65.1" fill="#fbe3d4" stroke="#c4511a" stroke-width="1.6"/>
+<text x="281.3" y="301.4" font-size="11" fill="#1f2933" text-anchor="middle">anvil</text>
+<text x="281.3" y="118.2" font-size="11" fill="#1f2933" text-anchor="middle">spindle</text>
+<polyline points="422,163.6 576.8,163.6" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="422,234.2 576.8,234.2" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="565.7,234.2 597.7,234.2" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="565.7,163.6 597.7,163.6" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="592.7,234.2 592.7,163.6" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="592.7,163.6 590.1,171.2 595.3,171.2" fill="#1b64be"/>
+<polygon points="592.7,234.2 595.3,226.7 590.1,226.7" fill="#1b64be"/>
+<rect x="550.4" y="190.8" width="84.6" height="16.2" fill="#ffffff"/>
+<text x="592.7" y="203.1" font-size="12" fill="#1b64be" text-anchor="middle">reads 0.0625</text>
+<polyline points="65.9,212.8 91.1,200.5" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="87,255.9 112.1,243.6" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="86.6,202.7 107.6,245.8" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="107.6,245.8 106.6,237.8 102,240.1" fill="#1b64be"/>
+<polygon points="86.6,202.7 87.6,210.6 92.2,208.3" fill="#1b64be"/>
+<text x="121.1" y="216.6" font-size="12" fill="#1b64be" text-anchor="middle">0.0425</text>
+<text x="320" y="19.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="600">Flat anvil inside a tube</text>
+</svg>

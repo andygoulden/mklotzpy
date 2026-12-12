@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Segoe UI, Arial, sans-serif"><rect width="640" height="400" fill="#ffffff"/>
+<polygon points="95.6,46.6 616.9,46.6 616.9,40 95.6,40" fill="#dde5ed" stroke="#66727f" stroke-width="1"/>
+<text x="87.6" y="46.4" font-size="9" fill="#1f2933" text-anchor="end">Zinc</text>
+<text x="622.9" y="46.4" font-size="9" fill="#1f2933" text-anchor="start">17</text>
+<polygon points="95.6,58.3 595.5,58.3 595.5,51.7 95.6,51.7" fill="#dde5ed" stroke="#66727f" stroke-width="1"/>
+<text x="87.6" y="58.1" font-size="9" fill="#1f2933" text-anchor="end">Lead</text>
+<text x="601.5" y="58.1" font-size="9" fill="#1f2933" text-anchor="start">16.3</text>
+<polygon points="95.6,70 554.4,70 554.4,63.4 95.6,63.4" fill="#dde5ed" stroke="#66727f" stroke-width="1"/>
+<text x="87.6" y="69.8" font-size="9" fill="#1f2933" text-anchor="end">Tin</text>
+<text x="560.4" y="69.8" font-size="9" fill="#1f2933" text-anchor="start">14.96</text>
+<polygon points="95.6,81.7 538.4,81.7 538.4,75.1 95.6,75.1" fill="#dde5ed" stroke="#66727f" stroke-width="1"/>
+<text x="87.6" y="81.5" font-size="9" fill="#1f2933" text-anchor="end">Magnesium</text>
+<text x="544.4" y="81.5" font-size="9" fill="#1f2933" text-anchor="start">14.44</text>
+<polygon points="95.6,93.4 477.1,93.4 477.1,86.8 95.6,86.8" fill="#dde5ed" stroke="#66727f" stroke-width="1"/>
+<text x="87.6" y="93.2" font-size="9" fill="#1f2933" text-anchor="end">Aluminum</text>
+<text x="483.1" y="93.2" font-size="9" fill="#1f2933" text-anchor="start">12.44</text>
+<polygon points="95.6,105.1 409.9,105.1 409.9,98.5 95.6,98.5" fill="#dde5ed" stroke="#66727f" stroke-width="1"/>
+<text x="87.6" y="104.9" font-size="9" fill="#1f2933" text-anchor="end">Silver</text>
+<text x="415.9" y="104.9" font-size="9" fill="#1f2933" text-anchor="start">10.25</text>
+<polygon points="95.6,116.8 402.3,116.8 402.3,110.2 95.6,110.2" fill="#dde5ed" stroke="#66727f" stroke-width="1"/>
+<text x="87.6" y="116.6" font-size="9" fill="#1f2933" text-anchor="end">Brass</text>
+<text x="408.3" y="116.6" font-size="9" fill="#1f2933" text-anchor="start">10</text>
+<polygon points="95.6,128.5 402.3,128.5 402.3,121.9 95.6,121.9" fill="#dde5ed" stroke="#66727f" stroke-width="1"/>
+<text x="87.6" y="128.3" font-size="9" fill="#1f2933" text-anchor="end">Bronze</text>
+<text x="408.3" y="128.3" font-size="9" fill="#1f2933" text-anchor="start">10</text>
+<polygon points="95.6,140.2 390,140.2 390,133.6 95.6,133.6" fill="#dde5ed" stroke="#66727f" stroke-width="1"/>
+<text x="87.6" y="140" font-size="9" fill="#1f2933" text-anchor="end">Steel-stainless</text>
+<text x="396" y="140" font-size="9" fill="#1f2933" text-anchor="start">9.6</text>
+<polygon points="95.6,151.9 380.8,151.9 380.8,145.3 95.6,145.3" fill="#dde5ed" stroke="#66727f" stroke-width="1"/>
+<text x="87.6" y="151.7" font-size="9" fill="#1f2933" text-anchor="end">Beryllium-copper</text>
+<text x="386.8" y="151.7" font-size="9" fill="#1f2933" text-anchor="start">9.3</text>
+<polygon points="95.6,163.6 371.6,163.6 371.6,157.1 95.6,157.1" fill="#dde5ed" stroke="#66727f" stroke-width="1"/>
+<text x="87.6" y="163.4" font-size="9" fill="#1f2933" text-anchor="end">Copper</text>
+<text x="377.6" y="163.4" font-size="9" fill="#1f2933" text-anchor="start">9</text>
+<polygon points="95.6,175.3 334.2,175.3 334.2,168.8 95.6,168.8" fill="#dde5ed" stroke="#66727f" stroke-width="1"/>
+<text x="87.6" y="175.1" font-size="9" fill="#1f2933" text-anchor="end">Gold</text>
+<text x="340.2" y="175.1" font-size="9" fill="#1f2933" text-anchor="start">7.78</text>
+<polygon points="95.6,187 310.3,187 310.3,180.5 95.6,180.5" fill="#dde5ed" stroke="#66727f" stroke-width="1"/>
+<text x="87.6" y="186.8" font-size="9" fill="#1f2933" text-anchor="end">Nickel</text>
+<text x="316.3" y="186.8" font-size="9" fill="#1f2933" text-anchor="start">7</text>
+<polygon points="95.6,198.7 305.1,198.7 305.1,192.2 95.6,192.2" fill="#dde5ed" stroke="#66727f" stroke-width="1"/>
+<text x="87.6" y="198.5" font-size="9" fill="#1f2933" text-anchor="end">Cobalt</text>
+<text x="311.1" y="198.5" font-size="9" fill="#1f2933" text-anchor="start">6.83</text>
+<polygon points="95.6,210.4 298.3,210.4 298.3,203.9 95.6,203.9" fill="#dde5ed" stroke="#66727f" stroke-width="1"/>
+<text x="87.6" y="210.3" font-size="9" fill="#1f2933" text-anchor="end">Iron-wrought</text>
+<text x="304.3" y="210.3" font-size="9" fill="#1f2933" text-anchor="start">6.61</text>
+<polygon points="95.6,222.1 296.5,222.1 296.5,215.6 95.6,215.6" fill="#dde5ed" stroke="#66727f" stroke-width="1"/>
+<text x="87.6" y="222" font-size="9" fill="#1f2933" text-anchor="end">Iron-cast</text>
+<text x="302.5" y="222" font-size="9" fill="#1f2933" text-anchor="start">6.55</text>
+<polygon points="95.6,233.8 291.9,233.8 291.9,227.3 95.6,227.3" fill="#dde5ed" stroke="#66727f" stroke-width="1"/>
+<text x="87.6" y="233.7" font-size="9" fill="#1f2933" text-anchor="end">Beryllium</text>
+<text x="297.9" y="233.7" font-size="9" fill="#1f2933" text-anchor="start">6.4</text>
+<polygon points="95.6,245.5 288.8,245.5 288.8,239 95.6,239" fill="#dde5ed" stroke="#66727f" stroke-width="1"/>
+<text x="87.6" y="245.4" font-size="9" fill="#1f2933" text-anchor="end">Steel-carbon</text>
+<text x="294.8" y="245.4" font-size="9" fill="#1f2933" text-anchor="start">6.3</text>
+<polygon points="95.6,257.2 279.6,257.2 279.6,250.7 95.6,250.7" fill="#dde5ed" stroke="#66727f" stroke-width="1"/>
+<text x="87.6" y="257.1" font-size="9" fill="#1f2933" text-anchor="end">Concrete</text>
+<text x="285.6" y="257.1" font-size="9" fill="#1f2933" text-anchor="start">6</text>
+<polygon points="95.6,268.9 249,268.9 249,262.4 95.6,262.4" fill="#dde5ed" stroke="#66727f" stroke-width="1"/>
+<text x="87.6" y="268.8" font-size="9" fill="#1f2933" text-anchor="end">Glass</text>
+<text x="255" y="268.8" font-size="9" fill="#1f2933" text-anchor="start">5</text>
+<polygon points="95.6,280.7 247.7,280.7 247.7,274.1 95.6,274.1" fill="#dde5ed" stroke="#66727f" stroke-width="1"/>
+<text x="87.6" y="280.5" font-size="9" fill="#1f2933" text-anchor="end">Platinum</text>
+<text x="253.7" y="280.5" font-size="9" fill="#1f2933" text-anchor="start">4.96</text>
+<polygon points="95.6,292.4 245.9,292.4 245.9,285.8 95.6,285.8" fill="#dde5ed" stroke="#66727f" stroke-width="1"/>
+<text x="87.6" y="292.2" font-size="9" fill="#1f2933" text-anchor="end">Titanium</text>
+<text x="251.9" y="292.2" font-size="9" fill="#1f2933" text-anchor="start">4.9</text>
+<polygon points="95.6,304.1 242.8,304.1 242.8,297.5 95.6,297.5" fill="#dde5ed" stroke="#66727f" stroke-width="1"/>
+<text x="87.6" y="303.9" font-size="9" fill="#1f2933" text-anchor="end">Vanadium</text>
+<text x="248.8" y="303.9" font-size="9" fill="#1f2933" text-anchor="start">4.8</text>
+<polygon points="95.6,315.8 230.6,315.8 230.6,309.2 95.6,309.2" fill="#dde5ed" stroke="#66727f" stroke-width="1"/>
+<text x="87.6" y="315.6" font-size="9" fill="#1f2933" text-anchor="end">Granite</text>
+<text x="236.6" y="315.6" font-size="9" fill="#1f2933" text-anchor="start">4.4</text>
+<polygon points="95.6,327.5 206.3,327.5 206.3,320.9 95.6,320.9" fill="#dde5ed" stroke="#66727f" stroke-width="1"/>
+<text x="87.6" y="327.3" font-size="9" fill="#1f2933" text-anchor="end">Iridium</text>
+<text x="212.3" y="327.3" font-size="9" fill="#1f2933" text-anchor="start">3.61</text>
+<polygon points="95.6,339.2 187.6,339.2 187.6,332.6 95.6,332.6" fill="#dde5ed" stroke="#66727f" stroke-width="1"/>
+<text x="87.6" y="339" font-size="9" fill="#1f2933" text-anchor="end">Brick</text>
+<text x="193.6" y="339" font-size="9" fill="#1f2933" text-anchor="start">3</text>
+<polygon points="95.6,350.9 181.5,350.9 181.5,344.3 95.6,344.3" fill="#dde5ed" stroke="#66727f" stroke-width="1"/>
+<text x="87.6" y="350.7" font-size="9" fill="#1f2933" text-anchor="end">Pine</text>
+<text x="187.5" y="350.7" font-size="9" fill="#1f2933" text-anchor="start">2.8</text>
+<polygon points="95.6,362.6 168.9,362.6 168.9,356 95.6,356" fill="#dde5ed" stroke="#66727f" stroke-width="1"/>
+<text x="87.6" y="362.4" font-size="9" fill="#1f2933" text-anchor="end">Tungsten</text>
+<text x="174.9" y="362.4" font-size="9" fill="#1f2933" text-anchor="start">2.39</text>
+<polygon points="95.6,374.3 166.2,374.3 166.2,367.7 95.6,367.7" fill="#dde5ed" stroke="#66727f" stroke-width="1"/>
+<text x="87.6" y="374.1" font-size="9" fill="#1f2933" text-anchor="end">Silicon-carbide</text>
+<text x="172.2" y="374.1" font-size="9" fill="#1f2933" text-anchor="start">2.3</text>
+<polygon points="95.6,386 138.6,386 138.6,379.4 95.6,379.4" fill="#dde5ed" stroke="#66727f" stroke-width="1"/>
+<text x="87.6" y="385.8" font-size="9" fill="#1f2933" text-anchor="end">Carbon</text>
+<text x="144.6" y="385.8" font-size="9" fill="#1f2933" text-anchor="start">1.4</text>
+<text x="320" y="19.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="600">Column 2 in sorted order</text>
+</svg>

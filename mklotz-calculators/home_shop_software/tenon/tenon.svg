@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Segoe UI, Arial, sans-serif"><rect width="640" height="400" fill="#ffffff"/>
+<ellipse cx="320" cy="202" rx="162" ry="162" fill="#c3d0dc" stroke="#1f2933" stroke-width="1.6"/>
+<polygon points="272.4,136.5 243,227 320,283 397,227 367.6,136.5" fill="#dde5ed" stroke="#1f2933" stroke-width="1.6"/>
+<polyline points="117.5,136.5 522.5,136.5" fill="none" stroke="#c4511a" stroke-width="1.2" stroke-dasharray="6,4"/>
+<polyline points="320,40 514.4,40" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="506.3,136.5 506.3,40" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="506.3,40 503.7,47.6 508.9,47.6" fill="#1b64be"/>
+<polygon points="506.3,136.5 508.9,128.9 503.7,128.9" fill="#1b64be"/>
+<rect x="470.7" y="80.1" width="71.2" height="16.2" fill="#ffffff"/>
+<text x="506.3" y="92.4" font-size="12" fill="#1b64be" text-anchor="middle">cut 0.1489</text>
+<polyline points="239,342.3 401,61.7" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="401,61.7 395,67 399.5,69.6" fill="#1b64be"/>
+<polygon points="239,342.3 245,337 240.5,334.4" fill="#1b64be"/>
+<rect x="301.2" y="193.9" width="37.6" height="16.2" fill="#ffffff"/>
+<text x="320" y="206.1" font-size="12" fill="#1b64be" text-anchor="middle">ø 0.5</text>
+<text x="320" y="19.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="600">End view of tenon</text>
+<text x="320" y="392.3" font-size="11" fill="#66727f" text-anchor="middle">Index 72° between cuts</text>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Segoe UI, Arial, sans-serif"><rect width="640" height="400" fill="#ffffff"/>
+<ellipse cx="165.5" cy="220.4" rx="77.3" ry="77.3" fill="#dde5ed" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="165.5" cy="220.4" rx="9.7" ry="9.7" fill="#ffffff" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="397.3" cy="220.4" rx="154.5" ry="154.5" fill="#c3d0dc" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="397.3" cy="220.4" rx="12.4" ry="12.4" fill="#ffffff" stroke="#1f2933" stroke-width="1.6"/>
+<text x="165.5" y="138.3" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="600">24T</text>
+<text x="397.3" y="389" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="600">48T</text>
+<text x="165.5" y="312" font-size="11" fill="#66727f" text-anchor="middle">input</text>
+<text x="165.5" y="326.9" font-size="11" fill="#66727f" text-anchor="middle">(driver)</text>
+<text x="397.3" y="44.2" font-size="11" fill="#66727f" text-anchor="middle">output</text>
+<text x="397.3" y="59.1" font-size="11" fill="#66727f" text-anchor="middle">(driven)</text>
+<polyline points="56,220.4 584,220.4" fill="none" stroke="#66727f" stroke-width="1" stroke-dasharray="12,3,3,3"/>
+<text x="320" y="19.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="600">Best train</text>
+</svg>

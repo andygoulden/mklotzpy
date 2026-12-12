@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Segoe UI, Arial, sans-serif"><rect width="640" height="400" fill="#ffffff"/>
+<polygon points="42.2,283.6 49.4,287.2 56.7,290.4 64.3,293 72,295.3 79.8,297 87.8,298.2 95.7,299 103.8,299.2 111.8,299 119.7,298.2 127.7,297 135.5,295.3 143.2,293 150.8,290.4 158.1,287.2 165.3,283.6 165.3,283.6 172.5,287.2 179.9,290.4 187.4,293 195.1,295.3 203,297 210.9,298.2 218.9,299 226.9,299.2 234.9,299 242.9,298.2 250.8,297 258.6,295.3 266.3,293 273.9,290.4 281.3,287.2 288.4,283.6 288.4,283.6 295.6,287.2 303,290.4 310.5,293 318.2,295.3 326.1,297 334,298.2 342,299 350,299.2 358,299 366,298.2 373.9,297 381.7,295.3 389.4,293 397,290.4 404.4,287.2 411.5,283.6 411.5,283.6 418.7,287.2 426.1,290.4 433.6,293 441.3,295.3 449.2,297 457.1,298.2 465.1,299 473.1,299.2 481.1,299 489.1,298.2 497,297 504.8,295.3 512.5,293 520.1,290.4 527.5,287.2 534.6,283.6 534.6,364 42.2,364" fill="#dde5ed" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="226.9" cy="169.6" rx="129.6" ry="129.6" fill="#fbe3d4" stroke="#c4511a" stroke-width="1.4"/>
+<polyline points="220.9,169.6 232.9,169.6" fill="none" stroke="#66727f" stroke-width="1"/>
+<polyline points="226.9,163.6 226.9,175.6" fill="none" stroke="#66727f" stroke-width="1"/>
+<ellipse cx="350" cy="169.6" rx="129.6" ry="129.6" fill="none" stroke="#c4511a" stroke-width="1.4" stroke-dasharray="6,4"/>
+<polyline points="344,169.6 356,169.6" fill="none" stroke="#66727f" stroke-width="1"/>
+<polyline points="350,163.6 350,175.6" fill="none" stroke="#66727f" stroke-width="1"/>
+<polyline points="226.9,166.6 226.9,152.6" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="350,166.6 350,152.6" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="226.9,157.6 350,157.6" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="350,157.6 342.4,155 342.4,160.2" fill="#1b64be"/>
+<polygon points="226.9,157.6 234.4,160.2 234.4,155" fill="#1b64be"/>
+<rect x="249.5" y="149.5" width="77.9" height="16.2" fill="#ffffff"/>
+<text x="288.4" y="161.7" font-size="12" fill="#1b64be" text-anchor="middle">step 0.0316</text>
+<polyline points="550.6,299.2 566.6,299.2" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="550.6,283.6 566.6,283.6" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="561.6,317.2 561.6,299.2" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="561.6,299.2 559,306.8 564.2,306.8" fill="#1b64be"/>
+<polyline points="561.6,265.6 561.6,283.6" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="561.6,283.6 564.2,276.1 559,276.1" fill="#1b64be"/>
+<text x="600.2" y="295.6" font-size="12" fill="#1b64be" text-anchor="middle">cusp 0.001</text>
+<polyline points="226.9,169.6 114.6,104.8" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="114.6,104.8 119.9,110.8 122.5,106.3" fill="#1b64be"/>
+<polygon points="226.9,169.6 221.6,163.6 219,168.1" fill="#1b64be"/>
+<rect x="145.2" y="129.1" width="51" height="16.2" fill="#ffffff"/>
+<text x="170.7" y="141.3" font-size="12" fill="#1b64be" text-anchor="middle">R 0.125</text>
+<text x="320" y="19.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="600">Cusps left by a ball cutter</text>
+<text x="320" y="392.3" font-size="11" fill="#66727f" text-anchor="middle">Cusp height exaggerated for clarity</text>
+</svg>

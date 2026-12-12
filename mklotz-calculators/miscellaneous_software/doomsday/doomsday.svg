@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Segoe UI, Arial, sans-serif"><rect width="640" height="400" fill="#ffffff"/>
+<text x="137.2" y="45.2" font-size="12" fill="#66727f" text-anchor="middle">Sun</text>
+<text x="198.2" y="45.2" font-size="12" fill="#1b64be" text-anchor="middle">Mon</text>
+<text x="259.1" y="45.2" font-size="12" fill="#1b64be" text-anchor="middle">Tue</text>
+<text x="320" y="45.2" font-size="12" fill="#1b64be" text-anchor="middle">Wed</text>
+<text x="380.9" y="45.2" font-size="12" fill="#1b64be" text-anchor="middle">Thu</text>
+<text x="441.8" y="45.2" font-size="12" fill="#1b64be" text-anchor="middle">Fri</text>
+<text x="502.8" y="45.2" font-size="12" fill="#66727f" text-anchor="middle">Sat</text>
+<polygon points="170.1,120.3 226.2,120.3 226.2,71.6 170.1,71.6" fill="#ffffff" stroke="#e4e8ec" stroke-width="1"/>
+<text x="198.2" y="100.8" font-size="14" fill="#1f2933" text-anchor="middle">1</text>
+<polygon points="231.1,120.3 287.1,120.3 287.1,71.6 231.1,71.6" fill="#ffffff" stroke="#e4e8ec" stroke-width="1"/>
+<text x="259.1" y="100.8" font-size="14" fill="#1f2933" text-anchor="middle">2</text>
+<polygon points="292,120.3 348,120.3 348,71.6 292,71.6" fill="#ffffff" stroke="#e4e8ec" stroke-width="1"/>
+<text x="320" y="100.8" font-size="14" fill="#1f2933" text-anchor="middle">3</text>
+<polygon points="352.9,120.3 408.9,120.3 408.9,71.6 352.9,71.6" fill="#ffffff" stroke="#e4e8ec" stroke-width="1"/>
+<text x="380.9" y="100.8" font-size="14" fill="#1f2933" text-anchor="middle">4</text>
+<polygon points="413.8,120.3 469.9,120.3 469.9,71.6 413.8,71.6" fill="#ffffff" stroke="#e4e8ec" stroke-width="1"/>
+<text x="441.8" y="100.8" font-size="14" fill="#c4511a" text-anchor="middle">5</text>
+<polygon points="474.7,120.3 530.8,120.3 530.8,71.6 474.7,71.6" fill="#ffffff" stroke="#e4e8ec" stroke-width="1"/>
+<text x="502.8" y="100.8" font-size="14" fill="#1f2933" text-anchor="middle">6</text>
+<polygon points="109.2,181.2 165.3,181.2 165.3,132.5 109.2,132.5" fill="#fbe3d4" stroke="#c4511a" stroke-width="2"/>
+<text x="137.2" y="161.7" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="600">7</text>
+<polygon points="170.1,181.2 226.2,181.2 226.2,132.5 170.1,132.5" fill="#ffffff" stroke="#e4e8ec" stroke-width="1"/>
+<text x="198.2" y="161.7" font-size="14" fill="#1f2933" text-anchor="middle">8</text>
+<polygon points="231.1,181.2 287.1,181.2 287.1,132.5 231.1,132.5" fill="#ffffff" stroke="#e4e8ec" stroke-width="1"/>
+<text x="259.1" y="161.7" font-size="14" fill="#1f2933" text-anchor="middle">9</text>
+<polygon points="292,181.2 348,181.2 348,132.5 292,132.5" fill="#ffffff" stroke="#e4e8ec" stroke-width="1"/>
+<text x="320" y="161.7" font-size="14" fill="#1f2933" text-anchor="middle">10</text>
+<polygon points="352.9,181.2 408.9,181.2 408.9,132.5 352.9,132.5" fill="#ffffff" stroke="#e4e8ec" stroke-width="1"/>
+<text x="380.9" y="161.7" font-size="14" fill="#1f2933" text-anchor="middle">11</text>
+<polygon points="413.8,181.2 469.9,181.2 469.9,132.5 413.8,132.5" fill="#ffffff" stroke="#e4e8ec" stroke-width="1"/>
+<text x="441.8" y="161.7" font-size="14" fill="#c4511a" text-anchor="middle" font-weight="600">12</text>
+<polygon points="474.7,181.2 530.8,181.2 530.8,132.5 474.7,132.5" fill="#ffffff" stroke="#e4e8ec" stroke-width="1"/>
+<text x="502.8" y="161.7" font-size="14" fill="#1f2933" text-anchor="middle">13</text>
+<polygon points="109.2,242.2 165.3,242.2 165.3,193.4 109.2,193.4" fill="#ffffff" stroke="#e4e8ec" stroke-width="1"/>
+<text x="137.2" y="222.6" font-size="14" fill="#1f2933" text-anchor="middle">14</text>
+<polygon points="170.1,242.2 226.2,242.2 226.2,193.4 170.1,193.4" fill="#ffffff" stroke="#e4e8ec" stroke-width="1"/>
+<text x="198.2" y="222.6" font-size="14" fill="#1f2933" text-anchor="middle">15</text>
+<polygon points="231.1,242.2 287.1,242.2 287.1,193.4 231.1,193.4" fill="#ffffff" stroke="#e4e8ec" stroke-width="1"/>
+<text x="259.1" y="222.6" font-size="14" fill="#1f2933" text-anchor="middle">16</text>
+<polygon points="292,242.2 348,242.2 348,193.4 292,193.4" fill="#ffffff" stroke="#e4e8ec" stroke-width="1"/>
+<text x="320" y="222.6" font-size="14" fill="#1f2933" text-anchor="middle">17</text>
+<polygon points="352.9,242.2 408.9,242.2 408.9,193.4 352.9,193.4" fill="#ffffff" stroke="#e4e8ec" stroke-width="1"/>
+<text x="380.9" y="222.6" font-size="14" fill="#1f2933" text-anchor="middle">18</text>
+<polygon points="413.8,242.2 469.9,242.2 469.9,193.4 413.8,193.4" fill="#ffffff" stroke="#e4e8ec" stroke-width="1"/>
+<text x="441.8" y="222.6" font-size="14" fill="#c4511a" text-anchor="middle">19</text>
+<polygon points="474.7,242.2 530.8,242.2 530.8,193.4 474.7,193.4" fill="#ffffff" stroke="#e4e8ec" stroke-width="1"/>
+<text x="502.8" y="222.6" font-size="14" fill="#1f2933" text-anchor="middle">20</text>
+<polygon points="109.2,303.1 165.3,303.1 165.3,254.3 109.2,254.3" fill="#ffffff" stroke="#e4e8ec" stroke-width="1"/>
+<text x="137.2" y="283.5" font-size="14" fill="#1f2933" text-anchor="middle">21</text>
+<polygon points="170.1,303.1 226.2,303.1 226.2,254.3 170.1,254.3" fill="#ffffff" stroke="#e4e8ec" stroke-width="1"/>
+<text x="198.2" y="283.5" font-size="14" fill="#1f2933" text-anchor="middle">22</text>
+<polygon points="231.1,303.1 287.1,303.1 287.1,254.3 231.1,254.3" fill="#ffffff" stroke="#e4e8ec" stroke-width="1"/>
+<text x="259.1" y="283.5" font-size="14" fill="#1f2933" text-anchor="middle">23</text>
+<polygon points="292,303.1 348,303.1 348,254.3 292,254.3" fill="#ffffff" stroke="#e4e8ec" stroke-width="1"/>
+<text x="320" y="283.5" font-size="14" fill="#1f2933" text-anchor="middle">24</text>
+<polygon points="352.9,303.1 408.9,303.1 408.9,254.3 352.9,254.3" fill="#ffffff" stroke="#e4e8ec" stroke-width="1"/>
+<text x="380.9" y="283.5" font-size="14" fill="#1f2933" text-anchor="middle">25</text>
+<polygon points="413.8,303.1 469.9,303.1 469.9,254.3 413.8,254.3" fill="#ffffff" stroke="#e4e8ec" stroke-width="1"/>
+<text x="441.8" y="283.5" font-size="14" fill="#c4511a" text-anchor="middle">26</text>
+<polygon points="474.7,303.1 530.8,303.1 530.8,254.3 474.7,254.3" fill="#ffffff" stroke="#e4e8ec" stroke-width="1"/>
+<text x="502.8" y="283.5" font-size="14" fill="#1f2933" text-anchor="middle">27</text>
+<polygon points="109.2,364 165.3,364 165.3,315.3 109.2,315.3" fill="#ffffff" stroke="#e4e8ec" stroke-width="1"/>
+<text x="137.2" y="344.5" font-size="14" fill="#1f2933" text-anchor="middle">28</text>
+<polygon points="170.1,364 226.2,364 226.2,315.3 170.1,315.3" fill="#ffffff" stroke="#e4e8ec" stroke-width="1"/>
+<text x="198.2" y="344.5" font-size="14" fill="#1f2933" text-anchor="middle">29</text>
+<polygon points="231.1,364 287.1,364 287.1,315.3 231.1,315.3" fill="#ffffff" stroke="#e4e8ec" stroke-width="1"/>
+<text x="259.1" y="344.5" font-size="14" fill="#1f2933" text-anchor="middle">30</text>
+<polygon points="292,364 348,364 348,315.3 292,315.3" fill="#ffffff" stroke="#e4e8ec" stroke-width="1"/>
+<text x="320" y="344.5" font-size="14" fill="#1f2933" text-anchor="middle">31</text>
+<text x="320" y="19.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="600">December 1941</text>
+<text x="320" y="392.3" font-size="11" fill="#66727f" text-anchor="middle">Doomsdays (Fridays) are in colour; the one to remember is the 12th</text>
+</svg>

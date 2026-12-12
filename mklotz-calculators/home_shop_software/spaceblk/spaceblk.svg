@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Segoe UI, Arial, sans-serif"><rect width="640" height="400" fill="#ffffff"/>
+<polygon points="250.8,386 389.2,386 389.2,40 250.8,40" fill="#c3d0dc" stroke="#1f2933" stroke-width="1.6"/>
+<text x="399.2" y="216.8" font-size="11" fill="#1f2933" text-anchor="start">0.104</text>
+<polyline points="247.8,386 229.8,386" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="247.8,40 229.8,40" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="234.8,386 234.8,40" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="234.8,40 232.2,47.6 237.4,47.6" fill="#1b64be"/>
+<polygon points="234.8,386 237.4,378.4 232.2,378.4" fill="#1b64be"/>
+<rect x="212.6" y="204.9" width="44.3" height="16.2" fill="#ffffff"/>
+<text x="234.8" y="217.1" font-size="12" fill="#1b64be" text-anchor="middle">0.1040</text>
+<text x="320" y="19.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="600">The stack</text>
+</svg>

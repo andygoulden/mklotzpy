@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Segoe UI, Arial, sans-serif"><rect width="640" height="400" fill="#ffffff"/>
+<polygon points="137.8,364 502.2,364 502.2,40 137.8,40" fill="#dde5ed" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="320" cy="202" rx="101.2" ry="101.2" fill="#ffffff" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="320" cy="202" rx="99.2" ry="99.2" fill="#c3d0dc" stroke="#1f2933" stroke-width="1.6"/>
+<polyline points="314,202 326,202" fill="none" stroke="#66727f" stroke-width="1"/>
+<polyline points="320,196 320,208" fill="none" stroke="#66727f" stroke-width="1"/>
+<polyline points="122.3,121.4 232.3,151.4" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="232.3,151.4 225.7,146.9 224.3,151.9" fill="#1b64be"/>
+<text x="118.3" y="125.5" font-size="12" fill="#1b64be" text-anchor="end">hole ø 1.00000</text>
+<polyline points="515.9,291.6 405.9,251.6" fill="none" stroke="#c4511a" stroke-width="1.1"/>
+<polygon points="405.9,251.6 412.2,256.6 413.9,251.8" fill="#c4511a"/>
+<text x="519.9" y="295.8" font-size="12" fill="#c4511a" text-anchor="start">shaft ø 0.99950</text>
+<text x="320" y="19.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="600">Shaft in hole</text>
+<text x="320" y="392.3" font-size="11" fill="#66727f" text-anchor="middle">Difference in size greatly exaggerated</text>
+</svg>

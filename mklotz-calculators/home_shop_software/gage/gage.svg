@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Segoe UI, Arial, sans-serif"><rect width="640" height="400" fill="#ffffff"/>
+<ellipse cx="53.9" cy="213" rx="39.9" ry="39.9" fill="#dde5ed" stroke="#1f2933" stroke-width="1.6"/>
+<text x="53.9" y="271" font-size="12" fill="#1f2933" text-anchor="middle">6</text>
+<ellipse cx="146.7" cy="213" rx="35.5" ry="35.5" fill="#dde5ed" stroke="#1f2933" stroke-width="1.6"/>
+<text x="146.7" y="271" font-size="12" fill="#1f2933" text-anchor="middle">7</text>
+<ellipse cx="231.4" cy="213" rx="31.6" ry="31.6" fill="#dde5ed" stroke="#1f2933" stroke-width="1.6"/>
+<text x="231.4" y="271" font-size="12" fill="#1f2933" text-anchor="middle">8</text>
+<ellipse cx="308.7" cy="213" rx="28.1" ry="28.1" fill="#dde5ed" stroke="#1f2933" stroke-width="1.6"/>
+<text x="308.7" y="271" font-size="12" fill="#1f2933" text-anchor="middle">9</text>
+<ellipse cx="379.4" cy="213" rx="25.1" ry="25.1" fill="#fbe3d4" stroke="#c4511a" stroke-width="1.6"/>
+<text x="379.4" y="271" font-size="12" fill="#c4511a" text-anchor="middle" font-weight="600">10</text>
+<ellipse cx="444.4" cy="213" rx="22.3" ry="22.3" fill="#dde5ed" stroke="#1f2933" stroke-width="1.6"/>
+<text x="444.4" y="271" font-size="12" fill="#1f2933" text-anchor="middle">11</text>
+<ellipse cx="504.1" cy="213" rx="19.9" ry="19.9" fill="#dde5ed" stroke="#1f2933" stroke-width="1.6"/>
+<text x="504.1" y="271" font-size="12" fill="#1f2933" text-anchor="middle">12</text>
+<ellipse cx="559.2" cy="213" rx="17.7" ry="17.7" fill="#dde5ed" stroke="#1f2933" stroke-width="1.6"/>
+<text x="559.2" y="271" font-size="12" fill="#1f2933" text-anchor="middle">13</text>
+<ellipse cx="610.2" cy="213" rx="15.8" ry="15.8" fill="#dde5ed" stroke="#1f2933" stroke-width="1.6"/>
+<text x="610.2" y="271" font-size="12" fill="#1f2933" text-anchor="middle">14</text>
+<text x="320" y="19.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="600">Gauge sizes to scale</text>
+</svg>

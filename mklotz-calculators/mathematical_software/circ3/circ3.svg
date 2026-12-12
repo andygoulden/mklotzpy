@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Segoe UI, Arial, sans-serif"><rect width="640" height="400" fill="#ffffff"/>
+<ellipse cx="320" cy="221.6" rx="164.4" ry="164.4" fill="none" stroke="#66727f" stroke-width="1.2" stroke-dasharray="6,4"/>
+<polygon points="195.4,114.2 444.6,114.2 320,57.1" fill="#dde5ed" stroke="#1f2933" stroke-width="1.6"/>
+<polyline points="195.4,117.2 195.4,133.2" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="444.6,117.2 444.6,133.2" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="195.4,128.2 444.6,128.2" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="444.6,128.2 437,125.6 437,130.8" fill="#1b64be"/>
+<polygon points="195.4,128.2 203,130.8 203,125.6" fill="#1b64be"/>
+<rect x="314.6" y="120.1" width="10.7" height="16.2" fill="#ffffff"/>
+<text x="320" y="132.3" font-size="12" fill="#1b64be" text-anchor="middle">2</text>
+<polyline points="194.2,111.5 187.5,96.9" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="318.8,54.4 312.1,39.8" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="189.6,101.5 314.2,44.4" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="314.2,44.4 306.2,45.2 308.4,49.9" fill="#1b64be"/>
+<polygon points="189.6,101.5 197.6,100.7 195.4,95.9" fill="#1b64be"/>
+<rect x="239.8" y="64.8" width="24.2" height="16.2" fill="#ffffff"/>
+<text x="251.9" y="77.1" font-size="12" fill="#1b64be" text-anchor="middle">1.1</text>
+<polyline points="445.8,111.5 452.5,96.9" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="321.2,54.4 327.9,39.8" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="450.4,101.5 325.8,44.4" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="325.8,44.4 331.6,49.9 333.8,45.2" fill="#1b64be"/>
+<polygon points="450.4,101.5 444.6,95.9 442.4,100.7" fill="#1b64be"/>
+<rect x="376" y="64.8" width="24.2" height="16.2" fill="#ffffff"/>
+<text x="388.1" y="77.1" font-size="12" fill="#1b64be" text-anchor="middle">1.1</text>
+<ellipse cx="195.4" cy="114.2" rx="4" ry="4" fill="#c4511a" stroke="#ffffff" stroke-width="1.5"/>
+<text x="183.3" y="107.9" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="600">1</text>
+<ellipse cx="444.6" cy="114.2" rx="4" ry="4" fill="#c4511a" stroke="#ffffff" stroke-width="1.5"/>
+<text x="456.7" y="107.9" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="600">2</text>
+<ellipse cx="320" cy="57.1" rx="4" ry="4" fill="#c4511a" stroke="#ffffff" stroke-width="1.5"/>
+<text x="320" y="45.2" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="600">3</text>
+<polyline points="314,221.5 326,221.5" fill="none" stroke="#66727f" stroke-width="1"/>
+<polyline points="320,215.5 320,227.5" fill="none" stroke="#66727f" stroke-width="1"/>
+<text x="320" y="19.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="600">Circle through the points</text>
+</svg>

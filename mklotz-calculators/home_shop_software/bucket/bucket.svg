@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Segoe UI, Arial, sans-serif"><rect width="640" height="400" fill="#ffffff"/>
+<polygon points="242.8,366.9 397.2,366.9 423,59.1 217,59.1" fill="#cfe6fb" stroke="#1f2933" stroke-width="1.6"/>
+<polyline points="234.8,271.6 405.2,271.6" fill="none" stroke="#1b64be" stroke-width="1" stroke-dasharray="6,4"/>
+<text x="413.2" y="275.8" font-size="12" fill="#1b64be" text-anchor="start">1/4  →  1.857</text>
+<polyline points="228.1,191.4 411.9,191.4" fill="none" stroke="#1b64be" stroke-width="1" stroke-dasharray="6,4"/>
+<text x="419.9" y="195.6" font-size="12" fill="#1b64be" text-anchor="start">2/4  →  3.420</text>
+<polyline points="222.3,121.5 417.7,121.5" fill="none" stroke="#1b64be" stroke-width="1" stroke-dasharray="6,4"/>
+<text x="425.7" y="125.7" font-size="12" fill="#1b64be" text-anchor="start">3/4  →  4.783</text>
+<polyline points="217,59.1 423,59.1" fill="none" stroke="#1b64be" stroke-width="1" stroke-dasharray="6,4"/>
+<text x="431" y="63.2" font-size="12" fill="#1b64be" text-anchor="start">4/4  →  6.000</text>
+<polyline points="217,56.1 217,36.1" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="423,56.1 423,36.1" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="217,41.1 423,41.1" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="423,41.1 415.4,38.5 415.4,43.7" fill="#1b64be"/>
+<polygon points="217,41.1 224.6,43.7 224.6,38.5" fill="#1b64be"/>
+<rect x="307.9" y="33" width="24.2" height="16.2" fill="#ffffff"/>
+<text x="320" y="45.2" font-size="12" fill="#1b64be" text-anchor="middle">ø 4</text>
+<polyline points="242.8,369.9 242.8,389.9" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="397.2,369.9 397.2,389.9" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="242.8,384.9 397.2,384.9" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="397.2,384.9 389.7,382.3 389.7,387.5" fill="#1b64be"/>
+<polygon points="242.8,384.9 250.3,387.5 250.3,382.3" fill="#1b64be"/>
+<rect x="307.9" y="376.8" width="24.2" height="16.2" fill="#ffffff"/>
+<text x="320" y="389" font-size="12" fill="#1b64be" text-anchor="middle">ø 3</text>
+<polyline points="239.8,367.2 215.9,369.2" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="214.1,59.4 190.1,61.4" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="220.9,368.7 195.1,60.9" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="195.1,60.9 193.2,68.7 198.3,68.3" fill="#1b64be"/>
+<polygon points="220.9,368.7 222.8,361 217.6,361.4" fill="#1b64be"/>
+<rect x="182.5" y="206.7" width="51" height="16.2" fill="#ffffff"/>
+<text x="208" y="219" font-size="12" fill="#1b64be" text-anchor="middle">slant 6</text>
+<text x="320" y="19.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="600">Marks on the side of the bucket</text>
+</svg>

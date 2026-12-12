@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Segoe UI, Arial, sans-serif"><rect width="640" height="400" fill="#ffffff"/>
+<polygon points="43.2,143.8 596.8,143.8 596.8,386 43.2,386" fill="#dde5ed" stroke="#1f2933" stroke-width="1.6"/>
+<polygon points="254.3,74.6 233.5,91.9 254.3,109.2 233.5,126.5 254.3,143.8 233.5,161.1 254.3,178.4 233.5,195.7 254.3,213 233.5,230.3 254.3,247.6 233.5,264.9 254.3,282.2 385.7,282.2 406.5,264.9 385.7,247.6 406.5,230.3 385.7,213 406.5,195.7 385.7,178.4 406.5,161.1 385.7,143.8 406.5,126.5 385.7,109.2 406.5,91.9 385.7,74.6" fill="#fbe3d4" stroke="#c4511a" stroke-width="1"/>
+<polyline points="320,40 320,316.8" fill="none" stroke="#66727f" stroke-width="1" stroke-dasharray="12,3,3,3"/>
+<polyline points="406.5,275 553.5,275" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="536.2,275 536.2,143.8" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="536.2,143.8 533.7,151.4 538.8,151.4" fill="#1b64be"/>
+<polygon points="536.2,275 538.8,267.4 533.7,267.4" fill="#1b64be"/>
+<rect x="504" y="201.3" width="64.5" height="16.2" fill="#ffffff"/>
+<text x="536.2" y="213.5" font-size="12" fill="#1b64be" text-anchor="middle">0.1896 in</text>
+<polyline points="233.5,71.6 233.5,57.6" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="406.5,71.6 406.5,57.6" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="233.5,62.6 406.5,62.6" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="406.5,62.6 398.9,60 398.9,65.2" fill="#1b64be"/>
+<polygon points="233.5,62.6 241.1,65.2 241.1,60" fill="#1b64be"/>
+<rect x="297.8" y="54.5" width="44.3" height="16.2" fill="#ffffff"/>
+<text x="320" y="66.7" font-size="12" fill="#1b64be" text-anchor="middle">ø 0.25</text>
+<text x="320" y="19.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="600">Screw in a tapped hole</text>
+</svg>

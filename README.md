@@ -36,9 +36,17 @@ This will bring up a DOS shell running the script. Many of the utilities, like 3
 
 Many of the utilities also have a help file (with the extension .TXT), with some instructions from Marv on how to use them.
 
-### Python
+### Python, with windows and drawings
 
-For each utility for which I've written a Python conversion, simply run the .py file using the Python interpreter. For example:
+The [mklotz-calculators](mklotz-calculators) folder has a Python version of every utility, with diagrams and a page of notes for each. They need Python 3.10 or later and nothing else. To open them all in one window:
+
+`python3 mklotz-calculators/calculators.py`
+
+Each one also runs on its own, in a window or in the terminal, and there is a script to build a single Windows .EXE. See [its README](mklotz-calculators/README.md), which also lists where the answers differ from Marv's originals, or go straight to the [list of calculators](mklotz-calculators/index.md).
+
+### Python, terminal only
+
+The `mklotzpy` folder has direct conversions of a few of the utilities. Simply run the .py file using the Python interpreter. For example:
 
 `python3 3wire.py`
 

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Segoe UI, Arial, sans-serif"><rect width="640" height="400" fill="#ffffff"/>
+<polygon points="366.1,184.1 377.2,184.1 377.2,48.2 366.1,48.2" fill="#dde5ed" stroke="#1f2933" stroke-width="1.6"/>
+<polygon points="273.9,184.1 262.8,184.1 262.8,48.2 273.9,48.2" fill="#dde5ed" stroke="#1f2933" stroke-width="1.6"/>
+<polygon points="273.9,117.4 366.1,117.4 366.1,62.1 273.9,62.1" fill="#c3d0dc" stroke="#1f2933" stroke-width="1.6"/>
+<polyline points="320,386 320,40" fill="none" stroke="#66727f" stroke-width="1" stroke-dasharray="12,3,3,3"/>
+<ellipse cx="320" cy="322.4" rx="55.3" ry="55.3" fill="none" stroke="#66727f" stroke-width="1" stroke-dasharray="6,4"/>
+<polyline points="320,322.4 373.7,309" fill="none" stroke="#1f2933" stroke-width="4"/>
+<polyline points="373.7,309 320,94.3" fill="none" stroke="#c4511a" stroke-width="3"/>
+<ellipse cx="320" cy="322.4" rx="5" ry="5" fill="#1f2933" stroke="#ffffff" stroke-width="1.5"/>
+<ellipse cx="373.7" cy="309" rx="5" ry="5" fill="#1f2933" stroke="#ffffff" stroke-width="1.5"/>
+<ellipse cx="320" cy="94.3" rx="5" ry="5" fill="#1f2933" stroke="#ffffff" stroke-width="1.5"/>
+<polyline points="320,184.1 366.1,184.1" fill="none" stroke="#1b64be" stroke-width="1" stroke-dasharray="6,4"/>
+<polyline points="366.1,184.1 343.8,189.7" fill="none" stroke="#008a17" stroke-width="2.4"/>
+<polyline points="465,226.9 355,186.9" fill="none" stroke="#008a17" stroke-width="1.1"/>
+<polygon points="355,186.9 361.2,191.9 363,187" fill="#008a17"/>
+<text x="469" y="231" font-size="12" fill="#008a17" text-anchor="start">clearance 0.2489</text>
+<polyline points="320,154.3 320.6,154.3 321.2,154.3 321.8,154.3 322.4,154.3 323.1,154.2 323.7,154.2 324.3,154.2 324.9,154.1 325.5,154.1 326.1,154 326.7,153.9 327.3,153.9 327.9,153.8 328.5,153.7 329.2,153.6 329.8,153.5 330.4,153.4 331,153.3 331.6,153.2 332.2,153.1 332.8,152.9 333.4,152.8 334,152.7 334.6,152.5" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<text x="329.4" y="175" font-size="12" fill="#1b64be" text-anchor="middle">phi 14.04°</text>
+<polyline points="259.8,322.4 235.8,322.4" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="259.8,184.1 235.8,184.1" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="240.8,322.4 240.8,184.1" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="240.8,184.1 238.2,191.7 243.4,191.7" fill="#1b64be"/>
+<polygon points="240.8,322.4 243.4,314.8 238.2,314.8" fill="#1b64be"/>
+<rect x="228.8" y="245.1" width="24.2" height="16.2" fill="#ffffff"/>
+<text x="240.8" y="257.4" font-size="12" fill="#1b64be" text-anchor="middle">1.5</text>
+<text x="383.7" y="312.8" font-size="11" fill="#66727f" text-anchor="start">crank pin</text>
+<text x="312" y="338.2" font-size="11" fill="#66727f" text-anchor="end">crank centre</text>
+<text x="320" y="19.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="600">Worst case: rod at right angles to crank</text>
+</svg>

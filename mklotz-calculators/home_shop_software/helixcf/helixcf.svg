@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Segoe UI, Arial, sans-serif"><rect width="640" height="400" fill="#ffffff"/>
+<polygon points="14,253.7 570,253.7 570,172.3" fill="#fbe3d4" stroke="#c4511a" stroke-width="1.6"/>
+<polyline points="14,256.7 14,274.7" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="570,256.7 570,274.7" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="14,269.7 570,269.7" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="570,269.7 562.4,267.1 562.4,272.3" fill="#1b64be"/>
+<polygon points="14,269.7 21.6,272.3 21.6,267.1" fill="#1b64be"/>
+<rect x="259.7" y="261.6" width="64.5" height="16.2" fill="#ffffff"/>
+<text x="292" y="273.9" font-size="12" fill="#1b64be" text-anchor="middle">3.2666 in</text>
+<polyline points="573,253.7 591,253.7" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="573,172.3 591,172.3" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="586,253.7 586,172.3" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="586,172.3 583.4,179.8 588.6,179.8" fill="#1b64be"/>
+<polygon points="586,253.7 588.6,246.2 583.4,246.2" fill="#1b64be"/>
+<rect x="536.9" y="204.9" width="98.1" height="16.2" fill="#ffffff"/>
+<text x="586" y="217.1" font-size="12" fill="#1b64be" text-anchor="middle">lead 0.4785 in</text>
+<polyline points="74,253.7 74,253.4 74,253 74,252.6 74,252.3 74,251.9 74,251.5 73.9,251.2 73.9,250.8 73.9,250.4 73.9,250.1 73.9,249.7 73.8,249.4 73.8,249 73.8,248.6 73.8,248.3 73.7,247.9 73.7,247.5 73.6,247.2 73.6,246.8 73.6,246.5 73.5,246.1 73.5,245.7 73.4,245.4 73.4,245" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<text x="96.1" y="251.9" font-size="12" fill="#1b64be" text-anchor="middle">8.33°</text>
+<text x="320" y="19.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="600">Template, laid out flat</text>
+</svg>

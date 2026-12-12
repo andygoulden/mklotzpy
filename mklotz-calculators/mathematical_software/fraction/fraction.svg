@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Segoe UI, Arial, sans-serif"><rect width="640" height="400" fill="#ffffff"/>
+<polygon points="55,126.5 462.9,126.5 462.9,40 55,40" fill="#dde5ed" stroke="#1f2933" stroke-width="1.4"/>
+<polyline points="82.2,126.5 82.2,96.2" fill="none" stroke="#66727f" stroke-width="1"/>
+<polyline points="109.4,126.5 109.4,96.2" fill="none" stroke="#66727f" stroke-width="1"/>
+<polyline points="136.6,126.5 136.6,96.2" fill="none" stroke="#66727f" stroke-width="1"/>
+<polyline points="163.8,126.5 163.8,40" fill="none" stroke="#1f2933" stroke-width="1"/>
+<polyline points="191,126.5 191,96.2" fill="none" stroke="#66727f" stroke-width="1"/>
+<polyline points="218.1,126.5 218.1,96.2" fill="none" stroke="#66727f" stroke-width="1"/>
+<polyline points="245.3,126.5 245.3,96.2" fill="none" stroke="#66727f" stroke-width="1"/>
+<polyline points="272.5,126.5 272.5,40" fill="none" stroke="#1f2933" stroke-width="1"/>
+<polyline points="299.7,126.5 299.7,96.2" fill="none" stroke="#66727f" stroke-width="1"/>
+<polyline points="326.9,126.5 326.9,96.2" fill="none" stroke="#66727f" stroke-width="1"/>
+<polyline points="354.1,126.5 354.1,96.2" fill="none" stroke="#66727f" stroke-width="1"/>
+<polyline points="381.3,126.5 381.3,40" fill="none" stroke="#1f2933" stroke-width="1"/>
+<polyline points="408.5,126.5 408.5,96.2" fill="none" stroke="#66727f" stroke-width="1"/>
+<polyline points="435.7,126.5 435.7,96.2" fill="none" stroke="#66727f" stroke-width="1"/>
+<text x="43" y="87.4" font-size="12" fill="#1f2933" text-anchor="end">3 3/4</text>
+<polygon points="55,256.2 218.1,256.2 218.1,169.8 55,169.8" fill="#dde5ed" stroke="#1f2933" stroke-width="1.4"/>
+<polyline points="109.4,256.2 109.4,226" fill="none" stroke="#66727f" stroke-width="1"/>
+<polyline points="163.8,256.2 163.8,169.8" fill="none" stroke="#1f2933" stroke-width="1"/>
+<text x="43" y="217.1" font-size="12" fill="#1f2933" text-anchor="end">1 1/2</text>
+<polygon points="55,386 626,386 626,299.5 55,299.5" fill="#fbe3d4" stroke="#c4511a" stroke-width="1.4"/>
+<polyline points="82.2,386 82.2,355.7" fill="none" stroke="#66727f" stroke-width="1"/>
+<polyline points="109.4,386 109.4,355.7" fill="none" stroke="#66727f" stroke-width="1"/>
+<polyline points="136.6,386 136.6,355.7" fill="none" stroke="#66727f" stroke-width="1"/>
+<polyline points="163.8,386 163.8,299.5" fill="none" stroke="#1f2933" stroke-width="1"/>
+<polyline points="191,386 191,355.7" fill="none" stroke="#66727f" stroke-width="1"/>
+<polyline points="218.1,386 218.1,355.7" fill="none" stroke="#66727f" stroke-width="1"/>
+<polyline points="245.3,386 245.3,355.7" fill="none" stroke="#66727f" stroke-width="1"/>
+<polyline points="272.5,386 272.5,299.5" fill="none" stroke="#1f2933" stroke-width="1"/>
+<polyline points="299.7,386 299.7,355.7" fill="none" stroke="#66727f" stroke-width="1"/>
+<polyline points="326.9,386 326.9,355.7" fill="none" stroke="#66727f" stroke-width="1"/>
+<polyline points="354.1,386 354.1,355.7" fill="none" stroke="#66727f" stroke-width="1"/>
+<polyline points="381.3,386 381.3,299.5" fill="none" stroke="#1f2933" stroke-width="1"/>
+<polyline points="408.5,386 408.5,355.7" fill="none" stroke="#66727f" stroke-width="1"/>
+<polyline points="435.7,386 435.7,355.7" fill="none" stroke="#66727f" stroke-width="1"/>
+<polyline points="462.9,386 462.9,355.7" fill="none" stroke="#66727f" stroke-width="1"/>
+<polyline points="490,386 490,299.5" fill="none" stroke="#1f2933" stroke-width="1"/>
+<polyline points="517.2,386 517.2,355.7" fill="none" stroke="#66727f" stroke-width="1"/>
+<polyline points="544.4,386 544.4,355.7" fill="none" stroke="#66727f" stroke-width="1"/>
+<polyline points="571.6,386 571.6,355.7" fill="none" stroke="#66727f" stroke-width="1"/>
+<polyline points="598.8,386 598.8,299.5" fill="none" stroke="#1f2933" stroke-width="1"/>
+<text x="43" y="346.9" font-size="12" fill="#1f2933" text-anchor="end" font-weight="600">5 1/4</text>
+<text x="320" y="19.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="600">The numbers as bars</text>
+</svg>

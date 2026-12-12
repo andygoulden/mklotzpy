@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Segoe UI, Arial, sans-serif"><rect width="640" height="400" fill="#ffffff"/>
+<polygon points="71.7,179.2 101.2,191.3 131.4,201.8 162.1,210.8 193.1,218.2 224.6,223.9 256.2,228.1 288.1,230.5 320,231.4 351.9,230.5 383.8,228.1 415.4,223.9 446.9,218.2 477.9,210.8 508.6,201.8 538.8,191.3 568.3,179.2 568.3,148.4 71.7,148.4" fill="#dde5ed" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="535.9" cy="225.2" rx="30.8" ry="30.8" fill="#fbe3d4" stroke="#c4511a" stroke-width="1.6"/>
+<ellipse cx="104.1" cy="225.2" rx="30.8" ry="30.8" fill="#fbe3d4" stroke="#c4511a" stroke-width="1.6"/>
+<polygon points="14,277.6 626,277.6 626,256 14,256" fill="#c3d0dc" stroke="#1f2933" stroke-width="1.6"/>
+<text x="320" y="270.3" font-size="11" fill="#1f2933" text-anchor="middle">surface plate</text>
+<polyline points="73.2,280.6 73.2,296.6" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="566.8,280.6 566.8,296.6" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="73.2,291.6 566.8,291.6" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="566.8,291.6 559.2,289 559.2,294.2" fill="#1b64be"/>
+<polygon points="73.2,291.6 80.8,294.2 80.8,289" fill="#1b64be"/>
+<rect x="301.2" y="283.5" width="37.6" height="16.2" fill="#ffffff"/>
+<text x="320" y="295.8" font-size="12" fill="#1b64be" text-anchor="middle">m = 2</text>
+<polyline points="320,256 320,231.4" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="320,231.4 317.4,238.9 322.6,238.9" fill="#1b64be"/>
+<polygon points="320,256 322.6,248.5 317.4,248.5" fill="#1b64be"/>
+<text x="298.2" y="247.8" font-size="12" fill="#1b64be" text-anchor="middle">g 0.1</text>
+<text x="320" y="142.5" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="600">R = 2.5021</text>
+<text x="535.9" y="228.6" font-size="10" fill="#1f2933" text-anchor="middle">ø 0.25</text>
+<text x="320" y="19.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="600">Part resting on two rollers</text>
+</svg>

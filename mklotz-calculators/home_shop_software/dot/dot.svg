@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Segoe UI, Arial, sans-serif"><rect width="640" height="400" fill="#ffffff"/>
+<polygon points="66,223.9 87,223.9 139.6,132.9 160.6,132.9 213.2,223.9 234.2,223.9 255.2,223.9 307.8,132.9 328.8,132.9 381.4,223.9 402.4,223.9 423.5,223.9 476,132.9 497.1,132.9 549.6,223.9 570.7,223.9 570.7,311.3 66,311.3" fill="#dde5ed" stroke="#1f2933" stroke-width="1.6"/>
+<polyline points="66,260.4 150.1,114.7 234.2,260.4 318.3,114.7 402.4,260.4 486.6,114.7 570.7,260.4" fill="none" stroke="#c4511a" stroke-width="1.2" stroke-dasharray="6,4"/>
+<polyline points="573.7,260.4 597.7,260.4" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="573.7,114.7 597.7,114.7" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="592.7,260.4 592.7,114.7" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="592.7,114.7 590.1,122.2 595.3,122.2" fill="#1b64be"/>
+<polygon points="592.7,260.4 595.3,252.8 590.1,252.8" fill="#1b64be"/>
+<rect x="550.4" y="179.4" width="84.6" height="16.2" fill="#ffffff"/>
+<text x="592.7" y="191.6" font-size="12" fill="#1b64be" text-anchor="middle">sharp 0.0433</text>
+<polyline points="63,223.9 39,223.9" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="63,132.9 39,132.9" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="44,223.9 44,132.9" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="44,132.9 41.4,140.4 46.6,140.4" fill="#1b64be"/>
+<polygon points="44,223.9 46.6,216.4 41.4,216.4" fill="#1b64be"/>
+<rect x="5" y="170.3" width="77.9" height="16.2" fill="#ffffff"/>
+<text x="44" y="182.5" font-size="12" fill="#1b64be" text-anchor="middle">flat 0.0271</text>
+<polyline points="150.1,111.7 150.1,91.7" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="318.3,111.7 318.3,91.7" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="150.1,96.7 318.3,96.7" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="318.3,96.7 310.8,94.1 310.8,99.2" fill="#1b64be"/>
+<polygon points="150.1,96.7 157.6,99.2 157.6,94.1" fill="#1b64be"/>
+<rect x="191.9" y="88.6" width="84.6" height="16.2" fill="#ffffff"/>
+<text x="234.2" y="100.8" font-size="12" fill="#1b64be" text-anchor="middle">pitch 0.0500</text>
+<polyline points="257.2,220.5 255.4,219.6 253.6,218.7 251.8,217.9 249.9,217.1 248,216.5 246.1,215.9 244.2,215.4 242.2,215.1 240.2,214.7 238.2,214.5 236.2,214.4 234.2,214.4 232.2,214.4 230.2,214.5 228.2,214.7 226.2,215.1 224.2,215.4 222.3,215.9 220.4,216.5 218.5,217.1 216.6,217.9 214.8,218.7 213,219.6 211.2,220.5" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="211.2,220.5 219.1,219.1 216.6,214.6" fill="#1b64be"/>
+<polygon points="257.2,220.5 251.8,214.6 249.3,219.1" fill="#1b64be"/>
+<text x="234.2" y="205.4" font-size="12" fill="#1b64be" text-anchor="middle">60°</text>
+<text x="320" y="19.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="600">Thread form</text>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Segoe UI, Arial, sans-serif"><rect width="640" height="400" fill="#ffffff"/>
+<polygon points="57,386 583,386 583,240.7 57,240.7" fill="#cfe6fb" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="320" cy="178.4" rx="138.4" ry="138.4" fill="none" stroke="#1f2933" stroke-width="1.6"/>
+<polyline points="57,240.7 583,240.7" fill="none" stroke="#1b64be" stroke-width="1.6"/>
+<polyline points="320,316.8 546.1,316.8" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="533.4,316.8 539.4,316.8" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="533.4,240.7 539.4,240.7" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="534.4,316.8 534.4,240.7" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="534.4,240.7 531.8,248.3 537,248.3" fill="#1b64be"/>
+<polygon points="534.4,316.8 537,309.2 531.8,309.2" fill="#1b64be"/>
+<rect x="515.6" y="270.7" width="37.6" height="16.2" fill="#ffffff"/>
+<text x="534.4" y="282.9" font-size="12" fill="#1b64be" text-anchor="middle">2.749</text>
+<text x="320" y="19.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="600">How it floats</text>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Segoe UI, Arial, sans-serif"><rect width="640" height="400" fill="#ffffff"/>
+<polygon points="242,369 398,369 366.8,57 273.2,57" fill="#c3d0dc" stroke="#1f2933" stroke-width="1.6"/>
+<polyline points="320,384.6 320,41.4" fill="none" stroke="#66727f" stroke-width="1" stroke-dasharray="12,3,3,3"/>
+<polyline points="242,372 242,390" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="398,372 398,390" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="242,385 398,385" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="398,385 390.4,382.4 390.4,387.6" fill="#1b64be"/>
+<polygon points="242,385 249.6,387.6 249.6,382.4" fill="#1b64be"/>
+<rect x="307.9" y="376.9" width="24.2" height="16.2" fill="#ffffff"/>
+<text x="320" y="389.2" font-size="12" fill="#1b64be" text-anchor="middle">ø 5</text>
+<polyline points="273.2,54 273.2,36" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="366.8,54 366.8,36" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="273.2,41 366.8,41" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="366.8,41 359.2,38.4 359.2,43.6" fill="#1b64be"/>
+<polygon points="273.2,41 280.8,43.6 280.8,38.4" fill="#1b64be"/>
+<rect x="307.9" y="32.9" width="24.2" height="16.2" fill="#ffffff"/>
+<text x="320" y="45.1" font-size="12" fill="#1b64be" text-anchor="middle">ø 3</text>
+<polyline points="401,369 419,369" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="401,57 419,57" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="414,369 414,57" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="414,57 411.4,64.5 416.6,64.5" fill="#1b64be"/>
+<polygon points="414,369 416.6,361.5 411.4,361.5" fill="#1b64be"/>
+<rect x="405.3" y="204.9" width="17.4" height="16.2" fill="#ffffff"/>
+<text x="414" y="217.1" font-size="12" fill="#1b64be" text-anchor="middle">10</text>
+<text x="320" y="19.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="600">Finished cone</text>
+</svg>

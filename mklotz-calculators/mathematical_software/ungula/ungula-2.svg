@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Segoe UI, Arial, sans-serif"><rect width="640" height="400" fill="#ffffff"/>
+<ellipse cx="320" cy="213" rx="173" ry="173" fill="#c3d0dc" stroke="#1f2933" stroke-width="1.6"/>
+<polygon points="320,386 328.9,385.8 337.8,385.1 346.6,383.9 355.4,382.3 364.1,380.3 372.6,377.8 381,374.9 389.3,371.5 397.3,367.7 405.2,363.6 412.8,359 420.2,354 427.4,348.7 434.2,342.9 440.7,336.9 447,330.5 452.8,323.8 458.4,316.8 463.5,309.6 468.3,302.1 472.7,294.3 476.7,286.3 480.3,278.2 483.4,269.8 486.1,261.4 488.4,252.7 490.2,244 491.6,235.2 492.5,226.4 492.9,217.5 492.9,208.5 492.5,199.6 491.6,190.8 490.2,182 488.4,173.3 486.1,164.6 483.4,156.2 480.3,147.8 476.7,139.7 472.7,131.7 468.3,123.9 463.5,116.4 458.4,109.2 452.8,102.2 447,95.5 440.7,89.1 434.2,83.1 427.4,77.3 420.2,72 412.8,67 405.2,62.4 397.3,58.3 389.3,54.5 381,51.1 372.6,48.2 364.1,45.7 355.4,43.7 346.6,42.1 337.8,40.9 328.9,40.2 320,40" fill="#cfe6fb" stroke="#1f2933" stroke-width="1.6"/>
+<polyline points="320,213 493,213" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="493,213 485.4,210.4 485.4,215.6" fill="#1b64be"/>
+<polygon points="320,213 327.6,215.6 327.6,210.4" fill="#1b64be"/>
+<rect x="374.3" y="204.9" width="64.5" height="16.2" fill="#ffffff"/>
+<text x="406.5" y="217.1" font-size="12" fill="#1b64be" text-anchor="middle">sagitta 1</text>
+<polyline points="147,216 147,368" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="493,216 493,368" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="147,363 493,363" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="493,363 485.4,360.4 485.4,365.6" fill="#1b64be"/>
+<polygon points="147,363 154.6,365.6 154.6,360.4" fill="#1b64be"/>
+<rect x="307.9" y="354.9" width="24.2" height="16.2" fill="#ffffff"/>
+<text x="320" y="367.1" font-size="12" fill="#1b64be" text-anchor="middle">ø 2</text>
+<text x="320" y="19.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="600">The base from above</text>
+</svg>

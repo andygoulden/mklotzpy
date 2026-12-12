@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Segoe UI, Arial, sans-serif"><rect width="640" height="400" fill="#ffffff"/>
+<polygon points="14,337.2 626,337.2 626,315 14,315" fill="#c3d0dc" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="208.1" cy="207.2" rx="107.9" ry="107.9" fill="none" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="426.7" cy="204.3" rx="110.7" ry="110.7" fill="none" stroke="#1f2933" stroke-width="1.6"/>
+<polygon points="32.8,103.9 600.9,89 600.3,66.8 32.2,81.7" fill="#fbe3d4" stroke="#c4511a" stroke-width="1.6"/>
+<text x="208.1" y="211.3" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="600">ø 0.7306</text>
+<text x="426.7" y="208.4" font-size="12" fill="#1f2933" text-anchor="middle">ø 0.75</text>
+<text x="320" y="19.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="600">Touching cylinders on a flat surface</text>
+<text x="320" y="392.3" font-size="11" fill="#66727f" text-anchor="middle">The plate lies at 1.5°</text>
+</svg>

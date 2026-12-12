@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Segoe UI, Arial, sans-serif"><rect width="640" height="400" fill="#ffffff"/>
+<ellipse cx="320" cy="213" rx="173" ry="173" fill="#c3d0dc" stroke="#1f2933" stroke-width="1.6"/>
+<polygon points="406.5,362.8 414,358.2 421.3,353.2 428.4,347.9 435.1,342.2 441.5,336.1 447.7,329.7 453.5,323.1 458.9,316.1 464,308.9 468.7,301.4 473,293.7 476.9,285.8 480.5,277.7 483.6,269.4 486.2,261 488.4,252.4 490.2,243.8 491.6,235 492.5,226.2 492.9,217.4 492.9,208.6 492.5,199.8 491.6,191 490.2,182.2 488.4,173.6 486.2,165 483.6,156.6 480.5,148.3 476.9,140.2 473,132.3 468.7,124.6 464,117.1 458.9,109.9 453.5,102.9 447.7,96.3 441.5,89.9 435.1,83.8 428.4,78.1 421.3,72.8 414,67.8 406.5,63.2" fill="#fbe3d4" stroke="#c4511a" stroke-width="1.6"/>
+<polyline points="406.5,213 493,213" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="493,213 485.4,210.4 485.4,215.6" fill="#1b64be"/>
+<polygon points="406.5,213 414.1,215.6 414.1,210.4" fill="#1b64be"/>
+<text x="449.8" y="204" font-size="12" fill="#1b64be" text-anchor="middle">sagitta 0.5</text>
+<polyline points="147,216 147,368" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="493,216 493,368" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="147,363 493,363" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="493,363 485.4,360.4 485.4,365.6" fill="#1b64be"/>
+<polygon points="147,363 154.6,365.6 154.6,360.4" fill="#1b64be"/>
+<rect x="307.9" y="354.9" width="24.2" height="16.2" fill="#ffffff"/>
+<text x="320" y="367.1" font-size="12" fill="#1b64be" text-anchor="middle">ø 2</text>
+<text x="320" y="19.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="600">The base from above</text>
+</svg>

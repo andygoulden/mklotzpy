@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Segoe UI, Arial, sans-serif"><rect width="640" height="400" fill="#ffffff"/>
+<polyline points="44.6,356 616,356" fill="none" stroke="#b8c1ca" stroke-width="1"/>
+<text x="37.6" y="359.8" font-size="11" fill="#66727f" text-anchor="end">0</text>
+<polyline points="44.6,283.5 616,283.5" fill="none" stroke="#e4e8ec" stroke-width="1"/>
+<text x="37.6" y="287.3" font-size="11" fill="#66727f" text-anchor="end">2000</text>
+<polyline points="44.6,211 616,211" fill="none" stroke="#e4e8ec" stroke-width="1"/>
+<text x="37.6" y="214.8" font-size="11" fill="#66727f" text-anchor="end">4000</text>
+<polyline points="44.6,138.5 616,138.5" fill="none" stroke="#e4e8ec" stroke-width="1"/>
+<text x="37.6" y="142.3" font-size="11" fill="#66727f" text-anchor="end">6000</text>
+<polyline points="44.6,66 616,66" fill="none" stroke="#e4e8ec" stroke-width="1"/>
+<text x="37.6" y="69.8" font-size="11" fill="#66727f" text-anchor="end">8000</text>
+<polyline points="44.6,356 44.6,360" fill="none" stroke="#b8c1ca" stroke-width="1"/>
+<text x="44.6" y="374.2" font-size="11" fill="#66727f" text-anchor="middle">0</text>
+<polyline points="187.5,356 187.5,360" fill="none" stroke="#b8c1ca" stroke-width="1"/>
+<text x="187.5" y="374.2" font-size="11" fill="#66727f" text-anchor="middle">5</text>
+<polyline points="330.3,356 330.3,360" fill="none" stroke="#b8c1ca" stroke-width="1"/>
+<text x="330.3" y="374.2" font-size="11" fill="#66727f" text-anchor="middle">10</text>
+<polyline points="473.2,356 473.2,360" fill="none" stroke="#b8c1ca" stroke-width="1"/>
+<text x="473.2" y="374.2" font-size="11" fill="#66727f" text-anchor="middle">15</text>
+<polyline points="616,356 616,360" fill="none" stroke="#b8c1ca" stroke-width="1"/>
+<text x="616" y="374.2" font-size="11" fill="#66727f" text-anchor="middle">20</text>
+<polyline points="44.6,355.9 47.4,355.8 50.1,355.8 52.8,355.8 55.5,355.8 58.2,355.8 60.9,355.8 63.6,355.7 66.4,355.7 69.1,355.7 71.8,355.7 74.5,355.6 77.2,355.6 79.9,355.5 82.6,355.5 85.3,355.4 88.1,355.4 90.8,355.3 93.5,355.3 96.2,355.2 98.9,355.1 101.6,355.1 104.3,355 107.1,354.9 109.8,354.8 112.5,354.7 115.2,354.6 117.9,354.5 120.6,354.4 123.3,354.2 126.1,354.1 128.8,354 131.5,353.8 134.2,353.7 136.9,353.5 139.6,353.4 142.3,353.2 145.1,353 147.8,352.8 150.5,352.6 153.2,352.4 155.9,352.2 158.6,352 161.3,351.7 164.1,351.5 166.8,351.2 169.5,351 172.2,350.7 174.9,350.4 177.6,350.1 180.3,349.8 183.1,349.5 185.8,349.2 188.5,348.8 191.2,348.5 193.9,348.1 196.6,347.8 199.3,347.4 202,347 204.8,346.6 207.5,346.2 210.2,345.7 212.9,345.3 215.6,344.8 218.3,344.4 221,343.9 223.8,343.4 226.5,342.9 229.2,342.4 231.9,341.8 234.6,341.3 237.3,340.7 240,340.1 242.8,339.5 245.5,338.9 248.2,338.3 250.9,337.6 253.6,337 256.3,336.3 259,335.6 261.8,334.9 264.5,334.2 267.2,333.5 269.9,332.7 272.6,331.9 275.3,331.2 278,330.4 280.8,329.5 283.5,328.7 286.2,327.8 288.9,327 291.6,326.1 294.3,325.2 297,324.2 299.8,323.3 302.5,322.3 305.2,321.3 307.9,320.3 310.6,319.3 313.3,318.3 316,317.2 318.7,316.1 321.5,315 324.2,313.9 326.9,312.7 329.6,311.6 332.3,310.4 335,309.2 337.7,308 340.5,306.7 343.2,305.4 345.9,304.1 348.6,302.8 351.3,301.5 354,300.1 356.7,298.7 359.5,297.3 362.2,295.9 364.9,294.5 367.6,293 370.3,291.5 373,290 375.7,288.4 378.5,286.8 381.2,285.3 383.9,283.6 386.6,282 389.3,280.3 392,278.6 394.7,276.9 397.5,275.2 400.2,273.4 402.9,271.6 405.6,269.8 408.3,267.9 411,266.1 413.7,264.2 416.5,262.2 419.2,260.3 421.9,258.3 424.6,256.3 427.3,254.3 430,252.2 432.7,250.1 435.5,248 438.2,245.8 440.9,243.7 443.6,241.5 446.3,239.2 449,237 451.7,234.7 454.4,232.4 457.2,230 459.9,227.6 462.6,225.2 465.3,222.8 468,220.3 470.7,217.8 473.4,215.3 476.2,212.7 478.9,210.1 481.6,207.5 484.3,204.9 487,202.2 489.7,199.5 492.4,196.7 495.2,193.9 497.9,191.1 500.6,188.3 503.3,185.4 506,182.5 508.7,179.5 511.4,176.6 514.2,173.6 516.9,170.5 519.6,167.4 522.3,164.3 525,161.2 527.7,158 530.4,154.8 533.2,151.5 535.9,148.3 538.6,144.9 541.3,141.6 544,138.2 546.7,134.8 549.4,131.3 552.2,127.8 554.9,124.3 557.6,120.7 560.3,117.1 563,113.5 565.7,109.8 568.4,106.1 571.1,102.3 573.9,98.5 576.6,94.7 579.3,90.8 582,86.9 584.7,83 587.4,79" fill="none" stroke="#257de0" stroke-width="2"/>
+<ellipse cx="44.6" cy="355.9" rx="4.5" ry="4.5" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<ellipse cx="73.2" cy="355.6" rx="4.5" ry="4.5" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<ellipse cx="101.8" cy="355.1" rx="4.5" ry="4.5" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<ellipse cx="130.3" cy="353.9" rx="4.5" ry="4.5" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<ellipse cx="158.9" cy="351.9" rx="4.5" ry="4.5" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<ellipse cx="187.5" cy="349" rx="4.5" ry="4.5" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<ellipse cx="216" cy="344.8" rx="4.5" ry="4.5" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<ellipse cx="244.6" cy="339.1" rx="4.5" ry="4.5" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<ellipse cx="273.2" cy="331.8" rx="4.5" ry="4.5" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<ellipse cx="301.8" cy="322.6" rx="4.5" ry="4.5" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<ellipse cx="330.3" cy="311.3" rx="4.5" ry="4.5" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<ellipse cx="358.9" cy="297.6" rx="4.5" ry="4.5" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<ellipse cx="387.5" cy="281.5" rx="4.5" ry="4.5" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<ellipse cx="416" cy="262.5" rx="4.5" ry="4.5" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<ellipse cx="444.6" cy="240.7" rx="4.5" ry="4.5" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<ellipse cx="473.2" cy="215.6" rx="4.5" ry="4.5" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<ellipse cx="501.7" cy="187.1" rx="4.5" ry="4.5" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<ellipse cx="530.3" cy="155" rx="4.5" ry="4.5" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<ellipse cx="558.9" cy="119" rx="4.5" ry="4.5" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<ellipse cx="587.4" cy="79" rx="4.5" ry="4.5" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<text x="320" y="19.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="600">Data and fitted curve</text>
+<polyline points="44.6,38 62.6,38" fill="none" stroke="#257de0" stroke-width="3"/>
+<text x="68.6" y="41.8" font-size="11" fill="#1f2933" text-anchor="start">fitted curve</text>
+<polyline points="158.6,38 176.6,38" fill="none" stroke="#f47230" stroke-width="3"/>
+<text x="182.6" y="41.8" font-size="11" fill="#1f2933" text-anchor="start">your data</text>
+<text x="44.6" y="59.8" font-size="11" fill="#66727f" text-anchor="start">Y</text>
+<text x="330.3" y="391.8" font-size="11" fill="#66727f" text-anchor="middle">X</text>
+</svg>

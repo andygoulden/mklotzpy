@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Segoe UI, Arial, sans-serif"><rect width="640" height="400" fill="#ffffff"/>
+<polygon points="223.8,386 328.7,386 328.7,53.4 223.8,53.4" fill="#ffffff" stroke="#1f2933" stroke-width="1.6"/>
+<polygon points="245.7,386 306.9,386 306.9,256.1 245.7,256.1" fill="#e2574c" stroke="#b23a31" stroke-width="1"/>
+<polyline points="188.9,373.7 223.8,373.7" fill="none" stroke="#1f2933" stroke-width="1"/>
+<text x="182.9" y="377.5" font-size="11" fill="#1f2933" text-anchor="end">-40</text>
+<polyline points="188.9,354.4 223.8,354.4" fill="none" stroke="#1f2933" stroke-width="1"/>
+<text x="182.9" y="358.2" font-size="11" fill="#1f2933" text-anchor="end">-30</text>
+<polyline points="188.9,335.2 223.8,335.2" fill="none" stroke="#1f2933" stroke-width="1"/>
+<text x="182.9" y="339" font-size="11" fill="#1f2933" text-anchor="end">-20</text>
+<polyline points="188.9,315.9 223.8,315.9" fill="none" stroke="#1f2933" stroke-width="1"/>
+<text x="182.9" y="319.7" font-size="11" fill="#1f2933" text-anchor="end">-10</text>
+<polyline points="188.9,296.7 223.8,296.7" fill="none" stroke="#1f2933" stroke-width="1"/>
+<text x="182.9" y="300.5" font-size="11" fill="#1f2933" text-anchor="end">0</text>
+<polyline points="188.9,277.4 223.8,277.4" fill="none" stroke="#1f2933" stroke-width="1"/>
+<text x="182.9" y="281.2" font-size="11" fill="#1f2933" text-anchor="end">10</text>
+<polyline points="188.9,258.2 223.8,258.2" fill="none" stroke="#1f2933" stroke-width="1"/>
+<text x="182.9" y="262" font-size="11" fill="#1f2933" text-anchor="end">20</text>
+<polyline points="188.9,239 223.8,239" fill="none" stroke="#1f2933" stroke-width="1"/>
+<text x="182.9" y="242.8" font-size="11" fill="#1f2933" text-anchor="end">30</text>
+<polyline points="188.9,219.7 223.8,219.7" fill="none" stroke="#1f2933" stroke-width="1"/>
+<text x="182.9" y="223.5" font-size="11" fill="#1f2933" text-anchor="end">40</text>
+<polyline points="188.9,200.5 223.8,200.5" fill="none" stroke="#1f2933" stroke-width="1"/>
+<text x="182.9" y="204.3" font-size="11" fill="#1f2933" text-anchor="end">50</text>
+<polyline points="188.9,181.2 223.8,181.2" fill="none" stroke="#1f2933" stroke-width="1"/>
+<text x="182.9" y="185" font-size="11" fill="#1f2933" text-anchor="end">60</text>
+<polyline points="188.9,162 223.8,162" fill="none" stroke="#1f2933" stroke-width="1"/>
+<text x="182.9" y="165.8" font-size="11" fill="#1f2933" text-anchor="end">70</text>
+<polyline points="188.9,142.7 223.8,142.7" fill="none" stroke="#1f2933" stroke-width="1"/>
+<text x="182.9" y="146.5" font-size="11" fill="#1f2933" text-anchor="end">80</text>
+<polyline points="188.9,123.5 223.8,123.5" fill="none" stroke="#1f2933" stroke-width="1"/>
+<text x="182.9" y="127.3" font-size="11" fill="#1f2933" text-anchor="end">90</text>
+<polyline points="188.9,104.2 223.8,104.2" fill="none" stroke="#1f2933" stroke-width="1"/>
+<text x="182.9" y="108" font-size="11" fill="#1f2933" text-anchor="end">100</text>
+<polyline points="188.9,85 223.8,85" fill="none" stroke="#1f2933" stroke-width="1"/>
+<text x="182.9" y="88.8" font-size="11" fill="#1f2933" text-anchor="end">110</text>
+<polyline points="188.9,65.7 223.8,65.7" fill="none" stroke="#1f2933" stroke-width="1"/>
+<text x="182.9" y="69.5" font-size="11" fill="#1f2933" text-anchor="end">120</text>
+<polyline points="328.7,373.7 363.7,373.7" fill="none" stroke="#1f2933" stroke-width="1"/>
+<text x="369.7" y="377.5" font-size="11" fill="#1f2933" text-anchor="start">-40</text>
+<polyline points="328.7,352.3 363.7,352.3" fill="none" stroke="#1f2933" stroke-width="1"/>
+<text x="369.7" y="356.1" font-size="11" fill="#1f2933" text-anchor="start">-20</text>
+<polyline points="328.7,330.9 363.7,330.9" fill="none" stroke="#1f2933" stroke-width="1"/>
+<text x="369.7" y="334.7" font-size="11" fill="#1f2933" text-anchor="start">0</text>
+<polyline points="328.7,309.5 363.7,309.5" fill="none" stroke="#1f2933" stroke-width="1"/>
+<text x="369.7" y="313.3" font-size="11" fill="#1f2933" text-anchor="start">20</text>
+<polyline points="328.7,288.1 363.7,288.1" fill="none" stroke="#1f2933" stroke-width="1"/>
+<text x="369.7" y="291.9" font-size="11" fill="#1f2933" text-anchor="start">40</text>
+<polyline points="328.7,266.8 363.7,266.8" fill="none" stroke="#1f2933" stroke-width="1"/>
+<text x="369.7" y="270.6" font-size="11" fill="#1f2933" text-anchor="start">60</text>
+<polyline points="328.7,245.4 363.7,245.4" fill="none" stroke="#1f2933" stroke-width="1"/>
+<text x="369.7" y="249.2" font-size="11" fill="#1f2933" text-anchor="start">80</text>
+<polyline points="328.7,224 363.7,224" fill="none" stroke="#1f2933" stroke-width="1"/>
+<text x="369.7" y="227.8" font-size="11" fill="#1f2933" text-anchor="start">100</text>
+<polyline points="328.7,202.6 363.7,202.6" fill="none" stroke="#1f2933" stroke-width="1"/>
+<text x="369.7" y="206.4" font-size="11" fill="#1f2933" text-anchor="start">120</text>
+<polyline points="328.7,181.2 363.7,181.2" fill="none" stroke="#1f2933" stroke-width="1"/>
+<text x="369.7" y="185" font-size="11" fill="#1f2933" text-anchor="start">140</text>
+<polyline points="328.7,159.8 363.7,159.8" fill="none" stroke="#1f2933" stroke-width="1"/>
+<text x="369.7" y="163.6" font-size="11" fill="#1f2933" text-anchor="start">160</text>
+<polyline points="328.7,138.4 363.7,138.4" fill="none" stroke="#1f2933" stroke-width="1"/>
+<text x="369.7" y="142.2" font-size="11" fill="#1f2933" text-anchor="start">180</text>
+<polyline points="328.7,117.1 363.7,117.1" fill="none" stroke="#1f2933" stroke-width="1"/>
+<text x="369.7" y="120.9" font-size="11" fill="#1f2933" text-anchor="start">200</text>
+<polyline points="328.7,95.7 363.7,95.7" fill="none" stroke="#1f2933" stroke-width="1"/>
+<text x="369.7" y="99.5" font-size="11" fill="#1f2933" text-anchor="start">220</text>
+<polyline points="328.7,74.3 363.7,74.3" fill="none" stroke="#1f2933" stroke-width="1"/>
+<text x="369.7" y="78.1" font-size="11" fill="#1f2933" text-anchor="start">240</text>
+<text x="182.9" y="45.2" font-size="12" fill="#1f2933" text-anchor="end" font-weight="600">°C</text>
+<text x="369.7" y="45.2" font-size="12" fill="#1f2933" text-anchor="start" font-weight="600">°F</text>
+<polyline points="14,373.7 14,373.7" fill="none" stroke="#ffffff" stroke-width="0.1"/>
+<polyline points="626,373.7 626,373.7" fill="none" stroke="#ffffff" stroke-width="0.1"/>
+<text x="451.1" y="300.5" font-size="11" fill="#1b64be" text-anchor="start">water freezes</text>
+<text x="451.1" y="229.3" font-size="11" fill="#1b64be" text-anchor="start">body heat</text>
+<text x="451.1" y="108" font-size="11" fill="#1b64be" text-anchor="start">water boils</text>
+<text x="320" y="19.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="600">On the thermometer</text>
+</svg>

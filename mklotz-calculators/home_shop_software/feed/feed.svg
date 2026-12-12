@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Segoe UI, Arial, sans-serif"><rect width="640" height="400" fill="#ffffff"/>
+<polygon points="232.6,361.6 626,361.6 626,217.4 232.6,217.4" fill="#dde5ed" stroke="#1f2933" stroke-width="1.6"/>
+<polygon points="14,361.6 258.8,361.6 258.8,256.7 14,256.7" fill="#dde5ed" stroke="#1f2933" stroke-width="1.6"/>
+<polygon points="203.6,209.4 253.3,232 258.8,256.7 218.7,114.1 196.1,163.8 171.4,169.3 314,129.2 264.3,106.6 258.8,81.9 298.9,224.5 321.5,174.8 346.2,169.3" fill="#fbe3d4" stroke="#c4511a" stroke-width="1.6"/>
+<ellipse cx="258.8" cy="169.3" rx="17.5" ry="17.5" fill="#ffffff" stroke="#1f2933" stroke-width="1.6"/>
+<polyline points="167.9,116.8 170.7,112.3 173.7,107.9 176.9,103.7 180.4,99.6 184,95.7 187.8,92 191.8,88.5 196,85.2 200.3,82.2 204.8,79.3 209.4,76.7 214.2,74.3 219.1,72.2 224,70.3 229.1,68.7 234.2,67.3 239.4,66.2 244.7,65.3 250,64.7 255.3,64.4 260.6,64.4 265.9,64.6 271.2,65.1 276.4,65.9 281.7,66.9 286.8,68.2 291.9,69.7 296.9,71.5 301.8,73.6 306.6,75.9 311.3,78.4" fill="none" stroke="#c4511a" stroke-width="1.6"/>
+<polygon points="311.3,78.4 305.8,72.5 303.4,77.1" fill="#c4511a"/>
+<text x="258.8" y="52.5" font-size="12" fill="#c4511a" text-anchor="middle">500 rpm,  4 teeth</text>
+<polyline points="608.5,291.7 468.6,291.7" fill="none" stroke="#1b64be" stroke-width="2"/>
+<polygon points="468.6,291.7 476.2,294.3 476.2,289.1" fill="#1b64be"/>
+<text x="538.6" y="283.8" font-size="12" fill="#1b64be" text-anchor="middle">feed 4 in/min</text>
+<polyline points="414.4,177 324.4,227" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="324.4,227 332.2,225.6 329.7,221" fill="#1b64be"/>
+<text x="418.4" y="181.1" font-size="12" fill="#1b64be" text-anchor="start">chip 0.0020 in</text>
+<text x="320" y="19.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="600">Milling cutter and feed</text>
+</svg>

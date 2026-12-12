@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Segoe UI, Arial, sans-serif"><rect width="640" height="400" fill="#ffffff"/>
+<ellipse cx="320" cy="71.5" rx="31.5" ry="31.5" fill="#fbe3d4" stroke="#c4511a" stroke-width="1.6"/>
+<ellipse cx="258.6" cy="85.5" rx="31.5" ry="31.5" fill="#dde5ed" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="209.4" cy="124.8" rx="31.5" ry="31.5" fill="#dde5ed" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="182" cy="181.5" rx="31.5" ry="31.5" fill="#dde5ed" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="182" cy="244.5" rx="31.5" ry="31.5" fill="#dde5ed" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="209.4" cy="301.2" rx="31.5" ry="31.5" fill="#dde5ed" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="258.6" cy="340.5" rx="31.5" ry="31.5" fill="#dde5ed" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="320" cy="354.5" rx="31.5" ry="31.5" fill="#dde5ed" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="381.4" cy="340.5" rx="31.5" ry="31.5" fill="#dde5ed" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="430.6" cy="301.2" rx="31.5" ry="31.5" fill="#dde5ed" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="458" cy="244.5" rx="31.5" ry="31.5" fill="#dde5ed" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="458" cy="181.5" rx="31.5" ry="31.5" fill="#dde5ed" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="430.6" cy="124.8" rx="31.5" ry="31.5" fill="#dde5ed" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="381.4" cy="85.5" rx="31.5" ry="31.5" fill="#dde5ed" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="320" cy="213" rx="110" ry="110" fill="#c3d0dc" stroke="#1f2933" stroke-width="1.6"/>
+<polyline points="210,213 430,213" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="430,213 422.5,210.4 422.5,215.6" fill="#1b64be"/>
+<polygon points="210,213 217.5,215.6 217.5,210.4" fill="#1b64be"/>
+<rect x="301.2" y="204.9" width="37.6" height="16.2" fill="#ffffff"/>
+<text x="320" y="217.1" font-size="12" fill="#1b64be" text-anchor="middle">ø 112</text>
+<polyline points="380,61.5 320,71.5" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="320,71.5 327.9,72.8 327,67.7" fill="#1b64be"/>
+<text x="384" y="65.6" font-size="12" fill="#1b64be" text-anchor="start">ø 32.0553</text>
+<text x="320" y="19.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="600">Discs round a central disc</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Segoe UI, Arial, sans-serif"><rect width="640" height="400" fill="#ffffff"/>
+<polygon points="50.4,281 488.3,192.1 479.6,149.1 41.7,238" fill="#c3d0dc" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="73.9" cy="276.2" rx="20" ry="20" fill="#ffffff" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="464.9" cy="196.8" rx="20" ry="20" fill="#ffffff" stroke="#1f2933" stroke-width="1.6"/>
+<polygon points="436.9,296.2 492.8,296.2 492.8,216.8 436.9,216.8" fill="#fbe3d4" stroke="#c4511a" stroke-width="1.6"/>
+<polyline points="548.8,260.5 492.8,256.5" fill="none" stroke="#c4511a" stroke-width="1.1"/>
+<polygon points="492.8,256.5 500.2,259.6 500.5,254.4" fill="#c4511a"/>
+<text x="552.8" y="264.6" font-size="12" fill="#c4511a" text-anchor="start">stack 0.9947</text>
+<polyline points="14,296.2 612.5,296.2" fill="none" stroke="#1f2933" stroke-width="2"/>
+<polygon points="111.5,211.2 387.9,165 383.1,107.8 102.9,107.8" fill="#dde5ed" stroke="#1f2933" stroke-width="1.6"/>
+<polygon points="104.2,225.3 417,161.8 406.7,110.9 93.9,174.4" fill="#e6ebf0" stroke="#1f2933" stroke-width="1.6"/>
+<text x="255.9" y="173.8" font-size="11" fill="#1f2933" text-anchor="middle">V-block</text>
+<polyline points="63,107.8 443,107.8" fill="none" stroke="#c4511a" stroke-width="1.2" stroke-dasharray="6,4"/>
+<text x="242" y="101.6" font-size="11" fill="#c4511a" text-anchor="middle">indicator reads level</text>
+<text x="320" y="19.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="600">Part in V-block on sine bar</text>
+<text x="320" y="392.3" font-size="11" fill="#66727f" text-anchor="middle">Part taper 9.4998° Sine bar 11.4750°</text>
+</svg>

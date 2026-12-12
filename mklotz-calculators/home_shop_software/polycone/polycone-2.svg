@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Segoe UI, Arial, sans-serif"><rect width="640" height="400" fill="#ffffff"/>
+<polygon points="321.1,51.9 32.3,191.9 150.7,323.9" fill="#c3d0dc" stroke="#1f2933" stroke-width="1.6"/>
+<polygon points="321.1,51.9 150.7,323.9 321.1,372.8" fill="#dde5ed" stroke="#1f2933" stroke-width="1.6"/>
+<polygon points="321.1,51.9 321.1,372.8 491.4,323.9" fill="#c3d0dc" stroke="#1f2933" stroke-width="1.6"/>
+<polygon points="321.1,51.9 491.4,323.9 609.8,191.9" fill="#dde5ed" stroke="#1f2933" stroke-width="1.6"/>
+<polyline points="319.8,49.2 311.9,33" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="31,189.2 23.2,173" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="314.1,37.5 25.3,177.5" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="25.3,177.5 33.3,176.6 31,171.9" fill="#1b64be"/>
+<polygon points="314.1,37.5 306.2,38.5 308.4,43.1" fill="#1b64be"/>
+<rect x="144.2" y="99.4" width="51" height="16.2" fill="#ffffff"/>
+<text x="169.7" y="111.7" font-size="12" fill="#1b64be" text-anchor="middle">10.8628</text>
+<polyline points="321.9,375.7 326.9,393" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="492.3,326.7 497.2,344" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="325.5,388.2 495.9,339.2" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="495.9,339.2 487.9,338.8 489.3,343.8" fill="#1b64be"/>
+<polygon points="325.5,388.2 333.5,388.6 332.1,383.6" fill="#1b64be"/>
+<rect x="405.3" y="355.6" width="10.7" height="16.2" fill="#ffffff"/>
+<text x="410.7" y="367.9" font-size="12" fill="#1b64be" text-anchor="middle">6</text>
+<text x="320" y="19.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="600">Pattern for the faces, laid flat</text>
+</svg>

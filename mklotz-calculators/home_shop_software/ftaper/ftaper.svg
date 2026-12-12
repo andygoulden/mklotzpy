@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Segoe UI, Arial, sans-serif"><rect width="640" height="400" fill="#ffffff"/>
+<polygon points="384.7,66.9 430,66.9 430,364 341.8,364" fill="#dde5ed" stroke="#1f2933" stroke-width="1.6"/>
+<polygon points="255.3,66.9 210,66.9 210,364 298.2,364" fill="#dde5ed" stroke="#1f2933" stroke-width="1.6"/>
+<polyline points="320,40 320,364" fill="none" stroke="#66727f" stroke-width="1" stroke-dasharray="12,3,3,3"/>
+<ellipse cx="320" cy="221.1" rx="42" ry="42" fill="#fbe3d4" stroke="#c4511a" stroke-width="1.6"/>
+<ellipse cx="320" cy="319.2" rx="28" ry="28" fill="#fbe3d4" stroke="#c4511a" stroke-width="1.6"/>
+<polyline points="207,179 191,179" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="207,66.9 191,66.9" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="196,179 196,66.9" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="196,66.9 193.4,74.5 198.6,74.5" fill="#1b64be"/>
+<polygon points="196,179 198.6,171.4 193.4,171.4" fill="#1b64be"/>
+<rect x="190.6" y="114.9" width="10.7" height="16.2" fill="#ffffff"/>
+<text x="196" y="127.1" font-size="12" fill="#1b64be" text-anchor="middle">1</text>
+<polyline points="433,291.1 449,291.1" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="433,66.9 449,66.9" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="444,291.1 444,66.9" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="444,66.9 441.4,74.5 446.6,74.5" fill="#1b64be"/>
+<polygon points="444,291.1 446.6,283.6 441.4,283.6" fill="#1b64be"/>
+<rect x="438.7" y="170.9" width="10.7" height="16.2" fill="#ffffff"/>
+<text x="444" y="183.2" font-size="12" fill="#1b64be" text-anchor="middle">2</text>
+<polyline points="320,179 210,179" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="320,291.1 430,291.1" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<text x="320" y="225.2" font-size="12" fill="#1f2933" text-anchor="middle">ø 0.75</text>
+<text x="320" y="323.3" font-size="12" fill="#1f2933" text-anchor="middle">ø 0.5</text>
+<text x="320" y="19.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="600">Two balls in a tapered hole</text>
+<text x="320" y="392.3" font-size="11" fill="#66727f" text-anchor="middle">Included angle 16.426°</text>
+</svg>

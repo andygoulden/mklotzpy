@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Segoe UI, Arial, sans-serif"><rect width="640" height="400" fill="#ffffff"/>
+<polygon points="288.4,355.8 351.6,355.8 320,40" fill="#c3d0dc" stroke="#1f2933" stroke-width="1.6"/>
+<polygon points="335.8,355.8 351.6,355.8 335.8,197.9" fill="#fbe3d4" stroke="#c4511a" stroke-width="1.6"/>
+<polyline points="285.4,355.8 269.4,355.8" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="285.4,40 269.4,40" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="274.4,355.8 274.4,40" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="274.4,40 271.8,47.6 277,47.6" fill="#1b64be"/>
+<polygon points="274.4,355.8 277,348.2 271.8,348.2" fill="#1b64be"/>
+<rect x="265.7" y="189.8" width="17.4" height="16.2" fill="#ffffff"/>
+<text x="274.4" y="202" font-size="12" fill="#1b64be" text-anchor="middle">10</text>
+<polyline points="288.4,40 320,40" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="335.8,358.8 335.8,376.8" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="351.6,358.8 351.6,376.8" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="317.8,371.8 335.8,371.8" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="335.8,371.8 328.2,369.2 328.2,374.4" fill="#1b64be"/>
+<polyline points="369.6,371.8 351.6,371.8" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="351.6,371.8 359.1,374.4 359.1,369.2" fill="#1b64be"/>
+<text x="343.7" y="389" font-size="12" fill="#1b64be" text-anchor="middle">0.5</text>
+<text x="320" y="19.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="600">Side view</text>
+</svg>

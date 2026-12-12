@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Segoe UI, Arial, sans-serif"><rect width="640" height="400" fill="#ffffff"/>
+<polygon points="268.1,386 371.9,386 371.9,103.5 268.1,103.5" fill="#c3d0dc" stroke="#1f2933" stroke-width="1.6"/>
+<text x="381.9" y="248.5" font-size="11" fill="#1f2933" text-anchor="start">3</text>
+<polygon points="268.1,103.5 371.9,103.5 371.9,61.1 268.1,61.1" fill="#dde5ed" stroke="#1f2933" stroke-width="1.6"/>
+<text x="381.9" y="86.1" font-size="11" fill="#1f2933" text-anchor="start">0.45</text>
+<polygon points="268.1,61.1 371.9,61.1 371.9,49.4 268.1,49.4" fill="#c3d0dc" stroke="#1f2933" stroke-width="1.6"/>
+<text x="381.9" y="59.1" font-size="11" fill="#1f2933" text-anchor="start">0.124</text>
+<polygon points="268.1,49.4 371.9,49.4 371.9,40 268.1,40" fill="#dde5ed" stroke="#1f2933" stroke-width="1.6"/>
+<text x="381.9" y="48.5" font-size="11" fill="#1f2933" text-anchor="start">0.1002</text>
+<polyline points="265.1,386 247.1,386" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="265.1,40 247.1,40" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="252.1,386 252.1,40" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="252.1,40 249.5,47.6 254.7,47.6" fill="#1b64be"/>
+<polygon points="252.1,386 254.7,378.4 249.5,378.4" fill="#1b64be"/>
+<rect x="229.9" y="204.9" width="44.3" height="16.2" fill="#ffffff"/>
+<text x="252.1" y="217.1" font-size="12" fill="#1b64be" text-anchor="middle">3.6742</text>
+<text x="320" y="19.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="600">The stack</text>
+</svg>

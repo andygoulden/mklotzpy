@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Segoe UI, Arial, sans-serif"><rect width="640" height="400" fill="#ffffff"/>
+<polygon points="32,231 608,231 608,144.6 32,144.6" fill="#dde5ed" stroke="#1f2933" stroke-width="1.6"/>
+<polyline points="14,187.8 626,187.8" fill="none" stroke="#66727f" stroke-width="1" stroke-dasharray="12,3,3,3"/>
+<rect x="304.6" y="179.7" width="30.9" height="16.2" fill="#dde5ed"/>
+<text x="320" y="191.9" font-size="12" fill="#1f2933" text-anchor="middle">work</text>
+<polyline points="140,281.4 498.2,281.4" fill="none" stroke="#66727f" stroke-width="1" stroke-dasharray="6,4"/>
+<polyline points="498.2,281.4 498.2,245.4" fill="none" stroke="#66727f" stroke-width="1" stroke-dasharray="6,4"/>
+<polyline points="140,281.4 498.2,245.4" fill="none" stroke="#c4511a" stroke-width="3"/>
+<polygon points="498.2,245.4 490.4,243.6 490.9,248.7" fill="#c4511a"/>
+<polyline points="270,281.4 270,280.9 270,280.3 270,279.8 270,279.2 270,278.7 270,278.1 269.9,277.6 269.9,277.1 269.9,276.5 269.9,276 269.9,275.4 269.8,274.9 269.8,274.4 269.8,273.8 269.7,273.3 269.7,272.7 269.7,272.2 269.6,271.6 269.6,271.1 269.5,270.6 269.5,270 269.5,269.5 269.4,268.9 269.3,268.4" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<text x="295.3" y="277.8" font-size="12" fill="#1b64be" text-anchor="middle">5.739°</text>
+<polyline points="139.7,278.4 138.1,262.5" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="497.9,242.4 496.3,226.5" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="138.6,267.5 496.8,231.5" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="496.8,231.5 489,229.6 489.5,234.8" fill="#1b64be"/>
+<polygon points="138.6,267.5 146.4,269.3 145.9,264.1" fill="#1b64be"/>
+<rect x="261.9" y="241.4" width="111.5" height="16.2" fill="#ffffff"/>
+<text x="317.7" y="253.6" font-size="12" fill="#1b64be" text-anchor="middle">slide movement 1</text>
+<polyline points="501.2,281.4 519.2,281.4" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="501.2,245.4 519.2,245.4" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="514.2,281.4 514.2,245.4" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="514.2,245.4 511.6,253 516.8,253" fill="#1b64be"/>
+<polygon points="514.2,281.4 516.8,273.8 511.6,273.8" fill="#1b64be"/>
+<text x="552.8" y="267.5" font-size="12" fill="#1b64be" text-anchor="middle">infeed 0.1</text>
+<text x="320" y="19.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="600">Compound slide angle, seen from above</text>
+</svg>

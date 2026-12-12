@@ -1,5 +1,7 @@
 # To Do List
 
+Every utility has a version with a window and drawings in [mklotz-calculators](../mklotz-calculators/index.md). The lists below are for the direct, terminal-only conversions in `mklotzpy`.
+
 ## Done
 
 3WIRE  

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Segoe UI, Arial, sans-serif"><rect width="640" height="400" fill="#ffffff"/>
+<polygon points="139.3,370.9 393.8,370.9 393.8,116.4 139.3,116.4" fill="#dde5ed" stroke="#1f2933" stroke-width="1.6"/>
+<polygon points="139.3,116.4 393.8,116.4 500.7,40 246.2,40" fill="#c3d0dc" stroke="#1f2933" stroke-width="1.6"/>
+<polygon points="393.8,370.9 500.7,294.5 500.7,40 393.8,116.4" fill="#b7c1cb" stroke="#1f2933" stroke-width="1.6"/>
+<polyline points="139.3,373.9 139.3,389.9" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="393.8,373.9 393.8,389.9" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="139.3,384.9 393.8,384.9" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="393.8,384.9 386.2,382.3 386.2,387.5" fill="#1b64be"/>
+<polygon points="139.3,384.9 146.8,387.5 146.8,382.3" fill="#1b64be"/>
+<rect x="257.8" y="376.8" width="17.4" height="16.2" fill="#ffffff"/>
+<text x="266.5" y="389" font-size="12" fill="#1b64be" text-anchor="middle">12</text>
+<polyline points="136.3,370.9 120.3,370.9" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="136.3,116.4 120.3,116.4" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="125.3,370.9 125.3,116.4" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="125.3,116.4 122.7,123.9 127.9,123.9" fill="#1b64be"/>
+<polygon points="125.3,370.9 127.9,363.3 122.7,363.3" fill="#1b64be"/>
+<rect x="116.6" y="235.5" width="17.4" height="16.2" fill="#ffffff"/>
+<text x="125.3" y="247.8" font-size="12" fill="#1b64be" text-anchor="middle">12</text>
+<polyline points="395.6,373.3 404.9,386.4" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="502.5,297 511.8,310" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="402,382.3 508.9,305.9" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="508.9,305.9 501.2,308.2 504.2,312.4" fill="#1b64be"/>
+<polygon points="402,382.3 409.6,380 406.6,375.8" fill="#1b64be"/>
+<rect x="446.7" y="336" width="17.4" height="16.2" fill="#ffffff"/>
+<text x="455.4" y="348.3" font-size="12" fill="#1b64be" text-anchor="middle">12</text>
+<text x="320" y="19.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="600">Rectangular solid</text>
+</svg>

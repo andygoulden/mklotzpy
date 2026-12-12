@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Segoe UI, Arial, sans-serif"><rect width="640" height="400" fill="#ffffff"/>
+<ellipse cx="320" cy="240.8" rx="138.6" ry="138.6" fill="#c3d0dc" stroke="#1f2933" stroke-width="1.6"/>
+<polygon points="297.8,137.2 342.2,137.2 342.2,100.1 297.8,100.1" fill="#ffffff" stroke="#1f2933" stroke-width="1"/>
+<ellipse cx="320" cy="240.8" rx="105.7" ry="105.7" fill="#dde5ed" stroke="#1f2933" stroke-width="1.6"/>
+<polygon points="335.9,135.1 335.9,40 304.1,40 304.1,135.1" fill="#fbe3d4" stroke="#c4511a" stroke-width="1.6"/>
+<polygon points="238.8,248.2 156.5,295.8 172.3,323.2 254.7,275.7" fill="#fbe3d4" stroke="#c4511a" stroke-width="1.6"/>
+<polygon points="385.3,275.7 467.7,323.2 483.5,295.8 401.2,248.2" fill="#fbe3d4" stroke="#c4511a" stroke-width="1.6"/>
+<polyline points="312,219.7 328,219.7" fill="none" stroke="#c4511a" stroke-width="1"/>
+<polyline points="320,211.7 320,227.7" fill="none" stroke="#c4511a" stroke-width="1"/>
+<polyline points="312,240.8 328,240.8" fill="none" stroke="#66727f" stroke-width="1"/>
+<polyline points="320,232.8 320,248.8" fill="none" stroke="#66727f" stroke-width="1"/>
+<text x="332" y="217.5" font-size="11" fill="#c4511a" text-anchor="start">chuck centre</text>
+<polyline points="214.3,243.8 214.3,269.8" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="425.7,243.8 425.7,269.8" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="214.3,264.8 425.7,264.8" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="425.7,264.8 418.1,262.2 418.1,267.4" fill="#1b64be"/>
+<polygon points="214.3,264.8 221.9,267.4 221.9,262.2" fill="#1b64be"/>
+<rect x="287.8" y="256.7" width="64.5" height="16.2" fill="#ffffff"/>
+<text x="320" y="269" font-size="12" fill="#1b64be" text-anchor="middle">stock ø 1</text>
+<polyline points="437.4,385.1 367.4,371.1" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="367.4,371.1 374.3,375.1 375.3,370" fill="#1b64be"/>
+<text x="441.4" y="389.2" font-size="12" fill="#1b64be" text-anchor="start">tube ø 1.3115</text>
+<text x="320" y="19.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="600">Slotted tube in a three-jaw chuck</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Segoe UI, Arial, sans-serif"><rect width="640" height="400" fill="#ffffff"/>
+<polygon points="99.9,40 99.9,84 136.6,40 173.3,84 209.9,40 246.6,84 283.3,40 320,84 356.7,40 393.4,84 430.1,40 466.7,84 503.4,40 540.1,84 540.1,40 540.1,364 540.1,320 540.1,364 503.4,320 466.7,364 430.1,320 393.4,364 356.7,320 320,364 283.3,320 246.6,364 209.9,320 173.3,364 136.6,320 99.9,364" fill="#dde5ed" stroke="#1f2933" stroke-width="1.6"/>
+<polyline points="26.5,202 613.5,202" fill="none" stroke="#66727f" stroke-width="1" stroke-dasharray="12,3,3,3"/>
+<polyline points="96.9,364 74.9,364" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="96.9,40 74.9,40" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="79.9,364 79.9,40" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="79.9,40 77.3,47.6 82.5,47.6" fill="#1b64be"/>
+<polygon points="79.9,364 82.5,356.4 77.3,356.4" fill="#1b64be"/>
+<rect x="7.3" y="193.9" width="145.1" height="16.2" fill="#ffffff"/>
+<text x="79.9" y="206.1" font-size="12" fill="#1b64be" text-anchor="middle">ø 0.1380 in / 3.50 mm</text>
+<text x="320" y="19.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="600">Closest match: 6-32 ASME</text>
+<text x="320" y="392.3" font-size="11" fill="#66727f" text-anchor="middle">32 threads per inch = 0.794 mm pitch</text>
+</svg>

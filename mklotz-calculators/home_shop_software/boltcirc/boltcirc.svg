@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Segoe UI, Arial, sans-serif"><rect width="640" height="400" fill="#ffffff"/>
+<ellipse cx="320" cy="213" rx="160.2" ry="160.2" fill="#dde5ed" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="320" cy="213" rx="103.3" ry="103.3" fill="none" stroke="#66727f" stroke-width="1" stroke-dasharray="12,3,3,3"/>
+<polyline points="147,213 493,213" fill="none" stroke="#66727f" stroke-width="1" stroke-dasharray="12,3,3,3"/>
+<polyline points="320,386 320,40" fill="none" stroke="#66727f" stroke-width="1" stroke-dasharray="12,3,3,3"/>
+<ellipse cx="423.3" cy="213" rx="25.8" ry="25.8" fill="#ffffff" stroke="#1f2933" stroke-width="1.6"/>
+<text x="423.3" y="216.8" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="600">1</text>
+<ellipse cx="351.9" cy="114.7" rx="25.8" ry="25.8" fill="#ffffff" stroke="#1f2933" stroke-width="1.6"/>
+<text x="351.9" y="118.5" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="600">2</text>
+<ellipse cx="236.4" cy="152.3" rx="25.8" ry="25.8" fill="#ffffff" stroke="#1f2933" stroke-width="1.6"/>
+<text x="236.4" y="156.1" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="600">3</text>
+<ellipse cx="236.4" cy="273.7" rx="25.8" ry="25.8" fill="#ffffff" stroke="#1f2933" stroke-width="1.6"/>
+<text x="236.4" y="277.5" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="600">4</text>
+<ellipse cx="351.9" cy="311.3" rx="25.8" ry="25.8" fill="#ffffff" stroke="#1f2933" stroke-width="1.6"/>
+<text x="351.9" y="315.1" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="600">5</text>
+<polyline points="320,213 403.6,152.3" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="403.6,152.3 396,154.6 399,158.8" fill="#1b64be"/>
+<polygon points="320,213 327.6,210.6 324.6,206.5" fill="#1b64be"/>
+<rect x="349.7" y="174.5" width="24.2" height="16.2" fill="#ffffff"/>
+<text x="361.8" y="186.8" font-size="12" fill="#1b64be" text-anchor="middle">R 1</text>
+<text x="320" y="19.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="600">Bolt circle</text>
+</svg>

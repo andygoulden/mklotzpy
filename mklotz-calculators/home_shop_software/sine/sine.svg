@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Segoe UI, Arial, sans-serif"><rect width="640" height="400" fill="#ffffff"/>
+<polygon points="14,296.9 626,296.9 626,265.4 14,265.4" fill="#c3d0dc" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="107.3" cy="240.9" rx="24.5" ry="24.5" fill="none" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="498.6" cy="206.7" rx="58.8" ry="58.8" fill="none" stroke="#1f2933" stroke-width="1.6"/>
+<polygon points="49.8,226.1 571,134.2 566.2,107.1 45.1,199" fill="#fbe3d4" stroke="#c4511a" stroke-width="1.6"/>
+<polyline points="107.3,240.9 498.6,206.7" fill="none" stroke="#66727f" stroke-width="6"/>
+<ellipse cx="107.3" cy="240.9" rx="9.8" ry="9.8" fill="#ffffff" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="498.6" cy="206.7" rx="9.8" ry="9.8" fill="#ffffff" stroke="#1f2933" stroke-width="1.6"/>
+<polyline points="107.5,243.9 109.3,263.8" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="498.8,209.7 500.6,229.6" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="108.9,258.8 500.1,224.6" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="500.1,224.6 492.4,222.7 492.8,227.8" fill="#1b64be"/>
+<polygon points="108.9,258.8 116.6,260.8 116.2,255.6" fill="#1b64be"/>
+<rect x="292.4" y="233.6" width="24.2" height="16.2" fill="#ffffff"/>
+<text x="304.5" y="245.9" font-size="12" fill="#1b64be" text-anchor="middle">r 3</text>
+<text x="107.3" y="293.6" font-size="12" fill="#1f2933" text-anchor="middle">ø 0.3750</text>
+<text x="498.6" y="293.6" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="600">ø 0.8979</text>
+<text x="320" y="19.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="600">Cylinders standing on a flat surface</text>
+<text x="320" y="392.3" font-size="11" fill="#66727f" text-anchor="middle">The plate lies at 10°</text>
+</svg>

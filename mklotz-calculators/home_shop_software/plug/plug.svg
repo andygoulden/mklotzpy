@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Segoe UI, Arial, sans-serif"><rect width="640" height="400" fill="#ffffff"/>
+<polygon points="149.3,386 490.7,386 490.7,55.7 149.3,55.7" fill="#c3d0dc" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="320" cy="220.8" rx="137.6" ry="137.6" fill="#ffffff" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="254.8" cy="271.8" rx="54.8" ry="54.8" fill="#fbe3d4" stroke="#c4511a" stroke-width="1.6"/>
+<text x="254.8" y="275.9" font-size="12" fill="#1f2933" text-anchor="middle">0.2138</text>
+<ellipse cx="373.4" cy="271.8" rx="63.8" ry="63.8" fill="#fbe3d4" stroke="#c4511a" stroke-width="1.6"/>
+<text x="373.4" y="275.9" font-size="12" fill="#1f2933" text-anchor="middle">0.2488</text>
+<ellipse cx="304.2" cy="156.1" rx="71" ry="71" fill="#fbe3d4" stroke="#c4511a" stroke-width="1.6"/>
+<text x="304.2" y="160.2" font-size="12" fill="#1f2933" text-anchor="middle">0.2768</text>
+<polyline points="182.4,217.8 182.4,35.8" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="457.6,217.8 457.6,35.8" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="182.4,40.8 457.6,40.8" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="457.6,40.8 450.1,38.3 450.1,43.4" fill="#1b64be"/>
+<polygon points="182.4,40.8 189.9,43.4 189.9,38.3" fill="#1b64be"/>
+<rect x="274.3" y="32.7" width="91.4" height="16.2" fill="#ffffff"/>
+<text x="320" y="45" font-size="12" fill="#1b64be" text-anchor="middle">hole 0.536600</text>
+<text x="320" y="19.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="600">Best set in the hole</text>
+</svg>

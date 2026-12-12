@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Segoe UI, Arial, sans-serif"><rect width="640" height="400" fill="#ffffff"/>
+<polygon points="358.9,376.3 358.9,40 400.3,40 400.3,376.3" fill="#c3d0dc" stroke="#1f2933" stroke-width="1.6"/>
+<polygon points="367.1,375.2 279.7,50.5 239.7,61.2 327.1,386" fill="#dde5ed" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="379.6" cy="80.5" rx="11" ry="11" fill="#fbe3d4" stroke="#c4511a" stroke-width="1.6"/>
+<polyline points="358.9,344.5 379.6,80.5" fill="none" stroke="#66727f" stroke-width="1" stroke-dasharray="6,4"/>
+<ellipse cx="270.2" cy="95" rx="11" ry="11" fill="#fbe3d4" stroke="#c4511a" stroke-width="1.6"/>
+<polyline points="358.9,344.5 270.2,95" fill="none" stroke="#66727f" stroke-width="1" stroke-dasharray="6,4"/>
+<polyline points="281.2,93.6 368.7,82" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="368.7,82 360.8,80.4 361.5,85.5" fill="#1b64be"/>
+<polygon points="281.2,93.6 289,95.1 288.3,90" fill="#1b64be"/>
+<rect x="302.8" y="79.7" width="44.3" height="16.2" fill="#ffffff"/>
+<text x="324.9" y="91.9" font-size="12" fill="#1b64be" text-anchor="middle">1.0000</text>
+<ellipse cx="358.9" cy="344.5" rx="10.6" ry="10.6" fill="#ffffff" stroke="#1f2933" stroke-width="1.6"/>
+<polyline points="358.9,264.5 358,264.5 357.1,264.6 356.2,264.6 355.4,264.6 354.5,264.7 353.6,264.7 352.7,264.8 351.9,264.8 351,264.9 350.1,265 349.2,265.1 348.4,265.2 347.5,265.3 346.6,265.5 345.8,265.6 344.9,265.8 344,265.9 343.2,266.1 342.3,266.3 341.5,266.4 340.6,266.6 339.8,266.8 338.9,267.1 338.1,267.3" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="338.1,267.3 346,267.9 344.7,262.8" fill="#1b64be"/>
+<polygon points="358.9,264.5 351.3,262 351.3,267.2" fill="#1b64be"/>
+<text x="346.3" y="253.8" font-size="12" fill="#1b64be" text-anchor="middle">15.06°</text>
+<text x="320" y="19.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="600">Hinged protractor</text>
+</svg>

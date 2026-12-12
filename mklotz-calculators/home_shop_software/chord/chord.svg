@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Segoe UI, Arial, sans-serif"><rect width="640" height="400" fill="#ffffff"/>
+<ellipse cx="320" cy="218.8" rx="167.2" ry="167.2" fill="#dde5ed" stroke="#1f2933" stroke-width="1.6"/>
+<polyline points="320,51.6 479,167.1 418.3,354.1 221.7,354.1 161,167.1 320,51.6" fill="none" stroke="#1b64be" stroke-width="1.4"/>
+<ellipse cx="320" cy="51.6" rx="4" ry="4" fill="#1f2933" stroke="#ffffff" stroke-width="1.5"/>
+<ellipse cx="479" cy="167.1" rx="4" ry="4" fill="#1f2933" stroke="#ffffff" stroke-width="1.5"/>
+<ellipse cx="418.3" cy="354.1" rx="4" ry="4" fill="#1f2933" stroke="#ffffff" stroke-width="1.5"/>
+<ellipse cx="221.7" cy="354.1" rx="4" ry="4" fill="#1f2933" stroke="#ffffff" stroke-width="1.5"/>
+<ellipse cx="161" cy="167.1" rx="4" ry="4" fill="#1f2933" stroke="#ffffff" stroke-width="1.5"/>
+<polyline points="314,218.8 326,218.8" fill="none" stroke="#66727f" stroke-width="1"/>
+<polyline points="320,212.8 320,224.8" fill="none" stroke="#66727f" stroke-width="1"/>
+<polyline points="321.8,49.2 333.5,33" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="480.8,164.7 492.5,148.5" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="330.6,37 489.6,152.6" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="489.6,152.6 485,146 481.9,150.2" fill="#1b64be"/>
+<polygon points="330.6,37 335.2,43.6 338.2,39.4" fill="#1b64be"/>
+<rect x="387.9" y="86.7" width="44.3" height="16.2" fill="#ffffff"/>
+<text x="410.1" y="98.9" font-size="12" fill="#1b64be" text-anchor="middle">0.5878</text>
+<polyline points="152.8,218.8 487.2,218.8" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="487.2,218.8 479.6,216.2 479.6,221.4" fill="#1b64be"/>
+<polygon points="152.8,218.8 160.4,221.4 160.4,216.2" fill="#1b64be"/>
+<rect x="307.9" y="210.7" width="24.2" height="16.2" fill="#ffffff"/>
+<text x="320" y="222.9" font-size="12" fill="#1b64be" text-anchor="middle">ø 1</text>
+<text x="320" y="19.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="600">Stepping off a circle</text>
+</svg>

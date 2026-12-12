@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Segoe UI, Arial, sans-serif"><rect width="640" height="400" fill="#ffffff"/>
+<polygon points="328.4,123.6 328.4,40 311.6,40 311.6,123.6" fill="#c3d0dc" stroke="#1f2933" stroke-width="1.6"/>
+<polygon points="211.6,296.9 139.2,338.7 147.5,353.2 219.9,311.4" fill="#c3d0dc" stroke="#1f2933" stroke-width="1.6"/>
+<polygon points="420.1,311.4 492.5,353.2 500.8,338.7 428.4,296.9" fill="#c3d0dc" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="320" cy="281.6" rx="104.4" ry="104.4" fill="#dde5ed" stroke="#1f2933" stroke-width="1.6"/>
+<polygon points="306.6,177.1 333.4,177.1 333.4,123.6 306.6,123.6" fill="#fbe3d4" stroke="#c4511a" stroke-width="1.6"/>
+<polyline points="312,244 328,244" fill="none" stroke="#c4511a" stroke-width="1"/>
+<polyline points="320,236 320,252" fill="none" stroke="#c4511a" stroke-width="1"/>
+<polyline points="312,281.6 328,281.6" fill="none" stroke="#66727f" stroke-width="1"/>
+<polyline points="320,273.6 320,289.6" fill="none" stroke="#66727f" stroke-width="1"/>
+<polyline points="393.4,134.3 333.4,150.3" fill="none" stroke="#c4511a" stroke-width="1.1"/>
+<polygon points="333.4,150.3 341.3,150.9 340,145.9" fill="#c4511a"/>
+<text x="397.4" y="138.5" font-size="12" fill="#c4511a" text-anchor="start">packing 0.4006</text>
+<polyline points="280.4,244 266.4,244" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="280.4,281.6 266.4,281.6" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="271.4,244 271.4,281.6" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="271.4,281.6 274,274 268.9,274" fill="#1b64be"/>
+<polygon points="271.4,244 268.9,251.5 274,251.5" fill="#1b64be"/>
+<text x="219.4" y="266.9" font-size="12" fill="#1b64be" text-anchor="middle">offset 0.28125</text>
+<polyline points="283.4,244 320,244" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="283.4,281.6 320,281.6" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="320,281.6 418.1,317.3" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="418.1,317.3 411.9,312.3 410.1,317.1" fill="#1b64be"/>
+<polygon points="320,281.6 326.2,286.6 328,281.7" fill="#1b64be"/>
+<rect x="336.8" y="291.3" width="64.5" height="16.2" fill="#ffffff"/>
+<text x="369.1" y="303.6" font-size="12" fill="#1b64be" text-anchor="middle">R 0.78125</text>
+<text x="332" y="245.8" font-size="11" fill="#c4511a" text-anchor="start">chuck centre</text>
+<text x="320" y="19.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="600">Packed work in a three-jaw chuck</text>
+</svg>

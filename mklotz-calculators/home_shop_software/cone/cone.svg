@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Segoe UI, Arial, sans-serif"><rect width="640" height="400" fill="#ffffff"/>
+<polygon points="428.1,57.2 411.9,52.3 395.5,48.2 378.9,44.9 362.2,42.5 345.3,40.8 328.5,40 311.5,40 294.7,40.8 277.8,42.5 261.1,44.9 244.5,48.2 228.1,52.3 211.9,57.2 255.2,188.7 264.9,185.8 274.7,183.3 284.7,181.4 294.7,179.9 304.8,178.9 314.9,178.4 325.1,178.4 335.2,178.9 345.3,179.9 355.3,181.4 365.3,183.3 375.1,185.8 384.8,188.7" fill="#dde5ed" stroke="#1f2933" stroke-width="1.6"/>
+<polyline points="382.9,188.1 424.8,56.1" fill="none" stroke="#c4511a" stroke-width="1.2" stroke-dasharray="6,4"/>
+<polyline points="314,386 326,386" fill="none" stroke="#66727f" stroke-width="1"/>
+<polyline points="320,380 320,392" fill="none" stroke="#66727f" stroke-width="1"/>
+<polyline points="320,386 384.8,188.7" fill="none" stroke="#66727f" stroke-width="1" stroke-dasharray="6,4"/>
+<polyline points="320,386 255.2,188.7" fill="none" stroke="#66727f" stroke-width="1" stroke-dasharray="6,4"/>
+<polyline points="329.4,357.5 328.6,357.3 327.8,357 327.1,356.8 326.3,356.7 325.5,356.5 324.7,356.4 324,356.3 323.2,356.2 322.4,356.1 321.6,356 320.8,356 320,356 319.2,356 318.4,356 317.6,356.1 316.8,356.2 316,356.3 315.3,356.4 314.5,356.5 313.7,356.7 312.9,356.8 312.2,357 311.4,357.3 310.6,357.5" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="310.6,357.5 318.6,357.7 317.1,352.8" fill="#1b64be"/>
+<polygon points="329.4,357.5 322.9,352.8 321.4,357.7" fill="#1b64be"/>
+<text x="320" y="347" font-size="12" fill="#1b64be" text-anchor="middle">36.39°</text>
+<polyline points="320,386 293.7,180" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="293.7,180 292.1,187.8 297.2,187.2" fill="#1b64be"/>
+<polygon points="320,386 321.6,378.2 316.5,378.8" fill="#1b64be"/>
+<rect x="284.7" y="274.9" width="44.3" height="16.2" fill="#ffffff"/>
+<text x="306.8" y="287.1" font-size="12" fill="#1b64be" text-anchor="middle">15.075</text>
+<polyline points="320,386 363.8,42.7" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="363.8,42.7 360.3,49.9 365.5,50.5" fill="#1b64be"/>
+<polygon points="320,386 323.5,378.8 318.4,378.2" fill="#1b64be"/>
+<rect x="319.8" y="206.2" width="44.3" height="16.2" fill="#ffffff"/>
+<text x="341.9" y="218.5" font-size="12" fill="#1b64be" text-anchor="middle">25.125</text>
+<text x="320" y="19.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="600">Flat pattern</text>
+</svg>

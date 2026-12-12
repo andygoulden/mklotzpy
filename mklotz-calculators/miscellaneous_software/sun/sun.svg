@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Segoe UI, Arial, sans-serif"><rect width="640" height="400" fill="#ffffff"/>
+<ellipse cx="320" cy="202" rx="150.4" ry="150.4" fill="#eaf3fa" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="320" cy="202" rx="100.2" ry="100.2" fill="none" stroke="#c5d5e2" stroke-width="0.8"/>
+<text x="332" y="99.2" font-size="10" fill="#66727f" text-anchor="middle">30°</text>
+<ellipse cx="320" cy="202" rx="50.1" ry="50.1" fill="none" stroke="#c5d5e2" stroke-width="0.8"/>
+<text x="332" y="149.3" font-size="10" fill="#66727f" text-anchor="middle">60°</text>
+<polyline points="320,202 320,51.6" fill="none" stroke="#c5d5e2" stroke-width="0.8"/>
+<text x="320" y="45.2" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="600">N</text>
+<polyline points="320,202 470.4,202" fill="none" stroke="#c5d5e2" stroke-width="0.8"/>
+<text x="480.9" y="206.1" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="600">E</text>
+<polyline points="320,202 320,352.4" fill="none" stroke="#c5d5e2" stroke-width="0.8"/>
+<text x="320" y="367" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="600">S</text>
+<polyline points="320,202 169.6,202" fill="none" stroke="#c5d5e2" stroke-width="0.8"/>
+<text x="159.1" y="206.1" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="600">W</text>
+<polyline points="451.8,131.2 451.3,133.5 450.7,135.8 450.1,138 449.4,140.2 448.7,142.3 447.9,144.4 447.1,146.5 446.2,148.6 445.4,150.6 444.4,152.6 443.4,154.5 442.4,156.4 441.4,158.3 440.3,160.1 439.2,161.9 438,163.7 436.8,165.4 435.6,167.1 434.4,168.8 433.1,170.5 431.8,172.1 430.5,173.6 429.2,175.2 427.8,176.7 426.4,178.2 425,179.6 423.5,181 422.1,182.4 420.6,183.8 419.1,185.1 417.6,186.4 416,187.7 414.5,188.9 412.9,190.2 411.3,191.3 409.7,192.5 408.1,193.6 406.4,194.7 404.8,195.8 403.1,196.9 401.4,197.9 399.7,198.9 398,199.9 396.3,200.8 394.6,201.7 392.9,202.6 391.1,203.5 389.4,204.3 387.6,205.1 385.8,205.9 384,206.7 382.2,207.4 380.4,208.2 378.6,208.9 376.8,209.5 375,210.2 373.1,210.8 371.3,211.4 369.4,212 367.6,212.6 365.7,213.1 363.9,213.6 362,214.1 360.1,214.5 358.2,215 356.4,215.4 354.5,215.8 352.6,216.2 350.7,216.5 348.8,216.9 346.9,217.2 345,217.5 343.1,217.7 341.1,218 339.2,218.2 337.3,218.4 335.4,218.6 333.5,218.8 331.6,218.9 329.6,219 327.7,219.1 325.8,219.2 323.9,219.2 321.9,219.3 320,219.3 318.1,219.3 316.1,219.2 314.2,219.2 312.3,219.1 310.4,219 308.4,218.9 306.5,218.8 304.6,218.6 302.7,218.4 300.8,218.2 298.9,218 296.9,217.7 295,217.5 293.1,217.2 291.2,216.9 289.3,216.5 287.4,216.2 285.5,215.8 283.6,215.4 281.8,215 279.9,214.5 278,214.1 276.1,213.6 274.3,213.1 272.4,212.6 270.6,212 268.7,211.4 266.9,210.8 265,210.2 263.2,209.5 261.4,208.9 259.6,208.2 257.8,207.4 256,206.7 254.2,205.9 252.4,205.1 250.6,204.3 248.9,203.5 247.1,202.6 245.4,201.7 243.7,200.8 242,199.9 240.3,198.9 238.6,197.9 236.9,196.9 235.2,195.8 233.6,194.7 231.9,193.6 230.3,192.5 228.7,191.3 227.1,190.2 225.5,188.9 224,187.7 222.4,186.4 220.9,185.1 219.4,183.8 217.9,182.4 216.5,181 215,179.6 213.6,178.2 212.2,176.7 210.8,175.2 209.5,173.6 208.2,172.1 206.9,170.5 205.6,168.8 204.4,167.1 203.2,165.4 202,163.7 200.8,161.9 199.7,160.1 198.6,158.3 197.6,156.4 196.6,154.5 195.6,152.6 194.6,150.6 193.7,148.6 192.9,146.5 192.1,144.4 191.3,142.3 190.6,140.2 189.9,138 189.3,135.8 188.7,133.5 188.2,131.2" fill="none" stroke="#c4511a" stroke-width="2"/>
+<ellipse cx="450.8" cy="135.6" rx="2.5" ry="2.5" fill="#c4511a" stroke="#ffffff" stroke-width="1.5"/>
+<text x="450.8" y="151" font-size="10" fill="#66727f" text-anchor="middle">5</text>
+<ellipse cx="440.4" cy="160" rx="2.5" ry="2.5" fill="#c4511a" stroke="#ffffff" stroke-width="1.5"/>
+<text x="440.4" y="175.4" font-size="10" fill="#66727f" text-anchor="middle">6</text>
+<ellipse cx="425.1" cy="179.5" rx="2.5" ry="2.5" fill="#c4511a" stroke="#ffffff" stroke-width="1.5"/>
+<text x="425.1" y="195" font-size="10" fill="#66727f" text-anchor="middle">7</text>
+<ellipse cx="406.6" cy="194.6" rx="2.5" ry="2.5" fill="#c4511a" stroke="#ffffff" stroke-width="1.5"/>
+<text x="406.6" y="210.1" font-size="10" fill="#66727f" text-anchor="middle">8</text>
+<ellipse cx="386" cy="205.9" rx="2.5" ry="2.5" fill="#c4511a" stroke="#ffffff" stroke-width="1.5"/>
+<text x="386" y="221.3" font-size="10" fill="#66727f" text-anchor="middle">9</text>
+<ellipse cx="364" cy="213.6" rx="2.5" ry="2.5" fill="#c4511a" stroke="#ffffff" stroke-width="1.5"/>
+<text x="364" y="229" font-size="10" fill="#66727f" text-anchor="middle">10</text>
+<ellipse cx="341.3" cy="218" rx="2.5" ry="2.5" fill="#c4511a" stroke="#ffffff" stroke-width="1.5"/>
+<text x="341.3" y="233.4" font-size="10" fill="#66727f" text-anchor="middle">11</text>
+<ellipse cx="318.2" cy="219.3" rx="2.5" ry="2.5" fill="#c4511a" stroke="#ffffff" stroke-width="1.5"/>
+<text x="318.2" y="234.7" font-size="10" fill="#66727f" text-anchor="middle">12</text>
+<ellipse cx="295.2" cy="217.5" rx="2.5" ry="2.5" fill="#c4511a" stroke="#ffffff" stroke-width="1.5"/>
+<text x="295.2" y="232.9" font-size="10" fill="#66727f" text-anchor="middle">13</text>
+<ellipse cx="272.6" cy="212.6" rx="2.5" ry="2.5" fill="#c4511a" stroke="#ffffff" stroke-width="1.5"/>
+<text x="272.6" y="228" font-size="10" fill="#66727f" text-anchor="middle">14</text>
+<ellipse cx="250.8" cy="204.4" rx="2.5" ry="2.5" fill="#c4511a" stroke="#ffffff" stroke-width="1.5"/>
+<text x="250.8" y="219.8" font-size="10" fill="#66727f" text-anchor="middle">15</text>
+<ellipse cx="230.4" cy="192.6" rx="2.5" ry="2.5" fill="#c4511a" stroke="#ffffff" stroke-width="1.5"/>
+<text x="230.4" y="208" font-size="10" fill="#66727f" text-anchor="middle">16</text>
+<ellipse cx="212.3" cy="176.8" rx="2.5" ry="2.5" fill="#c4511a" stroke="#ffffff" stroke-width="1.5"/>
+<text x="212.3" y="192.3" font-size="10" fill="#66727f" text-anchor="middle">17</text>
+<ellipse cx="197.7" cy="156.6" rx="2.5" ry="2.5" fill="#c4511a" stroke="#ffffff" stroke-width="1.5"/>
+<text x="197.7" y="172" font-size="10" fill="#66727f" text-anchor="middle">18</text>
+<polyline points="320,202 320,219.3" fill="none" stroke="#66727f" stroke-width="1" stroke-dasharray="6,4"/>
+<ellipse cx="320" cy="219.3" rx="10" ry="10" fill="#f5b301" stroke="#ffffff" stroke-width="1.5"/>
+<text x="320" y="19.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="600">The sky, with the sun's path that day</text>
+<text x="320" y="392.3" font-size="11" fill="#66727f" text-anchor="middle">Looking down on you at the centre. Edge = horizon, centre = overhead. Hours are standard time.</text>
+</svg>

@@ -1,0 +1,6 @@
+# Built by tools/build_exe.py
+*.exe
+# Python leftovers
+__pycache__/
+# Output from the photo calculator
+PHOTO.TXT

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Segoe UI, Arial, sans-serif"><rect width="640" height="400" fill="#ffffff"/>
+<polygon points="14,215.5 626,215.5 626,40 14,40" fill="#c3d0dc" stroke="#1f2933" stroke-width="1.6"/>
+<polygon points="37.4,364 567.2,364 567.2,215.5 37.4,215.5" fill="#dde5ed" stroke="#1f2933" stroke-width="1.6"/>
+<polyline points="36.7,215.5 36.7,114.2" fill="none" stroke="#1f2933" stroke-width="1.6"/>
+<text x="36.7" y="109.4" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="600">0</text>
+<polyline points="107.5,215.5 107.5,154.8" fill="none" stroke="#1f2933" stroke-width="1"/>
+<polyline points="178.3,215.5 178.3,154.8" fill="none" stroke="#1f2933" stroke-width="1"/>
+<polyline points="249.2,215.5 249.2,154.8" fill="none" stroke="#1f2933" stroke-width="1"/>
+<polyline points="320,215.5 320,154.8" fill="none" stroke="#1f2933" stroke-width="1"/>
+<polyline points="390.8,215.5 390.8,154.8" fill="none" stroke="#1f2933" stroke-width="1"/>
+<polyline points="461.7,215.5 461.7,154.8" fill="none" stroke="#1f2933" stroke-width="1"/>
+<polyline points="532.5,215.5 532.5,154.8" fill="none" stroke="#1f2933" stroke-width="1"/>
+<polyline points="603.3,215.5 603.3,114.2" fill="none" stroke="#1f2933" stroke-width="1.6"/>
+<text x="603.3" y="109.4" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="600">1</text>
+<polyline points="54.4,215.5 54.4,283" fill="none" stroke="#1f2933" stroke-width="1"/>
+<text x="54.4" y="297.1" font-size="12" fill="#1f2933" text-anchor="middle">0</text>
+<polyline points="178.3,215.5 178.3,283" fill="none" stroke="#c4511a" stroke-width="2.5"/>
+<text x="178.3" y="297.1" font-size="12" fill="#c4511a" text-anchor="middle" font-weight="600">1</text>
+<polyline points="302.3,215.5 302.3,283" fill="none" stroke="#1f2933" stroke-width="1"/>
+<text x="302.3" y="297.1" font-size="12" fill="#1f2933" text-anchor="middle">2</text>
+<polyline points="426.2,215.5 426.2,283" fill="none" stroke="#1f2933" stroke-width="1"/>
+<text x="426.2" y="297.1" font-size="12" fill="#1f2933" text-anchor="middle">3</text>
+<polyline points="550.2,215.5 550.2,283" fill="none" stroke="#1f2933" stroke-width="1"/>
+<text x="550.2" y="297.1" font-size="12" fill="#1f2933" text-anchor="middle">4</text>
+<text x="320" y="19.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="600">Vernier set at one reading past zero</text>
+<text x="320" y="392.3" font-size="11" fill="#66727f" text-anchor="middle">The highlighted lines coincide at 1, so the reading is 0.03125</text>
+</svg>

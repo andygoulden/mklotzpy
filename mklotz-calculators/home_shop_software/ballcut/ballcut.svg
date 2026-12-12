@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Segoe UI, Arial, sans-serif"><rect width="640" height="400" fill="#ffffff"/>
+<polygon points="505.7,362.9 134.3,362.9 134.3,40 505.7,40" fill="#dde5ed" stroke="#1f2933" stroke-width="1.6"/>
+<polygon points="505.7,40 505.7,201.5 505.1,201.5 505.1,187.4 503.2,187.4 503.2,173.4 500.2,173.4 500.2,159.7 495.9,159.7 495.9,146.2 490.5,146.2 490.5,133.2 484,133.2 484,120.7 476.5,120.7 476.5,108.8 467.9,108.8 467.9,97.7 458.4,97.7 458.4,87.3 448,87.3 448,77.8 436.8,77.8 436.8,69.2 424.9,69.2 424.9,61.6 412.4,61.6 412.4,55.1 399.4,55.1 399.4,49.7 386,49.7 386,45.5 372.3,45.5 372.3,42.5 358.3,42.5 358.3,40.6 344.2,40.6 344.2,40 344.2,40 344.2,40" fill="#ffffff" stroke="#c4511a" stroke-width="1.1"/>
+<polygon points="505.7,362.9 505.7,201.5 505.1,201.5 505.1,215.5 503.2,215.5 503.2,229.5 500.2,229.5 500.2,243.2 495.9,243.2 495.9,256.7 490.5,256.7 490.5,269.7 484,269.7 484,282.2 476.5,282.2 476.5,294.1 467.9,294.1 467.9,305.2 458.4,305.2 458.4,315.6 448,315.6 448,325.1 436.8,325.1 436.8,333.7 424.9,333.7 424.9,341.3 412.4,341.3 412.4,347.8 399.4,347.8 399.4,353.2 386,353.2 386,357.4 372.3,357.4 372.3,360.4 358.3,360.4 358.3,362.3 344.2,362.3 344.2,362.9 344.2,362.9 344.2,362.9" fill="#ffffff" stroke="#c4511a" stroke-width="1.1"/>
+<ellipse cx="344.2" cy="201.5" rx="161.5" ry="161.5" fill="none" stroke="#1b64be" stroke-width="1.4" stroke-dasharray="6,4"/>
+<polyline points="529.9,201.5 110.1,201.5" fill="none" stroke="#66727f" stroke-width="1" stroke-dasharray="12,3,3,3"/>
+<polyline points="131.3,362.9 111.3,362.9" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="131.3,40 111.3,40" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="116.3,362.9 116.3,40" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="116.3,40 113.7,47.6 118.9,47.6" fill="#1b64be"/>
+<polygon points="116.3,362.9 118.9,355.3 113.7,355.3" fill="#1b64be"/>
+<rect x="90.8" y="193.4" width="51" height="16.2" fill="#ffffff"/>
+<text x="116.3" y="205.6" font-size="12" fill="#1b64be" text-anchor="middle">stock 1</text>
+<polyline points="182.8,365.9 182.8,389.9" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="505.7,365.9 505.7,389.9" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="182.8,384.9 505.7,384.9" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="505.7,384.9 498.1,382.3 498.1,387.5" fill="#1b64be"/>
+<polygon points="182.8,384.9 190.3,387.5 190.3,382.3" fill="#1b64be"/>
+<rect x="315.3" y="376.8" width="57.8" height="16.2" fill="#ffffff"/>
+<text x="344.2" y="389" font-size="12" fill="#1b64be" text-anchor="middle">ball ø 1</text>
+<text x="320" y="19.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="600">Incremental cuts (tool works from the right-hand end)</text>
+</svg>

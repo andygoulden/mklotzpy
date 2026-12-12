@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Segoe UI, Arial, sans-serif"><rect width="640" height="400" fill="#ffffff"/>
+<polyline points="32.3,356 616,356" fill="none" stroke="#b8c1ca" stroke-width="1"/>
+<text x="25.3" y="359.8" font-size="11" fill="#66727f" text-anchor="end">0</text>
+<polyline points="32.3,278.5 616,278.5" fill="none" stroke="#e4e8ec" stroke-width="1"/>
+<text x="25.3" y="282.3" font-size="11" fill="#66727f" text-anchor="end">5</text>
+<polyline points="32.3,201 616,201" fill="none" stroke="#e4e8ec" stroke-width="1"/>
+<text x="25.3" y="204.8" font-size="11" fill="#66727f" text-anchor="end">10</text>
+<polyline points="32.3,123.5 616,123.5" fill="none" stroke="#e4e8ec" stroke-width="1"/>
+<text x="25.3" y="127.3" font-size="11" fill="#66727f" text-anchor="end">15</text>
+<polyline points="32.3,46 616,46" fill="none" stroke="#e4e8ec" stroke-width="1"/>
+<text x="25.3" y="49.8" font-size="11" fill="#66727f" text-anchor="end">20</text>
+<polyline points="32.3,356 32.3,360" fill="none" stroke="#b8c1ca" stroke-width="1"/>
+<text x="32.3" y="374.2" font-size="11" fill="#66727f" text-anchor="middle">1</text>
+<polyline points="149.1,356 149.1,360" fill="none" stroke="#b8c1ca" stroke-width="1"/>
+<text x="149.1" y="374.2" font-size="11" fill="#66727f" text-anchor="middle">2</text>
+<polyline points="265.8,356 265.8,360" fill="none" stroke="#b8c1ca" stroke-width="1"/>
+<text x="265.8" y="374.2" font-size="11" fill="#66727f" text-anchor="middle">3</text>
+<polyline points="382.5,356 382.5,360" fill="none" stroke="#b8c1ca" stroke-width="1"/>
+<text x="382.5" y="374.2" font-size="11" fill="#66727f" text-anchor="middle">4</text>
+<polyline points="499.3,356 499.3,360" fill="none" stroke="#b8c1ca" stroke-width="1"/>
+<text x="499.3" y="374.2" font-size="11" fill="#66727f" text-anchor="middle">5</text>
+<polyline points="616,356 616,360" fill="none" stroke="#b8c1ca" stroke-width="1"/>
+<text x="616" y="374.2" font-size="11" fill="#66727f" text-anchor="middle">6</text>
+<polyline points="382.5,46 382.5,356" fill="none" stroke="#66727f" stroke-width="1" stroke-dasharray="6,4"/>
+<text x="377.5" y="59.2" font-size="11" fill="#66727f" text-anchor="end">M = 4</text>
+<ellipse cx="32.3" cy="263" rx="4.5" ry="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<ellipse cx="149.1" cy="123.5" rx="4.5" ry="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<ellipse cx="265.8" cy="46" rx="4.5" ry="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<ellipse cx="382.5" cy="123.5" rx="4.5" ry="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<ellipse cx="499.3" cy="263" rx="4.5" ry="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<ellipse cx="616" cy="340.5" rx="4.5" ry="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<text x="320" y="19.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="600">Combinations of 6 things</text>
+<text x="32.3" y="39.8" font-size="11" fill="#66727f" text-anchor="start">Number of combinations</text>
+<text x="324.2" y="391.8" font-size="11" fill="#66727f" text-anchor="middle">How many are taken (M)</text>
+</svg>

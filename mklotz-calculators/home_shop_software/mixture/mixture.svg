@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Segoe UI, Arial, sans-serif"><rect width="640" height="400" fill="#ffffff"/>
+<polygon points="14,352.8 155.2,352.8 155.2,281.7 14,281.7" fill="#4a90d6" stroke="none" stroke-width="0"/>
+<polyline points="14,40 14,352.8 155.2,352.8 155.2,40" fill="none" stroke="#1f2933" stroke-width="2"/>
+<text x="84.6" y="372.8" font-size="12" fill="#1f2933" text-anchor="middle">A</text>
+<text x="84.6" y="389" font-size="12" fill="#1f2933" text-anchor="middle">1 at 10%</text>
+<polygon points="249.4,352.8 390.6,352.8 390.6,139.5 249.4,139.5" fill="#deeefa" stroke="none" stroke-width="0"/>
+<polyline points="249.4,40 249.4,352.8 390.6,352.8 390.6,40" fill="none" stroke="#1f2933" stroke-width="2"/>
+<text x="320" y="372.8" font-size="12" fill="#1f2933" text-anchor="middle">B</text>
+<text x="320" y="389" font-size="12" fill="#1f2933" text-anchor="middle">3 at 0%</text>
+<polygon points="484.8,352.8 626,352.8 626,68.4 484.8,68.4" fill="#b9d6f1" stroke="none" stroke-width="0"/>
+<polyline points="484.8,40 484.8,352.8 626,352.8 626,40" fill="none" stroke="#1f2933" stroke-width="2"/>
+<text x="555.4" y="372.8" font-size="12" fill="#1f2933" text-anchor="middle">mixture</text>
+<text x="555.4" y="389" font-size="12" fill="#1f2933" text-anchor="middle">4 at 2.5%</text>
+<text x="202.3" y="217.5" font-size="20" fill="#1f2933" text-anchor="middle">+</text>
+<text x="437.7" y="217.5" font-size="20" fill="#1f2933" text-anchor="middle">=</text>
+<text x="320" y="19.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="600">Mixing A and B</text>
+</svg>

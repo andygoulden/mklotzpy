@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Segoe UI, Arial, sans-serif"><rect width="640" height="400" fill="#ffffff"/>
+<polygon points="168.3,67.9 191.6,101.6 199.4,101.6 222.7,67.9 230.5,67.9 253.9,101.6 261.6,101.6 285,67.9 292.8,67.9 316.1,101.6 323.9,101.6 347.2,67.9 355,67.9 378.4,101.6 386.1,101.6 409.5,67.9 417.3,67.9 440.6,101.6 448.4,101.6 471.7,67.9 471.7,345.5 448.4,379.2 440.6,379.2 417.3,345.5 409.5,345.5 386.1,379.2 378.4,379.2 355,345.5 347.2,345.5 323.9,379.2 316.1,379.2 292.8,345.5 285,345.5 261.6,379.2 253.9,379.2 230.5,345.5 222.7,345.5 199.4,379.2 191.6,379.2 168.3,345.5" fill="#dde5ed" stroke="#1f2933" stroke-width="1.6"/>
+<polyline points="133.2,223.5 506.8,223.5" fill="none" stroke="#66727f" stroke-width="1" stroke-dasharray="12,3,3,3"/>
+<ellipse cx="257.7" cy="79.1" rx="18" ry="18" fill="#fbe3d4" stroke="#c4511a" stroke-width="1.6"/>
+<ellipse cx="320" cy="79.1" rx="18" ry="18" fill="#fbe3d4" stroke="#c4511a" stroke-width="1.6"/>
+<ellipse cx="288.9" cy="368" rx="18" ry="18" fill="#fbe3d4" stroke="#c4511a" stroke-width="1.6"/>
+<polyline points="288.9,61.1 500.5,61.1" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="288.9,386 500.5,386" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="503.5,386 519.5,386" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="503.5,61.1 519.5,61.1" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="514.5,386 514.5,61.1" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="514.5,61.1 511.9,68.7 517.1,68.7" fill="#1b64be"/>
+<polygon points="514.5,386 517.1,378.4 511.9,378.4" fill="#1b64be"/>
+<rect x="445.3" y="215.5" width="138.4" height="16.2" fill="#ffffff"/>
+<text x="514.5" y="227.7" font-size="12" fill="#1b64be" text-anchor="middle">over wires 0.2609 in</text>
+<polyline points="161.4,359 141.4,359" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="161.4,88.1 141.4,88.1" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="146.4,359 146.4,88.1" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="146.4,88.1 143.8,95.7 149,95.7" fill="#1b64be"/>
+<polygon points="146.4,359 149,351.4 143.8,351.4" fill="#1b64be"/>
+<rect x="80.5" y="215.5" width="131.7" height="16.2" fill="#ffffff"/>
+<text x="146.4" y="227.7" font-size="12" fill="#1b64be" text-anchor="middle">pitch dia 0.2175 in</text>
+<polyline points="221.7,41.1 257.7,61.1" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="257.7,61.1 252.4,55.2 249.9,59.7" fill="#1b64be"/>
+<text x="217.7" y="45.2" font-size="12" fill="#1b64be" text-anchor="end">wire ø 0.0289 in</text>
+<text x="320" y="19.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="600">Three wires on a 60° thread</text>
+</svg>

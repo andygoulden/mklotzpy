@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Segoe UI, Arial, sans-serif"><rect width="640" height="400" fill="#ffffff"/>
+<polygon points="14,163.8 560.4,163.8 560.4,98.2 14,98.2" fill="#dde5ed" stroke="#1f2933" stroke-width="1.6"/>
+<polygon points="14,284 626,284 626,218.4 14,218.4" fill="#fbe3d4" stroke="#c4511a" stroke-width="1.6"/>
+<polyline points="560.4,316.8 560.4,87.2" fill="none" stroke="#66727f" stroke-width="1" stroke-dasharray="6,4"/>
+<text x="287.2" y="135.1" font-size="12" fill="#1f2933" text-anchor="middle">before</text>
+<text x="287.2" y="255.3" font-size="12" fill="#1f2933" text-anchor="middle">+100 °F</text>
+<polyline points="14,95.2 14,77.2" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="560.4,95.2 560.4,77.2" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="14,82.2 560.4,82.2" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="560.4,82.2 552.9,79.6 552.9,84.8" fill="#1b64be"/>
+<polygon points="14,82.2 21.6,84.8 21.6,79.6" fill="#1b64be"/>
+<rect x="271.8" y="74.1" width="30.9" height="16.2" fill="#ffffff"/>
+<text x="287.2" y="86.3" font-size="12" fill="#1b64be" text-anchor="middle">1 in</text>
+<polyline points="560.4,287 560.4,305" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="626,287 626,305" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="560.4,300 626,300" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="626,300 618.4,297.4 618.4,302.6" fill="#1b64be"/>
+<polygon points="560.4,300 568,302.6 568,297.4" fill="#1b64be"/>
+<text x="593.2" y="317.2" font-size="12" fill="#1b64be" text-anchor="middle">0.001244 in</text>
+<text x="320" y="19.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="600">Thermal expansion</text>
+<text x="320" y="392.3" font-size="11" fill="#66727f" text-anchor="middle">Change in length exaggerated</text>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Segoe UI, Arial, sans-serif"><rect width="640" height="400" fill="#ffffff"/>
+<polygon points="149.4,298.3 149.4,103.4 246.9,103.4 256.8,103.6 266.6,104.4 276.4,105.6 286.1,107.3 295.8,109.6 305.3,112.3 314.6,115.5 323.8,119.1 332.7,123.3 341.5,127.8 350,132.9 358.3,138.3 366.2,144.1 373.9,150.4 381.2,157 388.2,164 394.8,171.3 401,179 406.9,186.9 412.3,195.2 417.3,203.7 421.9,212.4 426,221.4 429.7,230.6 432.9,239.9 435.6,249.4 437.8,259 439.6,268.8 440.8,278.6 441.6,288.4 441.8,298.3 441.8,386 149.4,386" fill="#dde5ed" stroke="#1f2933" stroke-width="1.6"/>
+<ellipse cx="246.9" cy="79" rx="24.4" ry="24.4" fill="none" stroke="#c4511a" stroke-width="0.8"/>
+<ellipse cx="266" cy="79.8" rx="24.4" ry="24.4" fill="none" stroke="#c4511a" stroke-width="0.8"/>
+<ellipse cx="285" cy="82.3" rx="24.4" ry="24.4" fill="none" stroke="#c4511a" stroke-width="0.8"/>
+<ellipse cx="303.7" cy="86.5" rx="24.4" ry="24.4" fill="none" stroke="#c4511a" stroke-width="0.8"/>
+<ellipse cx="321.9" cy="92.2" rx="24.4" ry="24.4" fill="#fbe3d4" stroke="#c4511a" stroke-width="1.6"/>
+<ellipse cx="339.6" cy="99.5" rx="24.4" ry="24.4" fill="none" stroke="#c4511a" stroke-width="0.8"/>
+<ellipse cx="356.5" cy="108.4" rx="24.4" ry="24.4" fill="none" stroke="#c4511a" stroke-width="0.8"/>
+<ellipse cx="372.7" cy="118.6" rx="24.4" ry="24.4" fill="none" stroke="#c4511a" stroke-width="0.8"/>
+<ellipse cx="387.9" cy="130.3" rx="24.4" ry="24.4" fill="none" stroke="#c4511a" stroke-width="0.8"/>
+<ellipse cx="402" cy="143.2" rx="24.4" ry="24.4" fill="none" stroke="#c4511a" stroke-width="0.8"/>
+<ellipse cx="414.9" cy="157.3" rx="24.4" ry="24.4" fill="none" stroke="#c4511a" stroke-width="0.8"/>
+<ellipse cx="426.5" cy="172.5" rx="24.4" ry="24.4" fill="none" stroke="#c4511a" stroke-width="0.8"/>
+<ellipse cx="436.8" cy="188.6" rx="24.4" ry="24.4" fill="none" stroke="#c4511a" stroke-width="0.8"/>
+<ellipse cx="445.7" cy="205.6" rx="24.4" ry="24.4" fill="none" stroke="#c4511a" stroke-width="0.8"/>
+<ellipse cx="453" cy="223.3" rx="24.4" ry="24.4" fill="none" stroke="#c4511a" stroke-width="0.8"/>
+<ellipse cx="458.7" cy="241.5" rx="24.4" ry="24.4" fill="none" stroke="#c4511a" stroke-width="0.8"/>
+<ellipse cx="462.9" cy="260.2" rx="24.4" ry="24.4" fill="none" stroke="#c4511a" stroke-width="0.8"/>
+<ellipse cx="465.4" cy="279.2" rx="24.4" ry="24.4" fill="none" stroke="#c4511a" stroke-width="0.8"/>
+<ellipse cx="466.2" cy="298.3" rx="24.4" ry="24.4" fill="none" stroke="#c4511a" stroke-width="0.8"/>
+<polyline points="246.9,298.3 321.9,92.2" fill="none" stroke="#66727f" stroke-width="1" stroke-dasharray="6,4"/>
+<polyline points="246.9,317.8 246.9,40" fill="none" stroke="#66727f" stroke-width="1" stroke-dasharray="12,3,3,3"/>
+<polyline points="246.9,76 246.9,52" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="321.9,76 321.9,52" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="246.9,57 321.9,57" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="321.9,57 314.3,54.4 314.3,59.6" fill="#1b64be"/>
+<polygon points="246.9,57 254.5,59.6 254.5,54.4" fill="#1b64be"/>
+<rect x="258.9" y="48.9" width="51" height="16.2" fill="#ffffff"/>
+<text x="284.4" y="61.1" font-size="12" fill="#1b64be" text-anchor="middle">A 0.385</text>
+<polyline points="324.9,92.2 340.9,92.2" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="324.9,79 340.9,79" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="335.9,110.2 335.9,92.2" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="335.9,92.2 333.3,99.8 338.5,99.8" fill="#1b64be"/>
+<polyline points="335.9,61 335.9,79" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="335.9,79 338.5,71.4 333.3,71.4" fill="#1b64be"/>
+<text x="364.4" y="89.7" font-size="12" fill="#1b64be" text-anchor="middle">D 0.068</text>
+<polyline points="267.4,241.9 266.6,241.6 265.8,241.3 264.9,241.1 264.1,240.8 263.3,240.6 262.4,240.3 261.6,240.1 260.7,239.9 259.9,239.7 259,239.5 258.2,239.4 257.3,239.2 256.5,239 255.6,238.9 254.7,238.8 253.9,238.7 253,238.6 252.1,238.5 251.3,238.4 250.4,238.4 249.5,238.3 248.6,238.3 247.8,238.3 246.9,238.3" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="246.9,238.3 254.5,240.9 254.5,235.7" fill="#1b64be"/>
+<polygon points="267.4,241.9 261.2,236.9 259.4,241.8" fill="#1b64be"/>
+<text x="259.9" y="228.8" font-size="12" fill="#1b64be" text-anchor="middle">20°</text>
+<polyline points="369.9,281.2 439.9,271.2" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="439.9,271.2 432.1,269.7 432.8,274.8" fill="#1b64be"/>
+<text x="365.9" y="285.3" font-size="12" fill="#1b64be" text-anchor="end">R 1</text>
+<text x="320" y="19.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="600">Ball positions round the edge</text>
+</svg>

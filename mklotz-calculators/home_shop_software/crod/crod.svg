@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Segoe UI, Arial, sans-serif"><rect width="640" height="400" fill="#ffffff"/>
+<ellipse cx="320" cy="328.7" rx="49.8" ry="49.8" fill="none" stroke="#66727f" stroke-width="1" stroke-dasharray="6,4"/>
+<polyline points="320,386 320,40" fill="none" stroke="#66727f" stroke-width="1" stroke-dasharray="12,3,3,3"/>
+<polygon points="359.8,189.4 367,189.4 367,40 359.8,40" fill="#dde5ed" stroke="#1f2933" stroke-width="1.6"/>
+<polygon points="280.2,189.4 273,189.4 273,40 280.2,40" fill="#dde5ed" stroke="#1f2933" stroke-width="1.6"/>
+<polygon points="280.2,126.9 359.8,126.9 359.8,84.6 280.2,84.6" fill="#c3d0dc" stroke="#1f2933" stroke-width="1.6"/>
+<polyline points="320,328.7 363.1,303.9" fill="none" stroke="#1f2933" stroke-width="4"/>
+<polyline points="363.1,303.9 320,109.4" fill="none" stroke="#c4511a" stroke-width="3"/>
+<ellipse cx="320" cy="328.7" rx="5" ry="5" fill="#1f2933" stroke="#ffffff" stroke-width="1.5"/>
+<ellipse cx="363.1" cy="303.9" rx="5" ry="5" fill="#1f2933" stroke="#ffffff" stroke-width="1.5"/>
+<ellipse cx="320" cy="109.4" rx="5" ry="5" fill="#1f2933" stroke="#ffffff" stroke-width="1.5"/>
+<polyline points="320,302.7 321.1,302.8 322.3,302.8 323.4,303 324.5,303.1 325.6,303.4 326.7,303.6 327.8,304 328.9,304.3 329.9,304.7 331,305.2 332,305.7 333,306.2 334,306.8 334.9,307.5 335.8,308.1 336.7,308.8 337.6,309.6 338.4,310.4 339.2,311.2 339.9,312 340.6,312.9 341.3,313.8 341.9,314.8 342.5,315.7" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="342.5,315.7 340.8,307.9 336.4,310.6" fill="#1b64be"/>
+<polygon points="320,302.7 327.5,305.5 327.6,300.3" fill="#1b64be"/>
+<text x="341.5" y="295.6" font-size="12" fill="#1b64be" text-anchor="middle">60°</text>
+<polyline points="270,328.7 250,328.7" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="270,109.4 250,109.4" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="255,328.7 255,109.4" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="255,109.4 252.4,117 257.6,117" fill="#1b64be"/>
+<polygon points="255,328.7 257.6,321.2 252.4,321.2" fill="#1b64be"/>
+<rect x="229.5" y="211" width="51" height="16.2" fill="#ffffff"/>
+<text x="255" y="223.2" font-size="12" fill="#1b64be" text-anchor="middle">X 2.643</text>
+<polyline points="370,109.4 390,109.4" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="370,79.8 390,79.8" fill="none" stroke="#1b64be" stroke-width="0.8"/>
+<polyline points="385,109.4 385,79.8" fill="none" stroke="#1b64be" stroke-width="1.1"/>
+<polygon points="385,79.8 382.4,87.4 387.6,87.4" fill="#1b64be"/>
+<polygon points="385,109.4 387.6,101.9 382.4,101.9" fill="#1b64be"/>
+<text x="413.5" y="98.8" font-size="12" fill="#1b64be" text-anchor="middle">Z 0.357</text>
+<text x="320" y="19.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="600">Crank at 60° from top dead centre</text>
+</svg>

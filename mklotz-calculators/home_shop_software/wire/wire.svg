@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Segoe UI, Arial, sans-serif"><rect width="640" height="400" fill="#ffffff"/>
+<ellipse cx="54.7" cy="213" rx="40.7" ry="40.7" fill="#dde5ed" stroke="#1f2933" stroke-width="1.6"/>
+<text x="54.7" y="271.8" font-size="12" fill="#1f2933" text-anchor="middle">9</text>
+<ellipse cx="147.9" cy="213" rx="36.3" ry="36.3" fill="#dde5ed" stroke="#1f2933" stroke-width="1.6"/>
+<text x="147.9" y="271.8" font-size="12" fill="#1f2933" text-anchor="middle">10</text>
+<ellipse cx="232.8" cy="213" rx="32.3" ry="32.3" fill="#dde5ed" stroke="#1f2933" stroke-width="1.6"/>
+<text x="232.8" y="271.8" font-size="12" fill="#1f2933" text-anchor="middle">11</text>
+<ellipse cx="310.1" cy="213" rx="28.7" ry="28.7" fill="#dde5ed" stroke="#1f2933" stroke-width="1.6"/>
+<text x="310.1" y="271.8" font-size="12" fill="#1f2933" text-anchor="middle">12</text>
+<ellipse cx="380.7" cy="213" rx="25.6" ry="25.6" fill="#fbe3d4" stroke="#c4511a" stroke-width="1.6"/>
+<text x="380.7" y="271.8" font-size="12" fill="#c4511a" text-anchor="middle" font-weight="600">13</text>
+<ellipse cx="445.4" cy="213" rx="22.8" ry="22.8" fill="#dde5ed" stroke="#1f2933" stroke-width="1.6"/>
+<text x="445.4" y="271.8" font-size="12" fill="#1f2933" text-anchor="middle">14</text>
+<ellipse cx="504.8" cy="213" rx="20.3" ry="20.3" fill="#dde5ed" stroke="#1f2933" stroke-width="1.6"/>
+<text x="504.8" y="271.8" font-size="12" fill="#1f2933" text-anchor="middle">15</text>
+<ellipse cx="559.4" cy="213" rx="18.1" ry="18.1" fill="#dde5ed" stroke="#1f2933" stroke-width="1.6"/>
+<text x="559.4" y="271.8" font-size="12" fill="#1f2933" text-anchor="middle">16</text>
+<ellipse cx="609.9" cy="213" rx="16.1" ry="16.1" fill="#dde5ed" stroke="#1f2933" stroke-width="1.6"/>
+<text x="609.9" y="271.8" font-size="12" fill="#1f2933" text-anchor="middle">17</text>
+<text x="320" y="19.5" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="600">Copper wire sizes, to scale</text>
+</svg>
