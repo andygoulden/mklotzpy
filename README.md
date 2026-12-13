@@ -4,19 +4,58 @@
 
 This repository contains software utilities for common machine shop calculations, written by Marv Klotz, and some attempts to convert them into a format which is easier to run.
 
-They were taken Marv's website at <http://myvirtualnetwork.com/mklotz/>, where he makes them available for free. Marv has also given personal permission to make them available on GitHub:
+They were taken from Marv's website, which was formerly at http://myvirtualnetwork.com/mklotz/, but this seems to have gone offline in 2024. It's archived by the Wayback Machine at <https://web.archive.org/web/20240116135236/https://www.myvirtualnetwork.com/mklotz/>.
+
+The utilities were made available for free. Marv also gave personal permission to make them available on GitHub in 2021 when I created this repo:
 
 > "I'll tell you the same thing I've told all the people who have made a similar request - you have my full permission to recode the material into whatever language you like and distribute the result however you wish."
 >
 > - Marv Klotz
 
+## Project status
+
+As of December 2026, this project is going on hiatus. Not much progress has been made, and other (better) projects have been set up in the mean time - see section "Other, better projects" below.
+
+You can still submit issues etc here, but there's probably not going to be anything new on this project.
+
 ## Why does this repository exist?
 
-This repository was made for three reasons.
+This repository was made for these reasons.
 
-1. **In case Marv's website becomes unavailable.** These are great utilities, and it would be a shame if they were lost for whatever reason.
-1. **To make them easier to download and view.** They're available on Marv's website as a series of zip archives, which can't be viewed online without downloading them. This GitHub repository allows you to browse the contents online, and download them all at once.
-1. **To make them easier to run.** These utilities were written in C for DOS, and the available binaries are compiled for DOS. It is possible to run them with an emulator, like [DOSBox](https://www.dosbox.com/), but Python scripts are much easier to run on modern devices. It will also make them easier to incorporate into other software in the future.
+1. **In case Marv's website becomes unavailable.** These are great utilities, and it would be a shame ~~if they were lost for whatever reason~~. Updated 2026: they have now become unavailable (except through the Wayback Machine), so this is now more true than ever.
+1. **To make them easier to download and view.** They were available on Marv's website as a series of zip archives, which couldn't be viewed online without downloading them. This GitHub repository allows you to browse the contents online, and download them all at once.
+
+The original intent was to convert all of the utilities to Python. These utilities were written in C for DOS, and the available binaries are compiled for DOS. It is possible to run them with an emulator, like [DOSBox](https://www.dosbox.com/), but Python scripts are much easier to run on modern devices. The attempt to convert to Python here has paused, but there are other efforts to convert Marv's work, see below.
+
+## Other, better projects
+
+As stated in "Project status" above, this repo will likely never finish its mission to make Marv's utilities available in a format which can be used on modern operating systems.
+
+The following projects do this, but better. (*AI disclosure: from the descriptions of these projects, it sounds like they all used some kind of machine-learning tool to accelerate development, so take that into consideration if that's something you care about.*)
+
+### mkutils, by Rod Brown
+
+There is a website, <https://www.mkutils.com/>, which provides online versions of all of Marv's utilities.
+
+The site doesn't have explicit author information on it, but links to <https://buymeacoffee.com/mkutils>, which has a bio that states the author is Rod Brown.
+
+Rod also posted a link to the site on a web forum (<https://www.homemadetools.net/forum/complete-klotz-utilities-web-110625>), and got a response from Marv himself in February 2026, thanking Rod for his work.
+
+### mklotz-calculators, by mendip-defender
+
+There is a complete set of conversions of the utilities to Python, <https://github.com/mendip-defender/mklotz-calculators>, which is published by Github user mendip-defender.
+
+That project has essentially the same goal as this repository, but has succeeded in converting all of the utilities.
+
+mendip-defender originally submitted their work to me as a fork of this repository. I thanked them for the offer, but since their work didn't extend the stub here, but rather was its own whole separate project, I recommended they just make it a separate repo. I recommended they copy the `archived_utilities/` directory from here, because firstly it's not my work (it's Marv's), and secondly to help preserve the original utilities as far as possible; they agreed, so you can find them there.
+
+That project took the same strategy as this repo, converting utilities one-to-one from C to Python. They also added a graphical wrapper, which allows the utilities to be run in a more intuitive way.
+
+### mwkGo, by David Banham
+
+There is a complete set of conversions of the utilities, <https://github.com/dsbitor/MWKCalculators/>, which is written in Go-lang. Their username on Github is dsbitor, but they also link to the repo on a forum post (<https://www.model-engineer.co.uk/forums/topic/marv-klotz-calculators-for-model-engineers/>) where they identify themselves as David Banham.
+
+I haven't tried running their code, but it seems to be a comprehensive translation of all of Marv's utilities, and I think that's worthy enough to include it here.
 
 ## How do I run the utilities?
 
@@ -26,11 +65,15 @@ To run the original DOS versions (.EXE files), get a DOS emulator like [DOSBox](
 
 For Debian-based Linux distributions, DOSBox is available through APT.
 
-`sudo apt-get install dosbox`
+```bash
+sudo apt-get install dosbox
+```
 
 Then, simply run the script. During testing, this was a matter of going to the directory containing one of the executables in a terminal, and running it as so (in this case, the 3WIRE utility):
 
-`dosbox 3WIRE.EXE`
+```bash
+dosbox 3WIRE.EXE
+```
 
 This will bring up a DOS shell running the script. Many of the utilities, like 3WIRE mentioned above, have prompts with default values, listed in square brackets, which are used if you press enter without giving a value.
 
@@ -38,13 +81,15 @@ Many of the utilities also have a help file (with the extension .TXT), with some
 
 ### Python
 
-For each utility for which I've written a Python conversion, simply run the .py file using the Python interpreter. For example:
+Only three have been converted at time of writing, with no plans to do any more. This repository mostly functions to archive Marv's original work.
 
-`python3 3wire.py`
+For each utility for which three is a Python conversion, simply run the .py file using the Python interpreter. For example:
 
-The aim is to reproduce the functionality of Marv's originals as closely as possible, including default values.
+```
+python3 3wire.py
+```
 
-There are long-term plans to make 'mklotzpy' usable as a Python library, allowing anyone to import it and use any of the utilities from external programs. However, that goal is a long way off, and may never happen.
+The aim was to reproduce the functionality of Marv's originals as closely as possible, including default values.
 
 ## What about licensing?
 
@@ -58,19 +103,15 @@ Any files here that were written for this project are released under the permiss
 
 If you're having problems with anything provided here, you're welcome to open an issue here on GitHub.
 
-However, if you're having technical issues with a particular utility, or want help with an engineering or machining problem, we're unlikely to be of much help. You can of course open an issue here, and we'll help you as much as I can, but you'll probably have better luck asking Marv yourself. His email address is listed on his website, and he has been very responsive and helpful:
-
-http://myvirtualnetwork.com/mklotz
+However, if you're having technical issues with a particular utility, or want help with an engineering or machining problem, we're unlikely to be of much help. You can of course open an issue here, and we'll help you as much as I can, but ~~you'll probably have better luck asking Marv yourself~~. As of 2026, Marv's website is unavailable, and we don't know how to contact him. Your best bet is probably to find a machinist forum and ask for help there.
 
 ## Contributing
 
-Converting all of the utilities here is a big task, and we'd welcome any help which is offered.
+As of 2026, this repository is dormant. There are other, better projects which convert Marv's utilities (see "Other, better projects" above), so this project will probably never be completed.
 
-If you've translated one of the utilities to Python, we're happy to consider it. Just raise a pull request with your work and I'll give it a once-over to make sure it behaves the same as Marv's version, then I'll add it in.
+If you'd like to contribute to this project, or take it over entirely, you're welcome to submit a pull request or raise an issue. If I don't respond in a timely fashion, you have my permission to just fork it and continue development without me.
 
-If you've ported one or more utilities into a language other than Python, I'm happy to take a look at it to see if it belongs here, or you can fork this project to have your own copy of the originals, and create your own project which ports the utilities to the language or platform of your choice.
-
-I'm also happy to take requests about which utilities to prioritise. If there's a particular utility you'd like to get your hands on sooner, let me know and I'll push it to the top of the to-do list.
+If you've made your own translation of Marv's utilities, feel free to contact me and I'll likely add you to the recommended projects listed here.
 
 ## Contributors
 
